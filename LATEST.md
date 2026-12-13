@@ -1,1060 +1,1133 @@
-# AI 每日观察 · 2026-12-13
+# AI 每日观察 · 2026-12-14
 
 > 本文由 GitHub Actions 自动采集；雷达中文标题与导读来自 AI News Radar，事实与细节请以原始来源为准。
 
-- 检查时间：2026-12-13 00:15（北京时间）
+- 检查时间：2026-12-14 00:35（北京时间）
 - 收录范围：最近 48 小时发布或更新、且未在历史日报收录的条目。
-- 信息源：44/44 可用；本次新增：249 条。
+- 信息源：44/44 可用；本次新增：267 条。
 
-> 雷达状态：数据时间 2026-12-12 16:46（北京时间）；已合并精选与完整时间线。
+> 雷达状态：数据时间 2026-12-13 23:57（北京时间）；已合并精选与完整时间线。
 
 ## 栏目导航
 
-- [模型发布](#模型发布)：11 条
-- [官方资讯](#官方资讯)：4 条
-- [产品与工具](#产品与工具)：9 条
-- [国内动态](#国内动态)：69 条
-- [行业与综合](#行业与综合)：14 条
-- [政策与安全](#政策与安全)：69 条
-- [融资与算力](#融资与算力)：49 条
-- [工具更新](#工具更新)：4 条
-- [论文与技术](#论文与技术)：5 条
-- [深度阅读](#深度阅读)：2 条
-- [值得注意（热议参考）](#值得注意热议参考)：13 条
+- [模型发布](#模型发布)：18 条
+- [官方资讯](#官方资讯)：1 条
+- [产品与工具](#产品与工具)：11 条
+- [国内动态](#国内动态)：86 条
+- [行业与综合](#行业与综合)：17 条
+- [政策与安全](#政策与安全)：66 条
+- [融资与算力](#融资与算力)：50 条
+- [工具更新](#工具更新)：1 条
+- [论文与技术](#论文与技术)：8 条
+- [深度阅读](#深度阅读)：1 条
+- [值得注意（热议参考）](#值得注意热议参考)：8 条
 
 ## 模型发布
 
-- **[GPT-6.3 Astra answers well to time-based constraints. Try telling it "Quick, I need this in 2 mins" or "You can take 20 mins on this, no problem it's not urgent and I prefer it to be very polished".](https://x.com/thsottiaux/status/2131634402371518654)**
-  - 来源：Follow Builders · X · Thibault Sottiaux · 来源时间：12-12 14:17（北京时间）
+- **[卡尔：公开1个用GPT 6.3 Astra跑高精度3D的新技巧](https://waytoagi.feishu.cn/wiki/HNCywRlIViB91wkUl1Jcgl3Antd?from=from_copylink)**
+  - 来源：社区更新 · 2026-12-12 · 来源时间：12-13 23:57（北京时间）
+  - 信源分层：社区更新
+  - 雷达导读（上游提供）：这篇分享用GPT 6.3 Astra做高精度3D的提示语：别卡单文件5MB，改用Blender几十万面高模加Cycles烘焙，再交Three.js跑60帧。
+- **[Claude Code 防失忆完整指南：关掉 400K 偷压缩 + 清退假连接 MCP（保姆级教程）](https://waytoagi.feishu.cn/wiki/JHFXweupciNc0bkf1UAcVVyynph?from=from_copylink)**
+  - 来源：社区更新 · 2026-12-12 · 来源时间：12-13 23:57（北京时间）
+  - 信源分层：社区更新
+  - 雷达导读（上游提供）：这篇Claude Code防失忆指南称12月更新后两道后台默认压缩和假连接MCP会开局吞掉大半窗口，并给出关闭400K偷压缩、清退假连接MCP的本机实测锁死配置。
+- **[GPT-6.3 Astra：我留了两段提示词，一段干活，一段查旧规则](https://waytoagi.feishu.cn/wiki/NfX1wybvmirTO6kFRZdccY3onGb?from=from_copylink)**
+  - 来源：社区更新 · 2026-12-12 · 来源时间：12-13 23:57（北京时间）
+  - 信源分层：社区更新
+  - 雷达导读（上游提供）：文章围绕6.3 Astra的提示词写法，要求把愿望翻译成可验收结果，能并行就并行、能复用就复用，约每60秒汇报进展，遇阻换路线并记录原因。
+- **[GPT-6.3 Astra变得更强，御三家视觉创作能力对比！](https://waytoagi.feishu.cn/wiki/O6yFwPdwii2LWQkIA5bcXYsUneb?from=from_copylink)**
+  - 来源：社区更新 · 2026-12-12 · 来源时间：12-13 23:57（北京时间）
+  - 信源分层：社区更新
+  - 雷达导读（上游提供）：文章用 Blender 重建 1851 年伦敦世博会水晶宫，GPT-6.3 Astra 做完全部案例仅耗 20% 额度、修改 3 轮，而 Fable 5.2 改 2 轮就没额度了。
+- **[If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra. I have 500 codes to hand out.](https://x.com/thsottiaux/status/2131982894872789205)**
+  - 来源：Follow Builders · X · Thibault Sottiaux · 来源时间：12-13 13:21（北京时间）
   - 信源分层：Builders/X源
-  - 雷达导读（上游提供）：内容讲 GPT-6.3 Astra 对时间约束响应良好：说 Quick, I need this in 2 mins 可让它2分钟速出；说不急、You can take 20 mins on this 则允许它花20分钟做得更 polished。
-- **[I’m excited for 6.3 Astra but @OpenAI what in the model picker is going on here.. What’s default vs latest vs 6.3 Astra? Even someone like me that spends 3 hours+ a day on models, I can no longer understand what to us...](https://x.com/nikunj/status/2131605451796275568)**
-  - 来源：Follow Builders · X · Nikunj Kothari · 来源时间：12-12 12:21（北京时间）
+  - 雷达导读（上游提供）：作者称手上有500个免费兑换码，担心自己订错服务的FOMO用户可私信领取一个月Pro 100，用来试用GPT-6.3 Astra，先到先得。
+- **[was just at 日月潭 (sun moon lake) in taiwan 🇹🇼 made this on my way back with gpt-6.3 astra runs in real time in your browser with webgpu. turn on sound, make it rain, stay for sunset https://t.co/8utjl19Zi0 https://t.co...](https://x.com/ryolu_/status/2131953317786083708)**
+  - 来源：Follow Builders · X · Ryo Lu · 来源时间：12-13 11:24（北京时间）
   - 信源分层：Builders/X源
-  - 雷达导读（上游提供）：一位每天花3小时以上研究模型的用户发帖吐槽：面对OpenAI模型选择器里的default、latest与6.3 Astra，他已分不清各自该用在什么场景。
-- **[GPT-5.2 于一年前的今天发布 🫡](https://x.com/sama/status/2131569901655429287)**
-  - 来源：Follow Builders · X · Sam Altman · 来源时间：12-12 10:00（北京时间）
+  - 雷达导读（上游提供）：作者在台湾日月潭返程途中用 gpt-6.3 astra 做了一个可在浏览器里实时运行的 WebGPU 场景，还能打开声音、触发下雨并停留到日落。
+- **[GPT-6.3 Astra's Persistent mode visualized: This is Astra 6.3 doing the same task (a rewrite of a vibe-coded slop codebase) on high vs. xhigh vs. persistent https://t.co/7JUJXepkhY](https://x.com/danshipper/status/2131880392089075846)**
+  - 来源：Follow Builders · X · Dan Shipper · 来源时间：12-13 06:34（北京时间）
   - 信源分层：Builders/X源
-  - 雷达导读（上游提供）：文章反复重复同一句话：GPT-5.2 于一年前的今天发布，末尾仅提示查看最新动态并加入对话，通篇没有其他信息，更像一条发布周年提醒。
-- **[At this point, the model is good enough where the most effective way to distribute single-player software is to send someone a pretty complete specification and just have their codex build it on their machine for them...](https://x.com/thenanyu/status/2131499527731589212)**
-  - 来源：Follow Builders · X · Nan Yu · 来源时间：12-12 05:21（北京时间）
+  - 雷达导读（上游提供）：文章用可视化对比 GPT-6.3 Astra 在 high、xhigh 与 persistent 三种模式下执行同一任务——重写一段 vibe-coded slop codebase——的表现，直观呈现不同模式差异。
+- **[I asked GPT-6.3 Astra and Gemini 4 Neon to generate a satirical essay of an AI influencer hyping up a new model launch. Can you guess which one is Neon and which one is Astra? 📌 Watch my video to find out: https://t.c...](https://x.com/petergyang/status/2131856665037418497)**
+  - 来源：Follow Builders · X · Peter Yang · 来源时间：12-13 05:00（北京时间）
   - 信源分层：Builders/X源
-  - 雷达导读（上游提供）：文章提出一种新的单机软件分发思路：不再交付成品，而是把一份相当完整的 specification 发给对方，让对方用自己的 codex 在本地机器上直接构建，若运行效果不合意只需再 prompt 几次即可调整。
-- **[Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 Another fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11. Two reasons to celebrate. Reset lands by 8pm PST...](https://x.com/thsottiaux/status/2131494304573215049)**
-  - 来源：Follow Builders · X · Thibault Sottiaux · 来源时间：12-12 05:00（北京时间）
-  - 信源分层：Builders/X源
-  - 雷达导读（上游提供）：文章围绕GPT-6.3 Astra的3X用量、重置影响放大3倍展开，同时提到12月11日是OpenAI的11岁生日、推文在11:11发出，重置预计晚上8点PST前落地。
-- **[OpenAI 发布 GPT-6.3 Astra，支持音视频直接处理与长达一天的持久模式](https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode)**
-  - 来源：The Decoder AI News · 来源时间：12-12 04:45（北京时间）
+  - 雷达导读（上游提供）：作者让 GPT-6.3 Astra 与 Gemini 4 Neon 各写一篇讽刺「AI 网红吹捧新模型发布」的短文，再请读者猜哪篇出自哪个模型，答案藏在视频链接里。
+- **[OpenAI 详解 Codex 的 Persistent Mode：让 GPT-6.3 Astra 无需反复提示也能持续工作](https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts)**
+  - 来源：The Decoder AI News · 来源时间：12-13 02:41（北京时间）
   - 信源分层：精选AI媒体
-  - 雷达导读（上游提供）：OpenAI 发布 GPT-6.3 Astra，称其可直接把声音作为 token 处理音视频，persistent mode 下能自主工作超过一天，速度比前代快 25%，但 Artificial Analysis 显示其综合仍略逊于 Claude Fable 5.2。
-- **[GPT-6.3 Astra is another insane jump in model progress across a variety of domains. The biggest implication from Astra (and the latest class of models) is that anything adjacent to coding is going to be in for a major...](https://x.com/levie/status/2131487204321202420)**
-  - 来源：Follow Builders · X · Aaron Levie · 来源时间：12-12 04:32（北京时间）
+  - 雷达导读（上游提供）：OpenAI 称 Codex Persistent Mode 让 GPT-6.3 Astra 自主推进应用迁移等多步任务，Resting 不耗 token，但会更早触及用量上限。
+- **[The models are definitely getting insane. Anything that is pure code or code adjacent will see a massive boost of acceleration due to AI. Because we’ve spent the past few decades building digital tools for major areas...](https://x.com/levie/status/2131805294619676965)**
+  - 来源：Follow Builders · X · Aaron Levie · 来源时间：12-13 01:36（北京时间）
   - 信源分层：Builders/X源
-  - 雷达导读（上游提供）：文章认为 GPT-6.3 Astra 在多个领域实现又一次大幅跃升，最大影响在于：凡是与编程相邻的方向，都将迎来明显的加速升级。
-- **[v2.1.346](https://github.com/anthropics/claude-code/releases/tag/v2.1.346)**
-  - 来源：Claude Code Releases · 来源时间：12-12 03:54（北京时间）
-  - 信源分层：精选AI媒体
-  - 雷达导读（上游提供）：Claude Code v2.1.346更新：macOS新增sandbox.allowNewRepositories，启用后沙盒命令可在项目内克隆或创建git仓库。
-- **[OpenAI 称 GPT-6.3 Astra 现已原生理解视频和音频](https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra)**
-  - 来源：The Verge · 来源时间：12-12 03:00（北京时间）
-  - 信源分层：精选AI媒体
-  - 雷达导读（上游提供）：OpenAI发布GPT-6.3 Astra，称其首次原生处理音视频，能结合球员与球运动及击球声重建网球回合，并减少逐帧处理的token。
-- **[GPT-6.3 Astra](https://simonwillison.net/2026/Dec/11/gpt-63-astra)**
-  - 来源：Simon Willison · 来源时间：12-12 06:30（北京时间）
-  - 信源分层：RSS/OPML
-  - 雷达导读（上游提供）：GPT-6.3 Astra在Terminal-Bench 4.1上以Claude Fable 5.2十分之一成本超过Gemini 4 Neon，并支持视频理解。
-- **[BOOOM! The holy grail of AI is here for open source AI models! Recursive Self Improvement AI for everyone. Last night and this morning I have seen a demonstration of a full Recursive Self Improvement Open Source AI mode…](https://x.com/BrianRoemmele/status/2131447881043501225)**
-  - 来源：@BrianRoemmele · 来源时间：12-12 01:55（北京时间）
+  - 雷达导读（上游提供）：作者认为AI模型已强到离谱，凡纯代码或与代码相关的领域都将因AI获得大幅加速：过去几十年人们已为主要知识工作领域建好数字工具，而模型既能写代码也能有效使用计算机。
+- **[BaaRai/ARTEX — ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.](https://github.com/BaaRai/ARTEX)**
+  - 来源：GitHub Trending · 来源时间：12-13 00:53（北京时间）
+  - 信源分层：开源项目
+  - 雷达导读（上游提供）：ARTEX 是 BaaRai 维护的 AI 自主渗透测试系统，可自托管、不绑定模型、发现附证据，为 Autumn-27/ARTEX 在 AGPL-3.0 下的社区延续。
+- **[GPT-6.3 Astra：发布、参数、价格与 X 实测（2026-12-12 整理）](https://waytoagi.feishu.cn/wiki/ISwlwy8I3izQesk9mz3cPCKSnac?from=from_copylink)**
+  - 来源：社区更新 · 2026-12-11 · 来源时间：12-13 00:53（北京时间）
+  - 信源分层：社区更新
+- **[₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Developer inscribes an entire AI open-source large language model permanently inside the Bitcoin blockchain that can never be censored. https://t.co/sZN72xjsgr](https://x.com/DocumentingBTC/status/2132141453208064011)**
+  - 来源：@DocumentingBTC · 来源时间：12-13 23:51（北京时间）
   - 信源分层：高级源
-  - 雷达导读（上游提供）：作者称昨夜到今晨观看了一场完整的 Recursive Self Improvement Open Source AI 模型演示，认为这相当于开源 AI 的「圣杯」，能让所有人用上递归自我改进模型并绕开监管等人为壁垒。
+  - 雷达导读（上游提供）：开发者将一整个AI开源大语言模型永久写入Bitcoin区块链，声称其永远无法被审查；但全文仅是重复这条快讯，未给出模型名称、体积或写入成本等细节。
+- **[By popular request, here’s the US/China \<-\> Europe version of my chart showing how open-weight LLMs build on each other. https://t.co/s6LzmPxBro](https://x.com/rasbt/status/2132133060837769481)**
+  - 来源：@rasbt · 来源时间：12-13 23:18（北京时间）
+  - 信源分层：高级源
+  - 雷达导读（上游提供）：应读者要求，这份图表推出US/China与Europe对照版，直观展示open-weight LLMs之间如何相互构建与衍生，适合想理清开源模型跨国技术谱系的人快速查阅。
+- **[ChatGPT四年进化史 https://t.co/RrVCJUryO2](https://x.com/NickCoolBoy_/status/2131946431296753989)**
+  - 来源：@NickCoolBoy\_ · 来源时间：12-13 10:56（北京时间）
+  - 信源分层：高级源
+  - 雷达导读（上游提供）：文章梳理ChatGPT从2022年11月30日基于GPT-3.5上线，到2025年ChatGPT Agent可操作浏览器、拆解多步骤任务，展现其向AI智能体演进。
+- **[深度分析现阶段中美AI 差距 ! 中美AI的差距，在2026年底可以用一句话概括：能力在收敛，结构在固化。 模型性能的差距已经缩到个位数，几乎可以忽略不计；但支撑模型持续进化的底层结构——算力存量、资本厚度、生态控制权——的差距，并没有同步收敛，有些维度甚至在扩大。真正值得关注的，不是“谁排第几”，而是两套系统正在长出完全不同的形状，而形状的差异，比分数的差异更持久。 模型层：差距已经小到，不再是最重要的变量 斯坦福《2026年AI指…](https://x.com/fen_mo26153/status/2131945541420605936)**
+  - 来源：@fen\_mo26153 · 来源时间：12-13 10:53（北京时间）
+  - 信源分层：高级源
+  - 雷达导读（上游提供）：文章以能力在收敛、结构在固化为线索，引用斯坦福《2026年AI指数报告》美国顶尖模型Elo 1503、中国差距仅2.7%的数据，指出算力存量、资本厚度与生态控制权差距仍在扩大。
+- **[20年躺赚的 SaaS 暴利时代结束了 一个工程师用 Claude 十天内复刻了 Adobe 两千亿帝国的60%。当 AI 能在对话框里瞬间生成整个 CRM，SaaS 赖以生存的壁垒将彻底崩塌。软件将被打成一文不值的锡箔纸！ https://t.co/U9xMtsjHMc](https://x.com/sky_circle1216/status/2131938148104204467)**
+  - 来源：@sky\_circle1216 · 来源时间：12-13 10:23（北京时间）
+  - 信源分层：高级源
+  - 雷达导读（上游提供）：文章借Brandon Thomas用Claude约十天内开发ArtCraft、以原生Rust复刻Adobe七大旗舰应用并让PhotoCraft打开带图层.psd的案例，剖析AI生成软件对SaaS利润与护城河的冲击。
+- **[当我跟GPT6.3 Astra许愿后，就彻夜难眠了！这就是和神对话的感觉吗！？一句话就能做出专业工作室水平的游戏，能直接上架Steam。哪怕AI此刻停止发展，也足以改变世界 #AI #gpt #游戏 #OpenAI](https://www.iesdouyin.com/share/video/7718526937861328138/?region=CN&mid=7718526768151661348&u_code=i6k0lf7h&did=MS4wLjABAAAASVsFd7edatQ4jR0VNODF4a37wZY6Uk20z0jKjLdBbelvwJCktzNnPS6LFqCdx2z8&iid=MS4wLjABAAAAQXHSI4NP_anfqu9k3bsF_5Tp-xs11InlNaE2pukMen486_YX_h5BsN68hE-7KESb&with_sec_did=1&video_share_track_ver=&titleType=title&share_sign=Q_zljH0ILOfDib8UeSNc1QqIdbT9Y1DbNtFIBl6dfv0-&share_version=410500&ts=1797177423&from_aid=1128&from_ssr=1&share_track_info=%7B%22link_description_type%22%3A%22%22%7D)**
+  - 来源：杜恩泽·AI分享与思考 · 来源时间：12-13 05:06（北京时间）
+  - 信源分层：自媒体源
 
 ## 官方资讯
 
-- **[GPT-6.3 Astra 现已入驻 GitHub Copilot](https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot)**
-  - 来源：GitHub Changelog · 来源时间：12-12 08:36（北京时间）
+- **[GitHub Copilot 中的决策模型](https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk)**
+  - 来源：GitHub Changelog · 来源时间：12-13 04:14（北京时间）
   - 信源分层：官方一手源
-  - 雷达导读（上游提供）：GPT-6.3 Astra 已在 GitHub Copilot 全面上线，面向 agentic coding、长时任务和终端工作，早期测试用更少 token 与步骤达到或超过 GPT-6.2 Astra，代码审查发现真实问题数近 GPT-6.1 Sol 两倍。
-  - 雷达点评（上游提供）：在 Copilot 的模型选择器里切换即可使用，今天就能用它对比补全和重构效果，不必等待白皮书。
-- **[GitHub Copilot 使用情况报告功能改进](https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga)**
-  - 来源：GitHub Changelog · 来源时间：12-12 08:11（北京时间）
-  - 信源分层：官方一手源
-  - 雷达导读（上游提供）：GitHub修复Copilot code review被误计为cloud agent活动的bug，改为每次review只计一次；12月10日起计数降低，用量未变。
-  - 雷达点评（上游提供）：只是用量报表口径修正，不写代码的团队可以先放着。
-- **[正式推出 GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra)**
-  - 来源：OpenAI News · 来源时间：12-12 03:00（北京时间）
-  - 信源分层：官方一手源
-  - 雷达导读（上游提供）：介绍旗舰模型GPT-6.3 Astra：在Terminal-Bench 4.1上得分高于Gemini 4 Neon和Claude Fable 5.2，每任务成本仅为Fable的十分之一，覆盖编程、视觉设计与专业工作。
-  - 雷达点评（上游提供）：新模型已上线，先拿现有评测集跑一遍对比，再决定要不要切主力。
-- **[How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](https://openai.com/business/customer-stories/mozilla-firefox-security)**
-  - 来源：OpenAI News · 来源时间：12-11 08:00（北京时间）
-  - 信源分层：官方一手源
-  - 来源摘要（截取）：Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.
+  - 雷达导读（上游提供）：GitHub Copilot decision models 公测，SDK 与所有客户端可编程调用，单次返回 yes-no、多选和评分概率，省一轮完整对话。
+  - 雷达点评（上游提供）：Copilot CLI/SDK 新增决策模型自动选模，常用 Agent 的先确认默认行为改动和计费方式。
 
 ## 产品与工具
 
-- **[How to write docs in 2026: Based: Dump your thoughts into AI. Kick off multiple parallel agents. Give increasingly nitpicky feedback. 3 days and 50 versions later, give up and write the doc yourself. Tell everyone a f...](https://x.com/realmadhuguru/status/2131527015643902347)**
-  - 来源：Follow Builders · X · Madhu Guru · 来源时间：12-12 07:10（北京时间）
-  - 信源分层：Builders/X源
-  - 雷达导读（上游提供）：这篇调侃2026年写文档的段子说：把想法丢给AI、启动多个parallel agents、给越来越挑剔的反馈，3天50个版本后仍放弃自己写，却对外称fleet of agents干了重活。
-- **[The shipping acceleration at Vercel is genuinely astonishing. And the more we use Vercel to build Vercel, the faster we get. Remember when people questioned whether AI for coding was was worth it? 😁 Pepperidge farm re...](https://x.com/rauchg/status/2131440812827525386)**
-  - 来源：Follow Builders · X · Guillermo Rauch · 来源时间：12-12 01:27（北京时间）
-  - 信源分层：Builders/X源
-  - 雷达导读（上游提供）：Vercel 称用 Vercel 构建 Vercel 后交付速度越来越快，并回应了当初人们对 AI 编程是否值得的质疑，是一则来自一线的实效样本。
-- **[They let me host a podcast If you could ask anyone at Anthropic one question, what would it be? Hard ones welcome Reply here or send a voice note to podcast at anthropic dot com and you might end up on the show https:...](https://x.com/alexalbert__/status/2131429731061146017)**
-  - 来源：Follow Builders · X · Alex Albert · 来源时间：12-12 00:43（北京时间）
-  - 信源分层：Builders/X源
-  - 雷达导读（上游提供）：Anthropic 让发帖人主持一档播客，公开征集向公司任何人提出的问题，难题尤其欢迎，可回复或发送语音到 \[redacted-email\]，提问者有可能被选中上节目。
-- **[Roma — 为你的 AI Agent 准备的待办清单](https://www.producthunt.com/products/roma-2)**
-  - 来源：Product Hunt · 来源时间：12-11 23:47（北京时间）
-  - 信源分层：新产品
-- **[Weaver — 主动帮你处理邮件和消息的 AI Agent](https://www.producthunt.com/products/weaver-5)**
-  - 来源：Product Hunt · 来源时间：12-11 09:56（北京时间）
-  - 信源分层：新产品
-- **[快手 Vision 设计 Agent 的多智能体与人机协同实践｜AICon北京](https://www.infoq.cn/article/PdR8vDsy5Y5CFo6zMa53)**
-  - 来源：InfoQ CN · 来源时间：12-12 15:00（北京时间）
+- **[KeygraphHQ/shannon — Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.](https://github.com/KeygraphHQ/shannon)**
+  - 来源：GitHub Trending · 来源时间：12-13 23:57（北京时间）
+  - 信源分层：开源项目
+  - 雷达导读（上游提供）：Keygraph 开源的 Shannon 是自主 AI pentester，分析 Web 应用与 API 源码找攻击向量并执行真实 exploit，只报告有 working proof-of-concept 的漏洞，补上一年一次渗透测试之外364天的空档。
+- **[AI 视频的下一个竞争壁垒是审美：13 种顶级画风，附完整提示词](https://waytoagi.feishu.cn/wiki/Jp8Gwc2jkiMMOEkBJDSc7hpvnyc?from=from_copylink)**
+  - 来源：社区更新 · 2026-12-12 · 来源时间：12-13 23:57（北京时间）
+  - 信源分层：社区更新
+  - 雷达导读（上游提供）：Hailey在X分享13种AI视频画风，附13张原创样片与39组可复用提示词，用橘红外套、绿色条纹裤和紫伞撞色拆解纯净撞色、个性造型、非对称留白审美逻辑。
+- **[数学教授称OpenAI新给出的扩展黎曼猜想证明是“超人AI凭空捏造出的一场迷幻梦境](https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai)**
+  - 来源：The Decoder AI News · 来源时间：12-13 19:22（北京时间）
+  - 信源分层：精选AI媒体
+  - 雷达导读（上游提供）：OpenAI发布12篇数学手稿，含约150页扩展黎曼猜想证明；Abhishek Saha称其像超人类AI conjured的迷幻梦，MIT的Andrew Sutherland称该证明通过其所有Lean测试。
+- **[前OpenAI和Anthropic安全内部人士转向议员，寻求约束前雇主](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers)**
+  - 来源：TechCrunch AI · 来源时间：12-13 02:00（北京时间）
+  - 信源分层：精选AI媒体
+  - 雷达导读（上游提供）：前OpenAI与Anthropic安全员工转向立法者，推动立法以放缓前沿AI开发，并称实验室内部竞争压力削弱了安全努力，这一动向值得读。
+- **[OpenAI新公布的用水和用电数据没能反映全貌](https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures)**
+  - 来源：The Verge · 来源时间：12-13 01:24（北京时间）
+  - 信源分层：精选AI媒体
+  - 雷达导读（上游提供）：OpenAI称单次ChatGPT查询中位耗电0.33瓦时、耗水0.002毫升，但文章指出这仅衡量查询而非社区，且未计入模型训练、芯片制造和建数据中心，掩盖了超大规模设施对当地水电与电网的实际压力。
+- **[AI 工具站上线冷启动：给几百个免费外链目录提交，怎么省时间又不踩坑？](https://waytoagi.feishu.cn/wiki/GMQHwSqXpi6ibOkTYgZcha9HnDb?from=from_copylink)**
+  - 来源：社区更新 · 2026-12-11 · 来源时间：12-13 00:53（北京时间）
+  - 信源分层：社区更新
+- **[如何用 AI 做好真正的像素风游戏](https://waytoagi.feishu.cn/wiki/SEmQwI4CSiVenPkLNQfcEz7lnVJ?from=from_copylink)**
+  - 来源：社区更新 · 2026-12-11 · 来源时间：12-13 00:53（北京时间）
+  - 信源分层：社区更新
+- **[Agent Context Engineering](https://waytoagi.feishu.cn/wiki/VsSuwtkUSiR5krkPjZ6cy76Kngg?from=from_copylink)**
+  - 来源：社区更新 · 2026-12-11 · 来源时间：12-13 00:53（北京时间）
+  - 信源分层：社区更新
+- **[我试了 Google 的 Nano Banana 3——AI 编辑时代正式到来](https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here)**
+  - 来源：Wired AI · 来源时间：12-13 19:30（北京时间）
   - 信源分层：RSS/OPML
-  - 雷达导读（上游提供）：以快手Vision的UX动效与Spine资产生产为例，拆解生产Agent与设计、性能专家协作的多智能体架构，讨论人工接管边界及质量、修正成本与周期评估。
-- **[面向企业 Agent 规模化生产的沙箱运行时：部署、状态与成本治理实践｜AICon北京](https://www.infoq.cn/article/5175ki1D34fEiKI2DBkY)**
-  - 来源：InfoQ CN · 来源时间：12-12 10:00（北京时间）
+  - 雷达导读（上游提供）：作者亲测本周发布的 Google Nano Banana 3，在 Flow 以 2K、hard 和 4x extra thorough 档每次生成四图，成功把灯移入手中并动态改光照，还试从单个手写 A 生成整套字体。
+- **[Azure HorizonDB 正式上线，内置向量检索与 AI 能力的 PostgreSQL 数据库](https://www.infoq.cn/article/E9ODYueYlXEEwaXj3Yuj)**
+  - 来源：InfoQ CN · 来源时间：12-13 18:00（北京时间）
   - 信源分层：RSS/OPML
-  - 雷达导读（上游提供）：基于腾讯云 CubeSandbox 支撑云函数与元宝等 Agent 业务实践，文章拆解增量快照、eBPF + ivshmem 零拷贝观测和内存超卖成本治理，并给出冷启动从 5.96s 降至 418ms 的数据。
-- **[为 Datasette 添加 GraphQL 支持，并用 Datasette Agent 组装查询（Advent Day 11）](https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette)**
-  - 来源：Simon Willison · 来源时间：12-12 07:52（北京时间）
+  - 雷达导读（上游提供）：Azure HorizonDB 正式商用，这款 PostgreSQL 兼容数据库采用计算存储分离，覆盖13个区域，OLTP 性能达自建 PostgreSQL 的8倍。
+- **[机密计算赋能智能体可信的技术探索与实践｜AICon北京](https://www.infoq.cn/article/ZES8LizghMsKKrd3RfF0)**
+  - 来源：InfoQ CN · 来源时间：12-13 18:00（北京时间）
   - 信源分层：RSS/OPML
-  - 雷达导读（上游提供）：这篇 Simon Willison 的 Advent Day 11 文章介绍 datasette-graphql 新版本如何为 Datasette 加入 GraphQL 端点，并让 Datasette Agent 用 AI 辅助构造查询，还展示了 GPT-6.3 Astra 针对误反规范化的 pelican 数据给出的创意变通。
-- **[同时服务更多顾客：用 NVIDIA Nemotron 扩展你的零售 AI 助手](https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron)**
-  - 来源：NVIDIA Generative AI Blog · 来源时间：12-12 06:35（北京时间）
-  - 信源分层：RSS/OPML
+  - 雷达导读（上游提供）：宋川在AICon北京分享《机密计算赋能智能体可信的技术探索与实践》，结合Agent-CC开源部署方案、SLSA与SPIFFE，讲清如何用硬件可信执行环境把信任链贯穿智能体构建、部署与跨域互信。
 
 ## 国内动态
 
-- **[华为张熙伟：明年国内大模型加速迈向 10T 级规模，昇腾会进一步提升软件生态易用性、支撑下一代模型预训练](https://www.ithome.com/1/041/040.htm)**
-  - 来源：IT之家 · AI · 来源时间：12-12 20:51（北京时间）
+- **[苹果 2027 年 AI 新品阵容曝光：首款智能眼镜、HomeView 机器人版本等](https://www.ithome.com/1/041/262.htm)**
+  - 来源：IT之家 · AI · 来源时间：12-13 23:54（北京时间）
   - 信源分层：媒体报道
-  - 来源摘要（截取）：IT之家 12 月 12 日现场消息，以“AI 新时代共建新生态”为主题的 2026 昇腾开源软件大会，今日在北京中关村国际创新中心举办。大会现场，华为副总裁、计算产品线总裁张熙伟发表致辞。他表示，AI 产业的发展充满想象和机遇，向上的高度源于向下的积累，昇腾将进一步与产业界深入实践交流，为开发者带来成就、为伙伴带来增长、为客户带来价值。IT之家在现场获悉，
-- **[DeepSeek Harness 0.3.0 首个候选版本发布：支持 QQ、Telegram、飞书等插件，前端升级至 React 19](https://www.ithome.com/1/041/036.htm)**
-  - 来源：IT之家 · AI · 来源时间：12-12 20:31（北京时间）
+  - 来源摘要（截取）：IT之家 12 月 13 日消息，彭博社记者马克 · 古尔曼今日发布新一期《Power On》，再次提到了苹果 2027 年 AI 产品阵容。他表示，今年，这场推广始于 HomeView 中枢，这是即将成为一系列 AI 设备中的第一个。明年将带来一些更具雄心的产品：苹果首款智能眼镜将与 Meta、谷歌等品牌的设备竞争。HomeView 的机器人版本，可以旋转
+- **[微软 AI 产品负责人之一 Bustamante 给 React 判死刑：明年智能体会让世界 Rust、Solid 化](https://www.ithome.com/1/041/245.htm)**
+  - 来源：IT之家 · AI · 来源时间：12-13 21:15（北京时间）
   - 信源分层：媒体报道
-  - 来源摘要（截取）：IT之家 12 月 12 日消息，DeepSeek Harness 0.3.0-rc.1 版本今日正式发布。作为 0.3.0 系列的首个候选版本，本次更新汇总了自 v0.2.2-rc.5 以来的主要变化，涉及新功能、交互体验、问题修复及开发者接口调整。新版本新增代码审阅页面，可集中查看和处理与用户相关的 PR，并在页面内与智能体协作审阅；同时加入 MCP 和
-- **[海康威视：终止分拆控股子公司海康机器人上市](https://www.ithome.com/1/041/035.htm)**
-  - 来源：IT之家 · AI · 来源时间：12-12 20:26（北京时间）
+  - 来源摘要（截取）：IT之家 12 月 13 日消息，据 Windows Latest 今日报道，微软 Outlook 与 Copilot 应用内 AI 信息流的产品负责人尼古拉斯・布斯塔曼特（Nicolas Bustamante）12 月 12 日在 X 上写道“RIP React（2013-2026）”，断言明年起智能体会改写人类写过的所有软件，Solid 将接手，2027
+- **[金山办公 CEO 章庆元：员工用 AI 写 PPT 对企业的价值并不大](https://www.ithome.com/1/041/225.htm)**
+  - 来源：IT之家 · AI · 来源时间：12-13 18:27（北京时间）
   - 信源分层：媒体报道
-  - 来源摘要（截取）：IT之家 12 月 12 日消息，海康威视 12 月 11 日晚间公告称，公司董事会审议通过议案，同意终止分拆所属控股子公司杭州海康机器人股份有限公司至深交所创业板上市并撤回相关上市申请文件。公司承诺自公告披露之日起一个月内，不再筹划重大资产重组事项 (含分拆上市)。IT之家注意到，海康威视筹划海康机器人分拆上市已久。公告显示，2021 年 12 月，海康威
-- **[井贤栋：蚂蚁集团将在 AI 时代加大在港战略投入](https://www.ithome.com/1/041/034.htm)**
-  - 来源：IT之家 · AI · 来源时间：12-12 20:20（北京时间）
+  - 来源摘要（截取）：IT之家 12 月 13 日消息，据睿见 Economy 消息，第二十四届《中国企业家》影响力企业家年会于 12 月 11 日-13 日在北京举行，金山办公 CEO 章庆元出席并演讲。IT之家从原报道获悉，章庆元表示，AI 其实已经发展了很多年，很多用户和企业也都开始在内部投入、使用 AI 产品。但他发现一个问题：员工个人用 AI 用得很开心，企业用下来，感
+- **[LG Display 将于 CES 2027 展示新型机器人显示屏，专为人形机器人打造](https://www.ithome.com/1/041/194.htm)**
+  - 来源：IT之家 · AI · 来源时间：12-13 17:03（北京时间）
   - 信源分层：媒体报道
-  - 来源摘要（截取）：IT之家 12 月 12 日消息，据新华社报道，12 月 12 日，蚂蚁集团董事长井贤栋在香港举行的 ATEC2026 科技精英赛总决赛上致辞表示，蚂蚁集团将在 AI 时代加大在港战略投入，围绕 AI 科研、AI 应用等领域开展探索，参与香港人工智能产业生态建设。井贤栋表示，香港拥有全球领先的金融体系、一流的科创氛围和具有全球视野的人才，又与大湾区深度联动。
-- **[惠普发布 Z2 Mini G3a 迷你工作站：最高搭载 AMD 锐龙 AI Max+ PRO 495、192GB 内存](https://www.ithome.com/1/041/033.htm)**
-  - 来源：IT之家 · AI · 来源时间：12-12 20:15（北京时间）
+  - 来源摘要（截取）：IT之家 12 月 13 日消息，LG Display 昨日宣布，公司将于明年 1 月在美国拉斯维加斯的 CES 2027 展会上，展示全球首款专为人形机器人打造的 Real-Face Display（真实面孔显示屏），同步展示新一代显示解决方案，旨在“重新定义未来移动出行体验”。IT之家从官方新闻稿获悉，这款机器人显示屏能够呈现自然、接近人类的外观以及逼真
+- **[仙工智能叶杨笙：具身智能不等“ChatGPT 时刻”，先把机器人放进真实场景](https://www.ithome.com/1/041/190.htm)**
+  - 来源：IT之家 · AI · 来源时间：12-13 16:51（北京时间）
   - 信源分层：媒体报道
-  - 来源摘要（截取）：IT之家 12 月 12 日消息，惠普本周新推出了一款 Z2 Mini G3a 迷你工作站，采用 AMD 锐龙 AI Max PRO 400 系列处理器平台，最高可选锐龙 AI Max+ PRO 495 处理器，并提供最高 192GB LPDDR5X 统一内存，面向专业 3D 设计、渲染以及本地 AI 模型运行等工作负载。这款新机预计将于 2027 年 2 
-- **[面向持续变化的长期工作：数字员工 Agent 的架构设计与落地实践｜AICon北京](https://www.infoq.cn/article/EL2XLV18hFXzxo9WIqo2?utm_source=rss&utm_medium=article)**
-  - 来源：InfoQ 中文 · AI · 来源时间：12-12 20:00（北京时间）
+  - 来源摘要（截取）：IT之家 12 月 13 日消息，在 GEIA 中国具身智能与人形机器人创新周上，仙工智能联合创始人叶杨笙在具身智能模型与数据论坛，发表主题演讲《加速场景部署，不再等待具身智能的 ChatGPT 时刻》。IT之家注：“ChatGPT 时刻”原指 2022 年 11 月底 ChatGPT 发布后带来的爆发式突破，如今常用来比喻某个 AI 细分赛道从技术探索跨入
+- **[MiniMax 宣布 M Plan 订阅上线 DeepSeek Flash 模型，比 M4 单独运行节省约 72-77%](https://www.ithome.com/1/041/188.htm)**
+  - 来源：IT之家 · AI · 来源时间：12-13 16:34（北京时间）
   - 信源分层：媒体报道
-  - 来源摘要（截取）：点击查看原文\>
-- **[工程师让 AI 接管账号 48 小时：交友匹配 49 次，仅两名女性识破](https://www.ithome.com/1/041/023.htm)**
-  - 来源：IT之家 · AI · 来源时间：12-12 19:01（北京时间）
+  - 来源摘要（截取）：IT之家 12 月 13 日消息，MiniMax 今日表示，近期部分用户反馈了 M Plan 中的 MiniMax M4 消耗速度问题。官方认为，目前解决这个问题的实质是提供不同价格档位的模型选择。但是太多的选择又会造成效果的割裂。鉴于 DeepSeek Flash 是目前国产最好的 Flash 模型，即日起，M Plan 订阅套餐除了自有模型，也正式支持自
+- **[SK 集团会长崔泰源驳斥 AI 泡沫论，预测存储芯片需求将保持强劲](https://www.ithome.com/1/041/182.htm)**
+  - 来源：IT之家 · AI · 来源时间：12-13 15:56（北京时间）
   - 信源分层：媒体报道
-  - 来源摘要（截取）：IT之家 12 月 12 日消息，据《商业内幕》今日报道，爱尔兰都柏林一名科技公司软件工程师 Maahir Sharma 让 AI 智能体接管自己的 Hinge 交友软件账号连续 48 小时，期间由 AI 自动浏览用户资料、选择匹配对象并发送消息，最终成功获得 49 次匹配，向 20 多名女性发出约会邀请，其中 6 人同意赴约。不过，这场实验也暴露出 AI 
-- **[Docker 首席产品官、纳德拉前顾问维洛索指责微软借 AI 安全计划打压开放权重模型](https://www.ithome.com/1/041/022.htm)**
-  - 来源：IT之家 · AI · 来源时间：12-12 18:56（北京时间）
+  - 来源摘要（截取）：IT之家 12 月 13 日消息，据 Businesskorea 报道，12 月 11 日，SK 集团会长崔泰源在首尔出席韩国银行与大韩商工会议所联合研讨会并与韩国央行行长申铉松对话，期间驳斥了 AI 泡沫担忧，预测 AI 与存储半导体需求均将保持强劲。崔泰源认为，AI 智能体和人形机器人的兴起正从根本上使 IT 需求与人口数量脱钩，预示着存储需求爆发式增长
+- **[三星考虑向韩国 AI 芯片企业 Rebellions 投资约 3000 亿韩元，双方合作关系有望扩展至股权层面](https://www.ithome.com/1/041/175.htm)**
+  - 来源：IT之家 · AI · 来源时间：12-13 15:31（北京时间）
   - 信源分层：媒体报道
-  - 来源摘要（截取）：IT之家 12 月 12 日消息，据 Windows Latest 报道，曾在微软工作 15 年、并担任过 CEO 萨提亚 · 纳德拉（Satya Nadella）顾问的马特 · 维洛索（Mat Velloso）近日公开指责微软，称其正借“AI 安全计划”之名打压开放权重模型。维洛索直言，微软之所以欢迎这类模型，前提仅仅是它们“永远强不到能与闭源模型竞争”。
-- **[丘成桐：必须加大基础科学投入，让科学家与 AI 和产业界共同发展](https://www.ithome.com/1/040/973.htm)**
-  - 来源：IT之家 · AI · 来源时间：12-12 16:32（北京时间）
+  - 来源摘要（截取）：IT之家 12 月 13 日消息，据韩媒 ChosunBiz 今天报道，三星电子正考虑向韩国 AI 芯片设计企业 Rebellions 投资约 3,000 亿韩元（IT之家注：现汇率约合 15.08 亿元人民币），以获取该公司的股权。据业内人士透露，三星电子近期正通过其美国法人，与 Rebellions 商讨投资事宜，目前市场讨论的投资金额约为 3,000 
+- **[Qwen-SVG离大谱，连声音都能Coding了](https://www.qbitai.com/2026/12/516721.html)**
+  - 来源：量子位 · 来源时间：12-12 14:51（北京时间）
   - 信源分层：媒体报道
-  - 来源摘要（截取）：IT之家 12 月 12 日消息，据《财经》杂志，12 月 11 日，菲尔兹奖得主、清华大学讲席教授丘成桐在特别主旨演讲中指出：“科学界对 AI 有很多不同看法。我主张 AI 仍然是个工具，我们做研究，是为了揭开大自然的奥秘。既然目标是求真，凡能帮助我们更快接近真理的工具，都该在合理的范围内使用。”目前，AI 虽拥有逻辑推理能力，但无法提出有价值的问题或实现
-- **[OpenAI 核心产品与平台负责人：GPT-6.3 Astra 能够根据时间要求调整回答](https://www.ithome.com/1/040/972.htm)**
-  - 来源：IT之家 · AI · 来源时间：12-12 16:32（北京时间）
+  - 来源摘要（截取）：纯代码Coding出有声视频
+- **[通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027](https://www.qbitai.com/2026/12/516713.html)**
+  - 来源：量子位 · 来源时间：12-12 12:21（北京时间）
   - 信源分层：媒体报道
-  - 来源摘要（截取）：IT之家 12 月 12 日消息，今日，OpenAI 核心产品与平台负责人蒂博・索蒂奥（Thibault Sottiaux）发文称，GPT-6.3 Astra 能够较好地响应用户提出的时间限制。索蒂奥表示，用户可以通过“我需要在两分钟内拿到答案或“这件事不急，你可以花 20 分钟处理，我更看重最终质量”等指令，调整模型的响应节奏和输出质量。据IT之家 12 
-- **[OpenAI 回应在华首家子公司“奥链”设立：为支持供应链运营](https://www.ithome.com/1/040/962.htm)**
-  - 来源：IT之家 · AI · 来源时间：12-12 15:49（北京时间）
+  - 来源摘要（截取）：机器人必须及时应对变化
+- **[听懂，正在成为端侧智能的“第一瓶颈”](https://www.qbitai.com/2026/12/516705.html)**
+  - 来源：量子位 · 来源时间：12-12 10:52（北京时间）
   - 信源分层：媒体报道
-  - 来源摘要（截取）：IT之家 12 月 12 日消息，国家企业信用信息公示系统显示，OpenAI 在华落地的首家实体公司“奥链（上海）供应链管理有限公司”（下称“奥链”）于 2026 年 10 月 12 日成立，由美国 OAI International, Inc.控股，认缴资本为 50 万元，其法定代表人、财务负责人兼董事为 Stephen Anthony Bonovich，
-- **[闫俊杰复盘MiniMax这一年：把公司拧成一个目标 - rceo.cn](https://news.google.com/rss/articles/CBMiP0FVX3lxTE5pelBsZzZjSHQ1Z0pFektDeE96NlQ0UjhEelZnQkt6WDlxUERFdEtsdzVUdXhJV2ZIbEw0NGZTMA?oc=5)**
-  - 来源：rceo.cn · 来源时间：12-12 23:51（北京时间）
+  - 来源摘要（截取）：从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”
+- **[京东这个Personal Agent，已经进化到替我尽孝了](https://www.qbitai.com/2026/12/516677.html)**
+  - 来源：量子位 · 来源时间：12-12 10:40（北京时间）
+  - 信源分层：媒体报道
+  - 来源摘要（截取）：把自家生态整闭环了…
+- **[DeepSeek上市传闻引发概念股躁动 浙大网新连板涨停 - 中华网](https://news.google.com/rss/articles/CBMicEFVX3lxTE8yMHBEQ2VWdmZ3SGYyNElTTldXZXFfRmkxeFBrOWNkT21ZaVdLQ2RhUktncEo4X0F4V1V2cE5TSU5NVUE4YXdmNDM0LTdnSThQamJJQlNxamxkZmYwQUc5ZFJSbmgtbWM3ZDZ6RklLcjc?oc=5)**
+  - 来源：中华网 · 来源时间：12-13 22:41（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：闫俊杰复盘MiniMax这一年：把公司拧成一个目标 rceo.cn
-- **[MiniMax M4 Economy：价格降低 25%，视觉输入不变 - OrcaRouter](https://news.google.com/rss/articles/CBMiggFBVV95cUxPMEZ1c21Fc3JxM082YlBZQ1JYWXF3S3pvLXU5WUhLdVI3ekd2RzJzZDFtbFpKVzJDTlpEYWVsS0liRWNoR0I2b1ZYSTVUSFR4ZnZfMUVjM2NhWm1xWElDSmdGZXFUd1ZYbDVDWEhFWXhpRUZIWFpEN0hpZldNVUVGbjhB?oc=5)**
-  - 来源：OrcaRouter · 来源时间：12-12 22:02（北京时间）
+  - 来源摘要（截取）：DeepSeek上市传闻引发概念股躁动 浙大网新连板涨停 中华网
+- **[DeepSeek Harness桌面版：免Key免费模型接入编程助手完整指南 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJRThha2hObXNGTFBwQjJDU1haNC1UbnhjUDdXTWZWeDd5eUUybEs5ZkhIc3BWdDhvaTY5enlLYXI0akhoU25Ib0tpb0dNUlRIdm9wT3dCVmh3YUg3OEhZ?oc=5)**
+  - 来源：CSDN · 来源时间：12-13 21:13（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：MiniMax M4 Economy：价格降低 25%，视觉输入不变 OrcaRouter
-- **[不止DeepSeek！多家头部大模型厂商正与华为昇腾展开合作 - https://www.mrjjxw.com/](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pcE9XQ05najNCemJmakY1MnZhQTRON2lxcjZCMk0tdVRaOE5HZDE3OFZsM01ZZlp4R0dqak5TQjhKV3ppTWlrcFNJYXBhS1lnNUtuNjM3OElMMF94TnV4M0ZNamhFUQ?oc=5)**
-  - 来源：https://www.mrjjxw.com/ · 来源时间：12-12 21:12（北京时间）
+  - 来源摘要（截取）：DeepSeek Harness桌面版：免Key免费模型接入编程助手完整指南 CSDN
+- **[华为举办2026昇腾开源软件大会，MiniMax、Kimi等公布技术适配与优化成果 - 新浪网](https://news.google.com/rss/articles/CBMifkFVX3lxTE9qWnZiVnJiWFFyd3VTMkd6Zks0c19xQzc0Tjlud1kyQktMdWd3VW54OE5URUJteUdKSVdWbzRULU1JTHEzVUFwaWlqTFVPeW5sM2dpNmhicmdpRi02ZDF0ZldMTXpjUTJvUmJlM3N0bnBTcmhwWW0zMklPRV8zUQ?oc=5)**
+  - 来源：新浪网 · 来源时间：12-13 20:44（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：不止DeepSeek！多家头部大模型厂商正与华为昇腾展开合作 https://www.mrjjxw.com/
-- **[DeepSeek Harness 0.3.0首个候选版本发布：支持QQ、Telegram、飞书等插件 - 手机新浪网](https://news.google.com/rss/articles/CBMicEFVX3lxTE8tS1d0X1VpRkt6UXBUX2VjTWhhMUt4WjRxaFo3Q1AzbUI4VkhjbXdrN3NkZW5PeHhEY19mekVpckZ6TTlPVG5wdG1ld0w0a1RaN1NuQ1FYTm9JbkZxeTI5VktEd09CZTlUdU9Pak5MRjE?oc=5)**
-  - 来源：手机新浪网 · 来源时间：12-12 20:31（北京时间）
+  - 来源摘要（截取）：华为举办2026昇腾开源软件大会，MiniMax、Kimi等公布技术适配与优化成果 新浪网
+- **[Kimi Work接入30多款办公插件，飞书钉钉全打通 - 手机新浪网](https://news.google.com/rss/articles/CBMicEFVX3lxTE9sUTNOdTdiR255eHRBN2tGSlRCSFNwSVNvNmdxc21sTGt6U0xGaER4WUZLMDFBSi00dmdycmFIUDk5ZTQ0Zmw3bnNCVjJiRC0yNE5PclpDUFlVQm5PZmtlbm40RlEwV1FQU2d1c1lzQWQ?oc=5)**
+  - 来源：手机新浪网 · 来源时间：12-13 19:31（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：DeepSeek Harness 0.3.0首个候选版本发布：支持QQ、Telegram、飞书等插件 手机新浪网
-- **[Deepseek冲刺2500亿美元IPO，AI大厂集体面临“现金荒”难题？ - PANews](https://news.google.com/rss/articles/CBMif0FVX3lxTE40MVBmUllWVWVtRzdaWktfOEEyWllFUVpiTlp0akYxTXRxVWRlZ1ZKaXFVY0dLUl83VDdXV083YldkZG5CQXBwRWtpd21ocEpqcVlCSllPTXZHTEh4Y0UtUkVoZmgtNmw2a1RmTHhKQ29iVVk4TGdlcnZLQ3I3T00?oc=5)**
-  - 来源：PANews · 来源时间：12-12 19:59（北京时间）
+  - 来源摘要（截取）：Kimi Work接入30多款办公插件，飞书钉钉全打通 手机新浪网
+- **[MINIMAX-W(00100)\_MINIMAX-W怎么样 - 热门讨论 - 雪球](https://news.google.com/rss/articles/CBMiVEFVX3lxTE40ZWo1MXZwcE4wdGx4aEtlRzZFRklIRXgxQV9tR1JxcERpYTAwblc1bWhfbk42Z3Q5TkVzMUhzd1FKVDdKZzZ6LWxXSjRDQnhMYUc2Nw?oc=5)**
+  - 来源：雪球 · 来源时间：12-13 19:28（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Deepseek冲刺2500亿美元IPO，AI大厂集体面临“现金荒”难题？ PANews
-- **[DeepSeek估值1.67万亿反超阿里巴巴，梁文锋或成中国首个万亿超级富豪。这背后，是中国企业家的集体托举 - 手机网易网](https://news.google.com/rss/articles/CBMiYkFVX3lxTE82TmVtYlJjdGEydVAzQVBSR3pqdll3bDdCNWxtQml1anhKSHJnQjRUVE5Gd2pFaXQ1U2FLTFJfTENvVWxybUpOUEZuQTBMQXRuRmJBXzAzUXQ0aF94bUZVWHp3?oc=5)**
-  - 来源：手机网易网 · 来源时间：12-12 19:48（北京时间）
+  - 来源摘要（截取）：MINIMAX-W(00100)\_MINIMAX-W怎么样 - 热门讨论 雪球
+- **[有传言称，DeepSeek或寻求2500亿美元IPO估值 - 三易生活](https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5UHc3czBQMHhMdkJrRjhOQXAtRXRkOW1GU2lWUzkzdHlkeUVVRkxURXdQNzhINTQtVWd6RVVpSG5Wd0t0eWhxZktjU1hFZWJSY2F3N3V3NXQ5c1ZXQ1hVc1J3LW82cXlL?oc=5)**
+  - 来源：三易生活 · 来源时间：12-13 19:09（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：DeepSeek估值1.67万亿反超阿里巴巴，梁文锋或成中国首个万亿超级富豪。这背后，是中国企业家的集体托举 手机网易网
-- **[DeepSeek计划以约2500亿美元估值进行IPO，超过阿里巴巴的整个市值。那么，阿里巴巴将何去何从？ - TIKR.com](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQ2hmU0cyaGlMclpUM2EtV2J3VHNCTHlvdjZrM0hFTEV2bVk1YzZ1ZXhvX3VnVm5XUlJqY1A3QWJjRHZ3UXJuTEZyMnYwRTBRamxwUFpXd3hZLWNpQnA3SXlERWtuWmNuV3NnazVjeTJCQjZFbjdnTkc4RWlpaDVIWE9QM3B2RjhheWJTeW5KUGstY0NKd0VndTRhYnIzU1VpU1pQMWszLW54YjNfd0V5OEZ0UkFBcUJHM096VGozbjRKUWI2ekFZdEdhZFFSRkl6dkswdTdqdzM?oc=5)**
-  - 来源：TIKR.com · 来源时间：12-12 19:26（北京时间）
+  - 来源摘要（截取）：有传言称，DeepSeek或寻求2500亿美元IPO估值 三易生活
+- **[DeepSeek Harness 桌面端与Web端安装及排障指南 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5yZVVNRy11VUxWNWxrUVV3Ykh5V2QzUWtlV2JObWpKYlprV0JkT3pPckw5MWQ2a0piWlp5cHU1Z0NLc0lFQVZoODEzUThxNGRiX29zMFdUNmwyRmZhUzVV?oc=5)**
+  - 来源：CSDN · 来源时间：12-13 19:00（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：DeepSeek计划以约2500亿美元估值进行IPO，超过阿里巴巴的整个市值。那么，阿里巴巴将何去何从？ TIKR.com
-- **[豆包丝了，雪地手写体把“智障”变成了小笨蛋\|豆包\|AI 生成\_新浪新闻 - 手机新浪网](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9NNGdKMTFFNHNWTWJoZXZCb1FhaFdjaG9LWXN1Wi1sZDFENHduT3o0MzlVY1lsZXg5Vk9jSThnSDdCaUpIdHFZR04wNnJrX3dCTEtUWmRDUlY2S1IxQWdBbWM2UQ?oc=5)**
-  - 来源：手机新浪网 · 来源时间：12-12 16:54（北京时间）
+  - 来源摘要（截取）：DeepSeek Harness 桌面端与Web端安装及排障指南 CSDN
+- **[华为产品这一次真的要改变中国AI科技了，要进军10T级？且国产大模型已组团加入昇腾军团，下周国产替代怎么看？ ​ - 手机新浪网](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5OTzlpMVBvWDlQTUtwQVFRT2luUGN6SGQ0blNfWE54Mlk0ZWE3ZG5GZjFsRzY3YWdaQ1B3amoxVEthYVpPcDltQjFjR2prVG1JLTROUjZrVDM1dFA1QlVobHJFYw?oc=5)**
+  - 来源：手机新浪网 · 来源时间：12-13 18:59（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：豆包丝了，雪地手写体把“智障”变成了小笨蛋\|豆包\|AI 生成\_新浪新闻 手机新浪网
-- **[Qwen-SVG离大谱，连声音都能Coding了 - 智源社区](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBfNW05Tkt1SXAyMjhJVlFweEF2eEE0aGEwbjFQa3VaZXZueHZMZnZWRDRFZGRCWmlIMk5NOE9uaFBOeUZseXA3Qg?oc=5)**
-  - 来源：智源社区 · 来源时间：12-12 16:40（北京时间）
+  - 来源摘要（截取）：华为产品这一次真的要改变中国AI科技了，要进军10T级？且国产大模型已组团加入昇腾军团，下周国产替代怎么看？ ​ 手机新浪网
+- **[不止DeepSeek，Kimi、Minimax等多家大模型厂商加入昇腾“军团” - 新浪网](https://news.google.com/rss/articles/CBMifkFVX3lxTE9LbEZEZUFmZV9BUHlEaXRsMUo1SGJlb2swM29IUzFJa0RCeU9vUHN0RWFmOHk2NFZaUC1zRDQ1NlJNZThZSFdGRkVfaV93QkRpN1UyS0M1V3NLRndadWh2LTRMbldNdHRtc3RMS3VabWtMajh1VkNFYktJZzRTQQ?oc=5)**
+  - 来源：新浪网 · 来源时间：12-13 18:08（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Qwen-SVG离大谱，连声音都能Coding了 智源社区
-- **[走进千行百业，AI需要一套全球通用语言 - 观察者网](https://news.google.com/rss/articles/CBMibEFVX3lxTE1OZ1RaYThzM3lXeGNPek8zYlo5YkNrWHlESHAtMlNZV2Q0NzM3VGM1VFM0clBmTjlNeHBZanl1ME5oVnNaOGI0MXhPZVRNQXF4cy0zZWxFVDNjYXhza2hBVk01dGtDdlBySXF2UA?oc=5)**
-  - 来源：观察者网 · 来源时间：12-12 16:12（北京时间）
+  - 来源摘要（截取）：不止DeepSeek，Kimi、Minimax等多家大模型厂商加入昇腾“军团” 新浪网
+- **[DeepSeek许愿式编程落地：语义场驱动的代码生成新范式 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5UVNmWGpLSFRZSlFzX1o2eldyYnhtcnRBZlFGSVE0ZkJWTUlyTk1idGdWSVJKUG5BTDYzWTRTbGdndTFmQko1X0FhXzh5cTVBc3Z1QzFUVTZFYkNLX2Zj?oc=5)**
+  - 来源：CSDN · 来源时间：12-13 17:56（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：走进千行百业，AI需要一套全球通用语言 观察者网
-- **[牛！这家西部国资，参投了DeepSeek - 凤凰网](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ycjc1elQ5OFVpRU1QVFhQRVUwSGhFeHQydnBsM09NTUtoSWhWMkpnOGVtd2tsUktIaUY2azVOOEpLTWdPMXR4WWRULWJIV3Nf?oc=5)**
-  - 来源：凤凰网 · 来源时间：12-12 15:49（北京时间）
+  - 来源摘要（截取）：DeepSeek许愿式编程落地：语义场驱动的代码生成新范式 CSDN
+- **[Kimi K3.1 Pro深度解析：面向真实办公场景的高可靠AI协作者 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE05UkwyQ242UjRTSHh0TE0wY1BST29QM2VWSVJsdmVFaXpFLUNzMlhJaEJZc3hIamtxVzdzbWFCOWxPeThLN1Qyd1ZybXdfTklMTWFLdkpuNndvSklmWTlB?oc=5)**
+  - 来源：CSDN · 来源时间：12-13 17:25（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：牛！这家西部国资，参投了DeepSeek 凤凰网
-- **[中国AI或走差异化发展，硬件设备领域将现更多“DeepSeek时刻”--摩根士丹利 - TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTE5JakRHSFdXLXpraXlPNU9EaXMtZTc3X0dienluX1hKaHR5SnU4UnJWSHFTRy1HZVFrdUhDWTJFbXJJaDlUUW8wdktHZFFaQ2ozRkpRNEFTNFVfSk9HVjdJMURlZFNKcEFQdWNUUEttaXpmVjdwZzE0?oc=5)**
-  - 来源：TradingView · 来源时间：12-12 15:28（北京时间）
+  - 来源摘要（截取）：Kimi K3.1 Pro深度解析：面向真实办公场景的高可靠AI协作者 CSDN
+- **[DeepSeek寻求2500亿美元IPO估值，拟2月前申请科创板上市 - DW.com](https://news.google.com/rss/articles/CBMi6gFBVV95cUxObUo1Q0htOGNPSWJqUE1LZDB1VUJ5b0FNM3dNUEhRWTE3Y0gtdzNLYlFlNEpNNERqU0h0MEhSMXYtUTdwOXVlVU13Q3A1UXRyV3FZYkZwWmt2UExhRk5Nc2JnSFlWQjNNRHh1SGVRYzhmWFZTMmVOci12R1Bub0ZFV2x1eWtCQkxDdHY1R1J1MjhXcl9qNzhuUUxfVHNiRVpIZEpEZVZYa2lQdXVHN1dCRlZtdjJrWVBSWjJJX1c3VEVhSXlLUGlrQ01ya0lfVGhCdGFXMDc3ZGVZUmdiYWVXb1czLTlqbDdSeEHSAeoBQVVfeXFMTkRsYTZKWV93NldZenBuTUcza0d3ZmdJMkpTOXRVNmswYlduV2sxOS1yS09aQTVuU0N6YkpMSXlnRVFnenhCc1hUVzk5ZEd1ZHRaVWxMS3diTXdZa2gwN3dGNGhSNWxxUlZQOC1xdlZ0RzFidkxSRE1LWHFrUmFtNmVJMnU4YTlvQUtsX0hyWTN3REZYYTktRUQ1ejVXbHM5SjR4cGR0N3VGZHItZVZBcFQ3bk1Cb1FEbm5vZlVhcVVSWWhOU0FlZnlxcGZxbE1PeGRtOC0zTG1MeUJQRXVwdFFiTUpoWlNJVVRR?oc=5)**
+  - 来源：DW.com · 来源时间：12-13 16:42（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：中国AI或走差异化发展，硬件设备领域将现更多“DeepSeek时刻”--摩根士丹利 TradingView
-- **[月之暗面Kimi 与华为昇腾完成K3.1 Pro 超节点训推适配- 产业链 - 光通信Pro](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5hcGg5dnZMUlF2Nm1MSk1UdXc2Wm9FazFSdkxkTkhFMjVZdTFyTXVxYUU5TGRPODExZmhWVFVmS0JVZ01UamtKYzdKUzRzdThtY3BBSVRTNA?oc=5)**
-  - 来源：光通信Pro · 来源时间：12-12 14:46（北京时间）
+  - 来源摘要（截取）：DeepSeek寻求2500亿美元IPO估值，拟2月前申请科创板上市 DW.com
+- **[MiniMax订阅官宣上线DeepSeek Flash - 凤凰网科技](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBybWUwaVdoOURudk9DOFlLaGZVRV94Ny1CejhIX1ZlV3o3UFVFTFY3RVlzNGprSl9PNDBTVjdxN0oxWGt5bVRNenNsYlg?oc=5)**
+  - 来源：凤凰网科技 · 来源时间：12-13 16:35（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：月之暗面Kimi 与华为昇腾完成K3.1 Pro 超节点训推适配- 产业链 光通信Pro
-- **[Kimi与华为昇腾完成K3.1Pro超节点训推适配 - 36氪](https://news.google.com/rss/articles/CBMiYEFVX3lxTE8yYmJXbUZKRTVGNzNZbnNyWXdHZld4WDRWdDlqeDZ6NGhDajVGSDlEcnQ0TmJub0F2Z2JlVGp4ZE1SLS1teVZIRENZejQwTGNHODJKNTRXaEkxWGtNZkNmMw?oc=5)**
-  - 来源：36氪 · 来源时间：12-12 12:55（北京时间）
+  - 来源摘要（截取）：MiniMax订阅官宣上线DeepSeek Flash 凤凰网科技
+- **[MiniMax宣布M Plan支持DeepSeek Flash模型 - TradingView](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBMDRHQkhkWDVUeFZmVXVxSndLU3RtS2pBZzZVZmtVT3RYTjByNXhZM3RwV3hCSGNDM1JNUExScF81eDZTV0M0a25ZUkdXSk9fenFXVkFUbzM5cEFDRGFfSjZNaWF6Z0E?oc=5)**
+  - 来源：TradingView · 来源时间：12-13 16:21（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Kimi与华为昇腾完成K3.1Pro超节点训推适配 36氪
-- **[四大AI分析多特蒙德vs奥格斯堡：三家看好主胜，Kimi防平 - 懂球帝](https://news.google.com/rss/articles/CBMiV0FVX3lxTE4tUzVJYnRGV0I4R3lPMVZEN2hkYi1pRTZxcXJweVhOa1AtZjFVU2dyRXk2eHJ1am9veHFFZlRDNDRqVy1obEl5TTFYWHpNYkFGLTM1aEZYVQ?oc=5)**
-  - 来源：懂球帝 · 来源时间：12-12 12:11（北京时间）
+  - 来源摘要（截取）：MiniMax宣布M Plan支持DeepSeek Flash模型 TradingView
+- **[七家国产大模型加速适配昇腾，DeepSeek已承接真实流量部署- 7×24 快讯 - 金股讯](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5qVjlLeHJkZTIwRGEta2RJMlppLWU2OTJOVV8xRU53YWg4X2NORFc2WWtuQzhqVEg2N0lTV3BRQ1JFMVc5UF9DcGJaa1JpZw?oc=5)**
+  - 来源：金股讯 · 来源时间：12-13 16:18（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：四大AI分析多特蒙德vs奥格斯堡：三家看好主胜，Kimi防平 懂球帝
-- **[DeepSeek预测：意甲榜首天王山！拉齐奥vs罗马，马伦诺斯林对轰，蓝鹰2-1险胜红狼登顶？ - 新浪网](https://news.google.com/rss/articles/CBMickFVX3lxTE80RmMxeWtMamptVHhHTUFxb18zVDNlWFdNNHZOOHVSTFJlTFdVbnBfa294YWZUMHN3Q1ZNaXFRUVdLT1NpcTJHTjZVMlozYXJ5N0xybkFZWDIyWDk1TTlOdk42UURIRVNRVVM0NGE5eDRHQQ?oc=5)**
-  - 来源：新浪网 · 来源时间：12-12 11:57（北京时间）
+  - 来源摘要（截取）：七家国产大模型加速适配昇腾，DeepSeek已承接真实流量部署- 7×24 快讯 金股讯
+- **[月之暗面Kimi与华为昇腾完成K3.1 Pro超节点训推适配 - 新浪网](https://news.google.com/rss/articles/CBMifkFVX3lxTE81Z2hhUTctY2Vwc0lNV1drSGsyYk02alZBdHhmVHUxOGRlU29EcFJqT0dIUzVnd3ZjaDVTREwzSnhrOTE3MkJUTzRHWjNETnZ6NXJpTlF1NlBzR0s5RW5JUHIyS2VjU0dPNjloVGVjZXNyaHUya2xZMnVCMWZLUQ?oc=5)**
+  - 来源：新浪网 · 来源时间：12-13 16:17（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：DeepSeek预测：意甲榜首天王山！拉齐奥vs罗马，马伦诺斯林对轰，蓝鹰2-1险胜红狼登顶？ 新浪网
-- **[宇树开源了16项绝活儿！DeepSeek Harness上也能用 - 凤凰网科技](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1PREhFdm5SYlZQZlN3UWxibWU4V2pURS1RaURRd25PS3BoUkxNdG1UMDh5UFJIOWtjVXF0LTVlR2NkTzNhRGkxZTUtMDk?oc=5)**
-  - 来源：凤凰网科技 · 来源时间：12-12 11:08（北京时间）
+  - 来源摘要（截取）：月之暗面Kimi与华为昇腾完成K3.1 Pro超节点训推适配 新浪网
+- **[本周港股大模型股领涨，MINIMAX-W反弹超160% - 财富号](https://news.google.com/rss/articles/CBMia0FVX3lxTE90QUxkb3JCdDBJbzl5OEV0UjdMdUZicndwakh6ZWNtZDd4clpQdVFpa2NNc2hFLWZmM3dzYTlVZEJlWlRGbWktRk5GQWxCNEJNZkQzLWQxclVER2p2Z1NTYk01ZmF3ck1OOGNB?oc=5)**
+  - 来源：财富号 · 来源时间：12-13 16:17（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：宇树开源了16项绝活儿！DeepSeek Harness上也能用 凤凰网科技
-- **[成都国资通过参与基金投资DeepSeek - 36Kr](https://news.google.com/rss/articles/CBMiXkFVX3lxTE93aV9tdXNWWW1nZ0JxMGxzZ2VzZTZiVGx3SjdnUXJZQmVkUGtMNmRZZWZYRUNBdDZjV0VRaDYzMmd2NFNXd3pVRHROWTlyaFlZa0N3LVozWFV0N19Db2c?oc=5)**
-  - 来源：36Kr · 来源时间：12-12 10:25（北京时间）
+  - 来源摘要（截取）：本周港股大模型股领涨，MINIMAX-W反弹超160% 财富号
+- **[MiniMax订阅上线DeepSeek Flash模型\_7x24快讯\_新浪财经 - 手机新浪网](https://news.google.com/rss/articles/CBMiS0FVX3lxTFB3VmpRaWRKbmdQaGM0UlBzT1J0a1pyMVZhNTJzcXY5emZRb19FSjJ2c1d2UFRva3dpUk1hdTVZRmE4VzJNbXVkc2Zkcw?oc=5)**
+  - 来源：手机新浪网 · 来源时间：12-13 16:13（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：成都国资通过参与基金投资DeepSeek 36Kr
-- **[OpenAI首次在中国开了一家子公司；DeepSeek计划在明年2月初前提交IPO文件，目标估值约2500亿美元丨AI周报 - 创业邦](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5NZ0JFYUxnNm5vVWVLRV9tTmgwQ2ZHRmF1RFV6VzRsNkpjMkFWZFpjdVh5N2hrejF0bTVNckRLbTNHSHZxblpIQ1FTcFZ6Vm9ZOFZR?oc=5)**
-  - 来源：创业邦 · 来源时间：12-12 10:11（北京时间）
+  - 来源摘要（截取）：MiniMax订阅上线DeepSeek Flash模型\_7x24快讯\_新浪财经 手机新浪网
+- **[显存不够，SSD来凑！古早RTX 3090硬跑DeepSeek V4.1 Flash - Sohu](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZZUhSOHpmLXlEbmdvNXpWcFJUR25qOE1lN1pWdURXMy1Id2M1bGZKSEVIOE5CVDVHdFFYYmMtSGFkR0pDTWV2N1JZQ29xX3g0Unc?oc=5)**
+  - 来源：Sohu · 来源时间：12-13 16:04（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：OpenAI首次在中国开了一家子公司；DeepSeek计划在明年2月初前提交IPO文件，目标估值约2500亿美元丨AI周报 创业邦
-- **[Kimi K3.1 Pro深度评测：长文本与推理能力全面升级，多模态融合更实用 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hZ3JNS0hEbFBybTM1OEUxNGI5a0tPNFBiV25IQ2NlOWtwUFp6MkN0RlJQQzZYU3U3cXI0NnQwX0VzQkpSUXNzaE9ubUlKVTJrelJ0R2lpZFg3LVg2V0hn?oc=5)**
-  - 来源：CSDN · 来源时间：12-12 09:32（北京时间）
+  - 来源摘要（截取）：显存不够，SSD来凑！古早RTX 3090硬跑DeepSeek V4.1 Flash Sohu
+- **[极简RAG架构：FastAPI+Qdrant+DeepSeek企业级落地实践 - CSDN](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kaXpUbEl3Mkk5SUJPcmlnYUZHX2NDNDRmaWprZ3BnOFV3eVZHcnNnc0xPWVhXeUJhUGFjSnRlOEdzUjVlMktGTkFSS2oyaTd4Mm44Nk1QXzBqM0NmYmI0cQ?oc=5)**
+  - 来源：CSDN · 来源时间：12-13 15:58（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Kimi K3.1 Pro深度评测：长文本与推理能力全面升级，多模态融合更实用 CSDN
-- **[DeepSeek的Harness，为何是一头黑色鲸鱼？ - 36Kr](https://news.google.com/rss/articles/CBMiTkFVX3lxTFB3eWhFSnZFZDUzSmVJZUZPZ0hNTWpMRjlMVGVOS0U2R2pOeTFaQlRHNExQR0QxMlFDdTh0N09tRjVMSkdLazBRVUROU1RKQQ?oc=5)**
-  - 来源：36Kr · 来源时间：12-12 09:16（北京时间）
+  - 来源摘要（截取）：极简RAG架构：FastAPI+Qdrant+DeepSeek企业级落地实践 CSDN
+- **[卸载Cursor，用VS Code+Roo Code+DeepSeek免费替代：完整迁移指南 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE04dGNhTDhiTHlNd18wRjA0WEowVmRlUFpoamExaVczTXRXMnNWT0U5WkZZaURQSmI1NWRaWTE2MjJxa1BiN2g4Y2pWNWRmVWpFV3ZIYnRsWWlVdEFHY05B?oc=5)**
+  - 来源：CSDN · 来源时间：12-13 15:52（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：DeepSeek的Harness，为何是一头黑色鲸鱼？ 36Kr
-- **[豆包大模型接入Cursor，这波操作到底香不香？ - CSDN](https://news.google.com/rss/articles/CBMiXkFVX3lxTE43aHh2RnBYQTNaVG1pNHF4bW1SOVJreDFkM1RhWG42WGVSeWc4Y1NGazNqcTZfQ3hYSlpuNDZULWFpUkVDYzZSYTlwaV9vS0hHSWMycnZ0VzdNTlBJZ0E?oc=5)**
-  - 来源：CSDN · 来源时间：12-12 09:15（北京时间）
+  - 来源摘要（截取）：卸载Cursor，用VS Code+Roo Code+DeepSeek免费替代：完整迁移指南 CSDN
+- **[Asian Chip Stocks Slump on AI Funding Worries; MiniMax Soars… - Longbridge](https://news.google.com/rss/articles/CBMiW0FVX3lxTE11NkgxQXJjUDExVnlVT1p5eGxIRDQ0WDJIelByek41c0QyRV9kQ091NnJqQmNGWGVObGpvVTMtRURKUmpSTFF3NG40VDdKYTZ6ZjdaQ3VrWVJ4SHc?oc=5)**
+  - 来源：Longbridge · 来源时间：12-13 15:52（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：豆包大模型接入Cursor，这波操作到底香不香？ CSDN
-- **[大模型比拼性价比 词元经济优化重塑AI格局 - 经济参考报](https://news.google.com/rss/articles/CBMigAFBVV95cUxObktIQjlaM0JMU0ZsOXEwbUdNT2NpMlZ0M0ZWRG9JNzdSRGg3X21zUFlhaW9GRmk0a0RNYm1ENGlaRHhHYUlYZmVBZTF1NktZR3JkMkJJcHdKWmQ4eE9hMXRqNlNnMGdVc3VnbVJGUVJMWWhFQ1pienpnWmtDRUVVSg?oc=5)**
-  - 来源：经济参考报 · 来源时间：12-12 08:54（北京时间）
+  - 来源摘要（截取）：Asian Chip Stocks Slump on AI Funding Worries; MiniMax Soars… Longbridge
+- **[从生成到工作：豆包工作如何让AI真正完成任务 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9SSUtmdmh2U09hM0czNHZmdDdTd0l4NV84S0lSTlhfQjZ0X1dHdE85NGhYaUVHbG82OUNWMG0xMHJtOGJyeHJQSGJqUXR5V1Mtc0xVZm4wV3JEQmZIMXNv?oc=5)**
+  - 来源：CSDN · 来源时间：12-13 15:50（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：大模型比拼性价比 词元经济优化重塑AI格局 经济参考报
-- **[成都国资，入局DeepSeek - 观察者网](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ta2RtenlidlNsUGlnS3dTM20zUFdrX084NDhDRloybXdHM1N1QUZOREppUDNYeGhyd3JTRktkT2tfM3FlNnZSbkNNNnRtS194QW1sMlRKRmliQUFYRnpaelM3Y2FUQQ?oc=5)**
-  - 来源：观察者网 · 来源时间：12-12 08:42（北京时间）
+  - 来源摘要（截取）：从生成到工作：豆包工作如何让AI真正完成任务 CSDN
+- **[免费替代Cursor：VS Code+Roo Code+DeepSeek实战指南 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE55MGdvNG5sa2Jfby12bURRZC1DcnFIbi05dTZzVThYZFBrXzBPQ3E5NzBnel9qbF9uT0lXa3FJVWJfdlJrY3pZaEZFU1lGWXV3ZEcta1RLN3RTSzc0dFpz?oc=5)**
+  - 来源：CSDN · 来源时间：12-13 15:38（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：成都国资，入局DeepSeek 观察者网
-- **[豆包模型接入Codex CLI，这波操作有点东西 - CSDN](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wYUppTjVkRTNuUnZFVVVFMFp5NHZzRGZWNkxQT2FjUkNxSVlCb0ZpeXhKcmtpQWpQX3RNa2tGLXdXQ3h0dzdtcVNPTS01cTFMWDZVTm5SbUxhTXNkWGc?oc=5)**
-  - 来源：CSDN · 来源时间：12-12 07:52（北京时间）
+  - 来源摘要（截取）：免费替代Cursor：VS Code+Roo Code+DeepSeek实战指南 CSDN
+- **[DeepSeek预测：尤文图斯主场3-1狂胜蒙扎！沃尔特马德领衔，斑马军团碾压保级队？ - 新浪网](https://news.google.com/rss/articles/CBMickFVX3lxTFBhMDBUSEVGcnplUHBWWjV5WDZoUGctQlVrUnJyS2gzTkp1N1IzRThfQ2VBMGVOMnZFcTRwRVZ5T2VUUXlQRUQtbFVaUlgzS0pXM0pGYWRTNm1zQUtvQjUtMklkcWZQd1JqTW9YaHdyYW02QQ?oc=5)**
+  - 来源：新浪网 · 来源时间：12-13 15:33（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：豆包模型接入Codex CLI，这波操作有点东西 CSDN
-- **[成都国资通过参与基金投资DeepSeek - 大河财立方](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9KX0hvaXFrWHpONU5WTktmSVFjYk1ZRHV2X2R0MHhpWmVETTFnZlh3NlpEczA2T0VjcFZJWUkyTnlnLXNXbnFpaGhobWpRa2ZickdV?oc=5)**
-  - 来源：大河财立方 · 来源时间：12-12 07:38（北京时间）
+  - 来源摘要（截取）：DeepSeek预测：尤文图斯主场3-1狂胜蒙扎！沃尔特马德领衔，斑马军团碾压保级队？ 新浪网
+- **[昇腾与国内多家大模型厂商公布合作进展 - 新京报](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kVGRYVXJWd0llNlJscVBLRV9NWV83ZTVIOTR5MHlLcHVwRkhTbVdLdm5qVEdSZ3NITGJrRmNoa2hMVHJvajh4dWttLV9xZ05VQW45dC1wTVF5UVZIQ3BNeTBrVGQ?oc=5)**
+  - 来源：新京报 · 来源时间：12-13 15:33（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：成都国资通过参与基金投资DeepSeek 大河财立方
-- **[豆包大模型接入Codex CLI，这波操作到底香不香？ - CSDN](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1LXzRqUXk2R0NnRzUwYU5sVkdpWFhMeFNkby02clBlVDlJTDFoeDU0OVRTNHJ5c285S2VCdG5JMHpLajN4U1NOUUsyamJqN1hBWnphWXFCVUNvVy1JX1E?oc=5)**
-  - 来源：CSDN · 来源时间：12-12 06:21（北京时间）
+  - 来源摘要（截取）：昇腾与国内多家大模型厂商公布合作进展 新京报
+- **[本周港股市场大模型股涨幅居前 MINIMAX-W较年内低点累计反弹超160% - Sohu](https://news.google.com/rss/articles/CBMijAFBVV95cUxOc3JwRkVZOEpTRG45a0RUZVdOd3IzcmI2QmVRcGUxUzBaS0FvaTlhR0lSUzFtN1N3aTlrOGJlMmZEbUdxR1M1Z2xMVGVRMjR4ajJDMlNzaGQwdXh4V3BJN2NXNEI3OGN3T1lXRXJHUzduVm5XMVYtWFBJa3JUc09RM0pOVjdZSEtIUnlROQ?oc=5)**
+  - 来源：Sohu · 来源时间：12-13 15:03（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：豆包大模型接入Codex CLI，这波操作到底香不香？ CSDN
-- **[GPT-6.3 Astra 对比 Kimi K3.1 Pro：开放权重能换来什么 - OrcaRouter](https://news.google.com/rss/articles/CBMibkFVX3lxTE8teXdYM3FtSW5nbXB0cGo1ajNTVllQdmNjV0VGYkpYTVFvaXpWeFlrZ3ZWbVo2N0YyRWFUM0tNOUdRU3llejlhaEZxSi1lbWpEQ0h6dmgxdjR4SG9IVkZjVzRKNUY1NGRzZmUxcEpn?oc=5)**
-  - 来源：OrcaRouter · 来源时间：12-12 04:58（北京时间）
+  - 来源摘要（截取）：本周港股市场大模型股涨幅居前 MINIMAX-W较年内低点累计反弹超160% Sohu
+- **[跨平台AI技能共享：一套代码适配DeepSeek、Codex与Claude - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hTHEzcHBEalcxdzhpbDlOeFppNWpyY3d4ejFLeGV2VS1IQ3lDZXdHanRVMEoxSzVJLXhzMldNYjlnZFdPTllkdG9zNlVkUFhpSElxanNNbDRDb1YxaWdF?oc=5)**
+  - 来源：CSDN · 来源时间：12-13 14:54（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：GPT-6.3 Astra 对比 Kimi K3.1 Pro：开放权重能换来什么 OrcaRouter
-- **[GPT-6.3 Astra 对比 DeepSeek V4.1 Pro：目前尚无此模型 - OrcaRouter](https://news.google.com/rss/articles/CBMic0FVX3lxTFBTTTZjSUp0UzJMQjRCQjVKMDVSc3k3OXN0SnJjUlZyYm84Y3B5UUVnd1JVR3llR3VMbkVZNkRvOThvSUdOMmdyRXhTRzFLTTVaWFRvemJ5bjhrejZkdEN1bUhnS1E3a0w3dFh4X2RrVmtiQTQ?oc=5)**
-  - 来源：OrcaRouter · 来源时间：12-12 04:45（北京时间）
+  - 来源摘要（截取）：跨平台AI技能共享：一套代码适配DeepSeek、Codex与Claude CSDN
+- **[阿里正在摘下“豆包手机”们的大结果？ - 手机新浪网](https://news.google.com/rss/articles/CBMickFVX3lxTE5iZmVDaGJNNjJXZnpFUmlRbHlpTmY0WTBsZ0pyX1dvMTc4bFF4OXRBaE5zZjFoWEFXRFY1X3lrVHlqX0k0Zl9kdThSMDl0OUhQUFVhaEUxVy1WMmd4UG9GMmVpSU9pWHNmX3RQaTV5WGdkQQ?oc=5)**
+  - 来源：手机新浪网 · 来源时间：12-13 14:46（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：GPT-6.3 Astra 对比 DeepSeek V4.1 Pro：目前尚无此模型 OrcaRouter
-- **[智谱(02513)出现大手卖出8.57万股，成交价$377.8，涉资3.238千万 - AAstocks](https://news.google.com/rss/articles/CBMicEFVX3lxTFB3akhNWUdGZnhmUkZQN0o4dm5Mb2prTEF2RTFmUldwZHAxMVFQdHhLVkgwNFlZb0tQcTVMSFI5ektKUVdTalQxb0VRWmtuVlNLOG8xd0xTaktYa3V1ODl6UDBMbkpYUVVXLVRfUlBnbGw?oc=5)**
-  - 来源：AAstocks · 来源时间：12-12 04:24（北京时间）
+  - 来源摘要（截取）：阿里正在摘下“豆包手机”们的大结果？ 手机新浪网
+- **[AI竞争新阶段：国家数据集团、DeepSeek推理框架与OpenAI融资的产业变局 - CSDN](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1OWXJLRVJTbVU3VmJsa2IzOFlsX1poN3B1OFpnZUFsRk9zSHhPRk5zVFdnMl9UQWh4NTlmQl9OQmdrM0Q1RmU5WEtsblNzOXJKbnBfM2tfMFptLTlKcmR1Yw?oc=5)**
+  - 来源：CSDN · 来源时间：12-13 14:43（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：智谱(02513)出现大手卖出8.57万股，成交价$377.8，涉资3.238千万 AAstocks
-- **[DeepSeek为什么盯上了机器人？ - 机器人大讲堂](https://news.google.com/rss/articles/CBMiTkFVX3lxTE51NHRuMTdGd0tRV1dYTDRtOURqS3JRTV9uTjg1QUdueFk0UWx5ZE1KaVhpMmdaMy1JUlRkVVpKV2p3TVZWLVZNQW1tb0lCQQ?oc=5)**
-  - 来源：机器人大讲堂 · 来源时间：12-12 02:43（北京时间）
+  - 来源摘要（截取）：AI竞争新阶段：国家数据集团、DeepSeek推理框架与OpenAI融资的产业变局 CSDN
+- **[本周港股市场大模型股涨幅居前 MINIMAX-W较年内低点累计反弹超160% - 新浪财经](https://news.google.com/rss/articles/CBMieEFVX3lxTE1MOGxvLUVZN2JMa21XNEszVXdPRVBIZjlrZ1dKYjU1VUdiRTk1Ui1QVDFFdW1MY2lsSjZhVFFTazl0dldka3B1WlRGNktYLW5LeXc5bnNfak1iZTRGU2p6Yjg4cTYwS0ctZmYwdFhrN2NLa1NLc0EwcQ?oc=5)**
+  - 来源：新浪财经 · 来源时间：12-13 14:43（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：DeepSeek为什么盯上了机器人？ 机器人大讲堂
-- **[智谱(02513) - 最新资讯 - 雪球](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1DZkxUV3pYQll1Y3VuTU0ybXdSaklhYkpwUW4wOGVPTG80U2R4YTZ5Q1ZLTUhsd21VelNVeVJkYThHaEhqR25WUHpudw?oc=5)**
-  - 来源：雪球 · 来源时间：12-12 02:22（北京时间）
+  - 来源摘要（截取）：本周港股市场大模型股涨幅居前 MINIMAX-W较年内低点累计反弹超160% 新浪财经
+- **[DeepSeek Flash落地、Meta开源816B、芯片涨价：AI应用层的生存指南 - CSDN](https://news.google.com/rss/articles/CBMiYEFVX3lxTE95Z3ZDZ2RlMTVsX3lnc1daZy0xRlA5ekF0RTEtbTVxdWRNV0ZXWFotd2c5UFNOd2c2bWNhZE93Q1FxYVJqb2FWVEZQV0Uxa0tiUE55bFlPY3Bra1drU2tIXw?oc=5)**
+  - 来源：CSDN · 来源时间：12-13 14:42（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：智谱(02513) - 最新资讯 雪球
-- **[DeepSeek被曝冲刺IPO，目标估值1.67万亿元 - 东方财富网](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhbjVzLWN4WXlTZTJxUU9vakloUFctQzRMYkp5cFhOby1lZklxaUp1TEU3bmRxZUoxRFBBcUJzTWEza1ZpMEI3VmF5QVgzUXdqOGVVUkc5U0VsV29SRlI3NVdxTE1Ydw?oc=5)**
-  - 来源：东方财富网 · 来源时间：12-12 01:45（北京时间）
+  - 来源摘要（截取）：DeepSeek Flash落地、Meta开源816B、芯片涨价：AI应用层的生存指南 CSDN
+- **[DeepSeek-V4.1-Flash模型如何驱动项目级AI协同开发 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Qc0ZqOHMzZHpIT0E2d3RlT3BUX21MQ0VOUE1rMnQ0MXoxRFJwWFBndzFnNUxhcVNYS3dUSUFTdUNHeHZ4NFZzZlhUQVhNRlItOHJ4VmJqMmxLS2xKVFhR?oc=5)**
+  - 来源：CSDN · 来源时间：12-13 14:34（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：DeepSeek被曝冲刺IPO，目标估值1.67万亿元 东方财富网
-- **[多模态模型新突破：DeepSeek-V4-Flash-Vision技术解析 - Baidu AI Cloud](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SQnBjUTdzaWJJZHBkbUtnRGNzVU9QY2M2dWJ0X0xwZFBsM3VUN3dJaUVxbzVhbHlWaGt4RUVGaDIyVW5qUU84RUdmNU5OTE0wYWZwOWdON3R2U0k?oc=5)**
-  - 来源：Baidu AI Cloud · 来源时间：12-12 01:22（北京时间）
+  - 来源摘要（截取）：DeepSeek-V4.1-Flash模型如何驱动项目级AI协同开发 CSDN
+- **[AI对齐与模型安全：从Kimi K3.1 Pro看大模型的技术权衡与工程实践 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5LODk5TFVZbXNPdktIQk4wTTJiVjVkV19yTzBCR0ktXy1CV24teFNpRDJldEdUSDhHNXI5elp1N0JMVzBreWxscGVycklwRjZuU25BWmp1STlhU0JaZmVR?oc=5)**
+  - 来源：CSDN · 来源时间：12-13 14:29（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：多模态模型新突破：DeepSeek-V4-Flash-Vision技术解析 Baidu AI Cloud
-- **[DeepSeek传赴沪IPO：2500亿美元估值靠什么撑住？ - 新浪网](https://news.google.com/rss/articles/CBMilAFBVV95cUxNeDg2bzEtdEtBal9LZFVXUnZyd1k1c090dnNQcldqdWFpZW03UzRNV1RybEhuNGcyb3B6M1Rxdzc3cWxOWkNqSUZFNEZPZldteVZZaFNWRTRkeTJtUmo3YVBGejZXb1J2TktpVGN4TTVSVnBpcmRzdWZxVnNKQkN1MDVnYXBZNVpOaE1PeXJBdFIzQXpU?oc=5)**
-  - 来源：新浪网 · 来源时间：12-12 00:43（北京时间）
+  - 来源摘要（截取）：AI对齐与模型安全：从Kimi K3.1 Pro看大模型的技术权衡与工程实践 CSDN
+- **[Kimi新旧199元套餐实测：重度编程用户的token消耗避坑指南 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RZWduOHhYazQ0cFp2RXVJVUE4YW1fenNid2pBTzd3eW9FTWRlVU5PLUNvQlVpV1dpQ04tdURabGgwNUJ3QjA4elNKR0plR1BHNE8tMnpPM0xrTF9sMkkw?oc=5)**
+  - 来源：CSDN · 来源时间：12-13 14:05（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：DeepSeek传赴沪IPO：2500亿美元估值靠什么撑住？ 新浪网
-- **[港股收盘丨恒指跌0.88% MINIMAX涨超22% - 东方财富网](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9hZHhhOHFDUFR6THNncElTYUd0THY0OEdGSFZsdDRuZW5CQXBGb0l3bmJ4emZPSzFhNmxaNGtoT2toX2pDQmlWcG9qWHlmaVE0Rm1kdDA2c25HNENzdTJOckktQkh4Zw?oc=5)**
-  - 来源：东方财富网 · 来源时间：12-12 00:28（北京时间）
+  - 来源摘要（截取）：Kimi新旧199元套餐实测：重度编程用户的token消耗避坑指南 CSDN
+- **[项目级 AI 编程实战：WorkBuddy + DeepSeek-V4.1-Flash - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FUFc1d29ndjZaM2poWEdMbDhjMXVmZGp5QjFCV011RklGNlVWVGVFcHVGZlVTSURaOHNTWnUySmV4QUZROUVwTmNNTkFZcUgxT1VTbWljMjFFa2xHRE9v?oc=5)**
+  - 来源：CSDN · 来源时间：12-13 13:44（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：港股收盘丨恒指跌0.88% MINIMAX涨超22% 东方财富网
-- **[【视频】增程SUV榜单出炉，豆包汽车销量猛，家用车格局变身“越小理” - 汽车之家](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9yOGZ5c0lkVkZhcFBxREdsbGh5OWxvR3pvTlI0NVRkZjAzaG1RNVhTelZFdkE0MWtlMjVKQUlsazhVdnBiMUhvYmR3NnNFbGVOZkdoam1UZkNvSXN5VlE?oc=5)**
-  - 来源：汽车之家 · 来源时间：12-11 20:37（北京时间）
+  - 来源摘要（截取）：项目级 AI 编程实战：WorkBuddy + DeepSeek-V4.1-Flash CSDN
+- **[DeepSeek-V3高性价比解析：动态MoE与分段KV Cache如何重塑推理效率 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5BejlHOUljUnVpQW42TUxuXzBSZTE5Q1RuOGJ2Q24wWFFOU0RtbVdJdkYyMC1tcnc5WlU2RFpodTZIbTE5NHExT082TGZIOFpJRlFrT3ZuVjJwUjFxUVl3?oc=5)**
+  - 来源：CSDN · 来源时间：12-13 13:36（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：【视频】增程SUV榜单出炉，豆包汽车销量猛，家用车格局变身“越小理” 汽车之家
-- **[MiniMax内部模型开启小范围内测 向受信任的机构、企业和研究人员开放 - 东方财富网](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMRXljYWUwNFJIVnBEQ1NlWFpCNjNQUWhwbGVQTVROLWxVa0loOWEyeVY0WTZBeXRFa3JLSFp0NDhhZmxjSUd4MVhXSU1NY2U2MzFMZXFxWGttRWtBR2IyWQ?oc=5)**
-  - 来源：东方财富网 · 来源时间：12-11 20:00（北京时间）
+  - 来源摘要（截取）：DeepSeek-V3高性价比解析：动态MoE与分段KV Cache如何重塑推理效率 CSDN
+- **[Kimi K3.1 Pro：面向生产环境的工程化大模型 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KbjMzN1Zia1liMHRMcnd3RE91RGhxTDFsakJSRUE2RjdOcTh6OVJtdy1FcFB4OHpta21JMkpkMFNUWUgtUzMzUXQ5dkhtU2kxNExGaU15WFZEOFVOT2dB?oc=5)**
+  - 来源：CSDN · 来源时间：12-13 13:10（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：MiniMax内部模型开启小范围内测 向受信任的机构、企业和研究人员开放 东方财富网
-- **[MiniMax大涨22%，近两周五度单日涨超10% - 21财经](https://news.google.com/rss/articles/CBMijAFBVV95cUxQSU9vWk5TZzRTeEFacExPNEhnMFE5cXlncGM2eDh5aXUzczNDQUxtRXRPT0xfRVR1YlZOSDNJSXlweUd1ZUdvTWdmMlBpQ0JscmNkRWh5U2dvMUdUWnN2dkJyZ0F2UXZTb29IaVhkbFpYYXpCNmwzcF8wbXRoaHRDTWhXYzhZeVV4U1dLMw?oc=5)**
-  - 来源：21财经 · 来源时间：12-11 18:33（北京时间）
+  - 来源摘要（截取）：Kimi K3.1 Pro：面向生产环境的工程化大模型 CSDN
+- **[Deepseek Harness桌面版选型：从界面到API的完整决策指南 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5yQWU2cmhXMFFpbFpCSTV6b051THltbmV4Y2FFSmQ1Z1N5LWw2VTlPTngyazlMbTg5UGJxOFBjdTlST2xjTWl5TFFTeFdyNlZDaW5zY1RFR0JZOXNaM21z?oc=5)**
+  - 来源：CSDN · 来源时间：12-13 13:06（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：MiniMax大涨22%，近两周五度单日涨超10% 21财经
-- **[国产AI性能太强 多个密码被攻破：MiniMax内测MIM大模型 仅限国人申请 - 新浪财经](https://news.google.com/rss/articles/CBMif0FVX3lxTFBnekJMcVBMcFFicGlBVFp0cmNjTWo5Sjk0eFdHd2k4VnpvSFJsTzI1akRhVGYyZ1Y4U0kwRXdtQ2FHUEZBakhSUnFEMEhUOFpPNm9OR2ZOT1lOTXBtRnFQUEhNX3lXY25ycWhQazB3NXNXUUF4LUctNW41ZDJqTDA?oc=5)**
-  - 来源：新浪财经 · 来源时间：12-11 18:14（北京时间）
+  - 来源摘要（截取）：Deepseek Harness桌面版选型：从界面到API的完整决策指南 CSDN
+- **[DeepSeek开源推理框架：AI部署效率革命与开源闭源路线之争 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rMzktRU55c01mWmJDZ2xVU3FObzBRS2FFUTkyQnJrOTIwR1cySFB0ekR5LUZzallicUJMSFlGUFJwZzlJNW9oSC1BOFVKcnNsbE1UeVVkcXZCaktodlcw?oc=5)**
+  - 来源：CSDN · 来源时间：12-13 12:53（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：国产AI性能太强 多个密码被攻破：MiniMax内测MIM大模型 仅限国人申请 新浪财经
-- **[国产大模型进入密集迭代期 MiniMax大反弹创近两个月新高 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5COE9kS2VUSHhURGtkOWVjaFpmUUlNd3R3WG5uVmlRazdhU1VLZV9jeU9ORGNPbGZiZi1ZLU13QmhjLU5rZU1uRA?oc=5)**
-  - 来源：财联社 · 来源时间：12-11 16:11（北京时间）
+  - 来源摘要（截取）：DeepSeek开源推理框架：AI部署效率革命与开源闭源路线之争 CSDN
+- **[DeepSeek Harness源码解读：Agent运行框架核心原理与插件扩展 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLaEFmTS1PT2VvaUx0LW1NS0lPMG9BSm1PSjNMTjhkenpwMU1XLUVMUE9WenV5STNsWU5WZUwyelJQY19lTXJULWNRbnY1N2VXUEU1di1RTnkwa2V3Zl9R?oc=5)**
+  - 来源：CSDN · 来源时间：12-13 12:41（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：国产大模型进入密集迭代期 MiniMax大反弹创近两个月新高 财联社
-- **[MiniMax 内部模型开放小范围内测 探索如何负责任地开放前沿能力 - 东方财富网](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JLWJOOGZTcWFjVTZHcFJHVi1hV1RPWWxKaFA4NHBwQmkyeW9fbmdfQm9nNDJkT2RjTHR1Uk5sMVh2RWlvOXJPWVpyNHNnZGRrVDRNTHEzZDNGU0paOHZMYw?oc=5)**
-  - 来源：东方财富网 · 来源时间：12-11 14:03（北京时间）
+  - 来源摘要（截取）：DeepSeek Harness源码解读：Agent运行框架核心原理与插件扩展 CSDN
+- **[Kimi K3.1 Pro深度解析：推理、多模态与智能体能力全面升级 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5SbGtTT2NqU2NtejhPNUM5NV9wOHFJWkJzZjRKR1hsRElMRUZJdnAwZExGZWRXTFptemRUQklKYzR0ZVFyUmVBVVpvUVBlbElLMGtGWng5RG9iblQyX3gw?oc=5)**
+  - 来源：CSDN · 来源时间：12-13 12:32（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：MiniMax 内部模型开放小范围内测 探索如何负责任地开放前沿能力 东方财富网
-- **[Kimi Work接入30余款办公插件，上线“技能录制”功能 - 凤凰网](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9OZjczNndYVksySGhzUWtTZm9CeHNhQmVwSzlGZDd3QldjSGkzOVlNZ1ZNbTlJMjBOUnFvZ0R4cXFGVmpWc3JiTg?oc=5)**
-  - 来源：凤凰网 · 来源时间：12-11 13:25（北京时间）
+  - 来源摘要（截取）：Kimi K3.1 Pro深度解析：推理、多模态与智能体能力全面升级 CSDN
+- **[Kimi K3.1 Pro深度评测：512K上下文与推理校验如何重塑大模型能力 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TdzBUMHZxXzVTZHAxbVdrSkJHUzY3VjI3bFExeEtwaGZXd1d5SDVXcG4zS2Z6QU1KcFVfYXJuOGphX2lzV000WjRKV1R5QlBGcGVLWmZfc0NXTHdmLVpz?oc=5)**
+  - 来源：CSDN · 来源时间：12-13 12:05（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Kimi Work接入30余款办公插件，上线“技能录制”功能 凤凰网
-- **[DeepSeek冲刺万亿估值、6只概念股涨停，成色几何？ - 东方财富网](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5iOV9EUVRXZkNKX21CNWpyWXR0TEJ6V0RDa3dkXzQyRkxBUHRrV2RPeWVPT0I4MGMzNGJwaVl1ZTVwaEVUY2lVa3psa0xhMm5RUGx2azJXMHhia1F4cU9zX0xiR1V1UQ?oc=5)**
-  - 来源：东方财富网 · 来源时间：12-11 13:19（北京时间）
+  - 来源摘要（截取）：Kimi K3.1 Pro深度评测：512K上下文与推理校验如何重塑大模型能力 CSDN
+- **[本地部署AI视频生成：用ComfyUI与MiniMax H3打造短剧流水线 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pZG1tRzgzWl8yX25ESldwV3VsSnBuVVlaRjlaUjhZNXdMUWdIV1NiSXotb1VoVHBjcTQ2MF9Db1Etd1BhZk91Tk5GUWc1MlJZZTloZkZINWZMZjRERkVV?oc=5)**
+  - 来源：CSDN · 来源时间：12-13 11:50（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：DeepSeek冲刺万亿估值、6只概念股涨停，成色几何？ 东方财富网
-- **[MiniMax称M4部分前沿能力超出预期，即日起开放小范围内侧 - C114通信网](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBEN3ltVjFpb3dPenQycUtnWXdsNnQ4VGVuZDV6M1p3NmVHV01GbEo1RzJCd0NOUkpfblBhOERtc1ptbWNJRk95OXNZYklFMm9xWlE?oc=5)**
-  - 来源：C114通信网 · 来源时间：12-11 13:13（北京时间）
+  - 来源摘要（截取）：本地部署AI视频生成：用ComfyUI与MiniMax H3打造短剧流水线 CSDN
+- **[DeepSeek-V4.1-Flash轻量化推理与WorkBuddy服务升级解析 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1sb1BlMHhucVV1SmJ5SFk1NXBQYmJjSFJmeWlLa3RIZ1FzeWYxT0RBbmNYN1poU0VkWDVKWmY3UXQwTmxzcHFPYnI4NjVKX3hhSHpQMTB3eFc2ZzhidHVr?oc=5)**
+  - 来源：CSDN · 来源时间：12-13 11:43（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：MiniMax称M4部分前沿能力超出预期，即日起开放小范围内侧 C114通信网
-- **[港股午盘｜恒指跌1.04% MINIMAX-W涨超16% - 东方财富网](https://news.google.com/rss/articles/CBMiZkFVX3lxTE04TWhmVUxfVGEzWktNRFpaZ055a3VuaVgycFdtNTBMdkFuUkE5cnJidmNHU21lR1dhNjJyM3I0elNwT29xX0NPTGpQQzY5MVRRcFlHTlM3NW9ycmNLcVFLWTFyd3Rqdw?oc=5)**
-  - 来源：东方财富网 · 来源时间：12-11 13:11（北京时间）
+  - 来源摘要（截取）：DeepSeek-V4.1-Flash轻量化推理与WorkBuddy服务升级解析 CSDN
+- **[DeepSeek Harness 安装部署全攻略：桌面端与Web端实战指南 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80V0RKZEFhanBXMjJ4OEotTE01MmQyNGVxZS1pSTJpc3ZvUnJqR0gxdDFPM1V4amlLTEpxVThPYUk1RFN1Q3F1VUhyeVgxLXRYeWhnNmRxdXd1QkxZTktz?oc=5)**
+  - 来源：CSDN · 来源时间：12-13 11:42（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：港股午盘｜恒指跌1.04% MINIMAX-W涨超16% 东方财富网
-- **[MiniMax M4模型发布后“霸榜”，央媒：国产算力撑起中国AI下一程 - ThePaper.cn](https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0RHNvajB1M2lhNTVqUHdrRGlLcjNRRWdpTUkwTGpxcWgyc250MG12aGxhZjNGakV1NkVPRkgwcVdibTNBRHY2a1pSVE9OM1c3OEdnWFFUTDV4ejVPeUQwdA?oc=5)**
-  - 来源：ThePaper.cn · 来源时间：12-11 13:11（北京时间）
+  - 来源摘要（截取）：DeepSeek Harness 安装部署全攻略：桌面端与Web端实战指南 CSDN
+- **[DeepSeek Harness：智能体运行时框架核心原理与工程实践 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sU1ZyblJRaWUybzhCcGJGV1Nka0pzcm9zMHBMQXNDUS1tU1N1U25CT1doOUZoNS0zTEU3d25zbkRXREw2MG9tMmROaGp0Q1U5ZUd1eS1ISl9NS0Q2Y29N?oc=5)**
+  - 来源：CSDN · 来源时间：12-13 11:36（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：MiniMax M4模型发布后“霸榜”，央媒：国产算力撑起中国AI下一程 ThePaper.cn
-- **[DeepSeek冲刺万亿估值、6只概念股涨停，成色几何？ - Sohu](https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xYWtlcmJ5ZnJ0a3pUOE5NaGFxbTlUYzJzUXp6NVhqUmktZms5MERVM1J4aHJjbWQwTzY4NjFvMTNEZmZPVHVjdUVUckN6bEJJREE?oc=5)**
-  - 来源：Sohu · 来源时间：12-11 13:10（北京时间）
+  - 来源摘要（截取）：DeepSeek Harness：智能体运行时框架核心原理与工程实践 CSDN
+- **[DeepSeek开源推理框架源码解析：显存优化与算子调度的工程实践 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBiREFISFY3S1diNHNIa2VHVW1Fd2ZtMHR6WFBsNzc1Uk1RYmpQcVJLbjlGam9BejNXdmFRTUdGek9iNDdTUWNPaXlvSElmNEREcHB4WktMb3MxSy1QazVV?oc=5)**
+  - 来源：CSDN · 来源时间：12-13 11:35（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：DeepSeek冲刺万亿估值、6只概念股涨停，成色几何？ Sohu
-- **[智谱，斩获大单 - 东方财富网](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1KZkd3Qm8yYlF4alZUanhfVDdLeVI3N0ZBRDY4bWVqdHV0NDRZaXExWjRpcjc5bGZxX3lxak1mZkNObjN3OXdmcFVFc3h4ZGQ4ZG5rN3QzLWhMUUlTc0J1cm5CUGFJUQ?oc=5)**
-  - 来源：东方财富网 · 来源时间：12-11 12:26（北京时间）
+  - 来源摘要（截取）：DeepSeek开源推理框架源码解析：显存优化与算子调度的工程实践 CSDN
+- **[\[流言板\]DeepSeek、Kimi等多家大模型厂商与华为昇腾达成合作 - 虎扑](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBGTUJDMS1XS2dZT3ZXQXF2cnBhLWpRbVZyRWFsRHhNV0xkLXc4QWc4ekdveDhTbEVwUlRYaGNWOXdJZnlELTZ3bEdzUQ?oc=5)**
+  - 来源：虎扑 · 来源时间：12-13 11:06（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：智谱，斩获大单 东方财富网
-- **[MiniMax内部模型MIM开启小范围内测，向受信任的机构、企业和研究人员开放 - 凤凰网科技](https://news.google.com/rss/articles/CBMiTEFVX3lxTE16QWhUUmprRTBwWHdXOVdCa3ktUXNvOHJvZzZjSWZrYVFudndhel9SbnpUVlV4M3hmU3FQdXJpOHJ5TWhxWXJ5SDJJR1A?oc=5)**
-  - 来源：凤凰网科技 · 来源时间：12-11 12:00（北京时间）
+  - 来源摘要（截取）：\[流言板\]DeepSeek、Kimi等多家大模型厂商与华为昇腾达成合作 虎扑
+- **[跨工具Skills共享：一套配置适配DeepSeek Harness、Codex与Claude Code - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jaFlSZUlQcF9MM0o5QXdfcTAzeW12ak4zdHBjbFBRUmRPOVRQMDJITnhPUGxQZTFuUnZieVdkMTZ5bzUwWVVKTUMyY2piVWlLc2JfMWVwTWw2bVgzX0Y4?oc=5)**
+  - 来源：CSDN · 来源时间：12-13 11:04（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：MiniMax内部模型MIM开启小范围内测，向受信任的机构、企业和研究人员开放 凤凰网科技
-- **[港股大模型股持续拉升 MINIMAX-W涨超17% - 东方财富网](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Cd0ZjYW9XVllBM1F0Vi14NFBFRWtNN2ZSNmF4SXRMOFhyaW1TU2Z1ZjU0MGhyUUlFOGl4aTJnd2N5YkVKcU5sRG1DMExYVlpjVHVCT0xXcVI2YkZqMlRESQ?oc=5)**
-  - 来源：东方财富网 · 来源时间：12-11 11:56（北京时间）
+  - 来源摘要（截取）：跨工具Skills共享：一套配置适配DeepSeek Harness、Codex与Claude Code CSDN
+- **[MiniMax大反弹背后 - Sohu](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVV9fZUNILWtNWkVudzZxeUN1OENBMWV6UFIzYW1tbkNuanByRWF4UUxLZFdlSkhNdXJ4Y2I1R0trZC1DZ082R2Jtb29rSW8xemZGbVprQ0R2X3BOalFtS3N3TVd1ZTFUdW9Da0hub3I3bUNoNUJ3Mkktc090NlpUM0p5ZHlITXky?oc=5)**
+  - 来源：Sohu · 来源时间：12-13 11:01（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：港股大模型股持续拉升 MINIMAX-W涨超17% 东方财富网
-- **[DeepSeek推理框架选型指南：vLLM、SGLang与DeepInfer深度对比 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yUG44UlBFQVlNWFFwSnFTdk9leTBJVTFENnEwNDk5RXNVVmhZVVY4Nk02QnRDeE45N0FrUjhWMGt2dEVVZXhYYTlUaGZoQVo3d2RvSHk5TnRwalZEcWw0?oc=5)**
-  - 来源：CSDN · 来源时间：12-11 11:27（北京时间）
+  - 来源摘要（截取）：MiniMax大反弹背后 Sohu
+- **[月之暗面Kimi与华为昇腾完成K3.1 Pro超节点训推适配 - Sohu](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKdGFzTXlIWm51RlVvX2ZnVlVNdGV5VTV3VjNlLS1ZZUc1Tk9VTFE2SmtnVURiM1EzMnJ1M2oxT0pNb3Y2RnBucjVqT1pmZ1V2T0E?oc=5)**
+  - 来源：Sohu · 来源时间：12-13 10:56（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：DeepSeek推理框架选型指南：vLLM、SGLang与DeepInfer深度对比 CSDN
-- **[环球富盛首次覆盖MINIMAX予买入评级 目标价278港元 - 观点网](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5CR1cyLU1seU1udzc0ZTdrTDB4eDVMaGFxUUlIR0c3bC1mV1VxUlNKX1pwWVZnQ2N6V3pnekh4MDloMlJjZHZTbFlpazEwelZmSjl0ZFBmQXpDZUtQTWhvaXVB?oc=5)**
-  - 来源：观点网 · 来源时间：12-11 11:16（北京时间）
+  - 来源摘要（截取）：月之暗面Kimi与华为昇腾完成K3.1 Pro超节点训推适配 Sohu
+- **[华为今年营收有望首破万亿；Kimi与昇腾超节点完成训推适配- 产业链 - 光通信Pro](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EU3NKcTE0SFVKSFY2b2YxbE5iLU5LcVdsYVFDcm1aZ2tWQTBuNms3enplMWpZaElhb0hFalRySE4ycTVkc3hZTktLUTFVeWVyQndIVmM5QQ?oc=5)**
+  - 来源：光通信Pro · 来源时间：12-13 07:43（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：环球富盛首次覆盖MINIMAX予买入评级 目标价278港元 观点网
-- **[DeepSeek正在考虑明年初进行2500亿美元估值IPO - ThePaper.cn](https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tSWtUdzV5MWZ1b2hfYlJNWGJkQ0pIS05ZcU55b0VOZ0NXSVMyRnBJWTRBQUd6OXJkeWp5TTF5MXNRUEsxQkZ2enJaVWZVVUFyZzdiUEdMWUV3N1hEX1Rqdw?oc=5)**
-  - 来源：ThePaper.cn · 来源时间：12-11 09:40（北京时间）
+  - 来源摘要（截取）：华为今年营收有望首破万亿；Kimi与昇腾超节点完成训推适配- 产业链 光通信Pro
+- **[Tracebit研究：电子游戏陷阱可干扰AI网络攻击，攻击目标平均减少21% - 凤凰网科技](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5EUXNtQkJrSW0wbGdIUGVPdUdfSk93SDRzZU5iZENIOU5TVl9pUkNhYkZESENGTkNrOTFNQVg2czY5b3gtNml1T0lWUTY?oc=5)**
+  - 来源：凤凰网科技 · 来源时间：12-13 07:30（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：DeepSeek正在考虑明年初进行2500亿美元估值IPO ThePaper.cn
-- **[8点1氪丨DeepSeek计划在2月初前提交IPO文件；大众汽车员工主动离职奖36万元；李飞飞出任AMD副总裁 - 36kr](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BTGtIQTFHZ05QUjZCMDVwU3dNY1huc2hINFZqRzZ1NlVaQmRxaW9BampLdjlIYVpmUkczV3BfR2cyaU1HcjJJdkpaOUU0UlU?oc=5)**
-  - 来源：36kr · 来源时间：12-11 08:19（北京时间）
+  - 来源摘要（截取）：Tracebit研究：电子游戏陷阱可干扰AI网络攻击，攻击目标平均减少21% 凤凰网科技
+- **[Agent-Reach本质解析：DeepSeek API工作流中枢设计 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE16ZXVMajU3X09ocUo1NTZUeXBrLTlIYlZibzNtTTlqbmhVQTRkblhtcUhmWjdFcnprekZrTnFiby01R1hKVnRHWXdkcUkycGVaLW5FUjRkSkhFMGNaRERV?oc=5)**
+  - 来源：CSDN · 来源时间：12-13 06:49（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：8点1氪丨DeepSeek计划在2月初前提交IPO文件；大众汽车员工主动离职奖36万元；李飞飞出任AMD副总裁 36kr
-- **[DeepSeek Harness桌面端：本地AI工作流的物理接口层 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5KZkJCVkxRV0FoOEJTekJqUUJPOGc5dWFWOVZNOHBYR2I0TWlDVUxEVjBSdUJjaXNUaWIzVHBzT1F6aVg0b3BjRTN2SVY3aHA3UVVzV0Z0VXl1WEpmVHZn?oc=5)**
-  - 来源：CSDN · 来源时间：12-11 07:42（北京时间）
+  - 来源摘要（截取）：Agent-Reach本质解析：DeepSeek API工作流中枢设计 CSDN
+- **[DeepSeek-V4.1-Flash与1017版：大模型推理性能工程化升级指南 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mQ1l3dXNrTHNIV3BBMGlJRzdYS0tGVGRjNU85MmIzLU9XLURCb3lBNjlfY3dESkRrUkVtTDJLY1hsYVJkNjhvUkNFN3Z5Q2JnTmhWYXFULTVJZmE0WEhj?oc=5)**
+  - 来源：CSDN · 来源时间：12-13 03:03（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：DeepSeek Harness桌面端：本地AI工作流的物理接口层 CSDN
-- **[给DeepSeek治痔疮、穿衣服，谁养成了“大肥鱼” - 36Kr](https://news.google.com/rss/articles/CBMiTkFVX3lxTE55M1FPcFpiRkRkRDk5dTV1TklrVEZpOFBGdnhNWEFZUUJMUHZ3NDRqSTJTX2hOU0o0VHZYbmNJU19fN2o4TDN4UGJvY3RwUQ?oc=5)**
-  - 来源：36Kr · 来源时间：12-11 01:36（北京时间）
+  - 来源摘要（截取）：DeepSeek-V4.1-Flash与1017版：大模型推理性能工程化升级指南 CSDN
+- **[DeepSeek 桌面版怎么选：客户端、本地部署与自研方案全解析 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80TUI3OVlwTVNqQmJIb3NkcjU3cTc2TTJPcks0QkpGVUxxOE9GeVhnSmw4YUV2bHpJempnU3R1anp2VGZwLVpGUWxlTUtWc2JQUnRKUXFHM2NIeVYtdUQw?oc=5)**
+  - 来源：CSDN · 来源时间：12-13 02:45（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：给DeepSeek治痔疮、穿衣服，谁养成了“大肥鱼” 36Kr
-- **[DeepSeek谋IPO 估值或冲破1.6万亿超越阿里巴巴 - 新浪财经](https://news.google.com/rss/articles/CBMieEFVX3lxTFBLVkRKeTJjdGZiNlc4eXFRVlVNVE5LRTA2UEg5MDJOT1FDeHE1YXhvSjlISTBYU19XTmh4QUxJaTdnQUVuWVJsQ0R6MGFSVVhOSk1jcGlzeWVrUGthQXd4bTdyaUxNclZQX25JVHRXNUlxZ1M0SFBWeg?oc=5)**
-  - 来源：新浪财经 · 来源时间：12-11 00:29（北京时间）
+  - 来源摘要（截取）：DeepSeek 桌面版怎么选：客户端、本地部署与自研方案全解析 CSDN
+- **[DeepSeek生产部署：vLLM、SGLang与DeepInfer选型决策指南 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xeXd4RHZha1lHVjRfVGdybnA1S290VVdVcHE1MklteThZZGVIb1JWYTNSYzJUa01NcG50UzBlQ0huRDNEakJ3VFhhQmU5SXNfaF9uUU85Wk54Q3lMOVVV?oc=5)**
+  - 来源：CSDN · 来源时间：12-13 02:07（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：DeepSeek谋IPO 估值或冲破1.6万亿超越阿里巴巴 新浪财经
+  - 来源摘要（截取）：DeepSeek生产部署：vLLM、SGLang与DeepInfer选型决策指南 CSDN
+- **[DeepSeek桌面版选型指南：从推理链路到客户端配置全解析 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5yZThqY2d1N2xxYTk2cGhoblhLeWhlTllnUTI5ZDNSWHc0b0p5dzY2LXlXRW51Q28tU0ZLQTRUWGd3cmFMbWkwRFJDX0dCa2U1QXlDa2tsTHR5XzlWSlY0?oc=5)**
+  - 来源：CSDN · 来源时间：12-13 02:02（北京时间）
+  - 信源分层：新闻聚合（需核对原文）
+  - 来源摘要（截取）：DeepSeek桌面版选型指南：从推理链路到客户端配置全解析 CSDN
+- **[DeepSeek Harness 桌面端与Web端安装配置、调参与排障指南 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE10SEhKaUUyYlMwcUxfS09BTmY3R0c1THc4REJKQXB4ZW5zeFY2TnJ5TzU4alVzYnBmZ0pHVENUbEgtMXRPNmhZNkRGdmtvS0NCd0F2R0VUaXpTeDF2Zmhn?oc=5)**
+  - 来源：CSDN · 来源时间：12-13 01:02（北京时间）
+  - 信源分层：新闻聚合（需核对原文）
+  - 来源摘要（截取）：DeepSeek Harness 桌面端与Web端安装配置、调参与排障指南 CSDN
+- **[DeepSeek 桌面版怎么选？云端 API、本地推理还是混合架构 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xdG5FSU9OZU9nbEM5ZE5hXzcxSUcxSWVjb1kyVE5NZEs0MDNXN3o1c09idW95cUl5SC1faFBNeUx6a3czU2NjN3JSQXJNeUx1X3lvWlZVdUVGbl92dHlR?oc=5)**
+  - 来源：CSDN · 来源时间：12-13 01:00（北京时间）
+  - 信源分层：新闻聚合（需核对原文）
+  - 来源摘要（截取）：DeepSeek 桌面版怎么选？云端 API、本地推理还是混合架构 CSDN
+- **[AI语音输入法PC版横评：微信与豆包谁更懂你的口述 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBETXlVaXRuc2lNaWRXNEc0T1Q4SS1GUGp5d2xPTFc2YzZ3emhrczdkM2VQR1NzMFZEOE9iNVpLVXhST0FMTFI2OV9HbWY0cGVmVEZrLTVDV0NsQ2RVY21z?oc=5)**
+  - 来源：CSDN · 来源时间：12-13 00:59（北京时间）
+  - 信源分层：新闻聚合（需核对原文）
+  - 来源摘要（截取）：AI语音输入法PC版横评：微信与豆包谁更懂你的口述 CSDN
+- **[DeepSeek 4.1 Flash实测：轻量模型适用边界与踩坑复盘 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4VmJHRUhEOV90SnlJRFE3UjQ3NDJMM2RlVU9kTktqdzNjeEp6NXN4UGUwWHlXWVBqdmNzb3JXdmt4TmRvMlJBM1JyRjB4cFBGcWw5dExCTkpQZUJiN0Q0?oc=5)**
+  - 来源：CSDN · 来源时间：12-13 00:51（北京时间）
+  - 信源分层：新闻聚合（需核对原文）
+  - 来源摘要（截取）：DeepSeek 4.1 Flash实测：轻量模型适用边界与踩坑复盘 CSDN
+- **[OpenCode Go接入DeepSeek V4.1 Flash：配置避坑与报错排查实战 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE45bmZEc205SmpCd2dwZ20tNVp5RjVrTFpmWWZLalM5MEUzSlByTkljZU4xV0pGSVg4a3JzdGF0cmxjYXFrOXB1WHROR21jQ3BxVldzSEVkakE5akVkRm9Z?oc=5)**
+  - 来源：CSDN · 来源时间：12-13 00:47（北京时间）
+  - 信源分层：新闻聚合（需核对原文）
+  - 来源摘要（截取）：OpenCode Go接入DeepSeek V4.1 Flash：配置避坑与报错排查实战 CSDN
+- **[哪个牌子的车用了豆包AI：豆包大模型上车品牌与座舱能力梳理 - 汽车之家](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EOGVETDRnLXozcXZzV19fZDNzNWlLTWFFYnk1WmRVV2tUS05LYzh3ZFF5cEdSUDRJZm1mYmo2Y01TQkVTSVd0ZkdJaU55UFN3WDlWWUk5WHFfNjg?oc=5)**
+  - 来源：汽车之家 · 来源时间：12-13 00:39（北京时间）
+  - 信源分层：新闻聚合（需核对原文）
+  - 来源摘要（截取）：哪个牌子的车用了豆包AI：豆包大模型上车品牌与座舱能力梳理 汽车之家
+- **[Codex本地部署全攻略：从安装到接入DeepSeek与Ollama - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjQjBLZFNLcGR2Q2FJWHpzaUNDVnFCR0ZoQ1ZXbXFMdUhCX1B3ZkJxVkdlVTVJOFlMdGRrckl0RzRxSWNMS1FBckpsd2ZINC1IdWloSS1vb0JpMXE5MGUw?oc=5)**
+  - 来源：CSDN · 来源时间：12-13 00:33（北京时间）
+  - 信源分层：新闻聚合（需核对原文）
+  - 来源摘要（截取）：Codex本地部署全攻略：从安装到接入DeepSeek与Ollama CSDN
+- **[豆包免费额度渠道实测：网页版、客户端、手机端与API差异 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Xc3dRWkp1dk5zdjlyMUllUUJ4YldJc0dMOVhKcEI5M2x1Y3l1aXNQNExtTk9SUHZsbUYwdXBTZkxkM1dPNS1IZ1l6eEsxS0dMYnNUMGJhOUJXbDJ0M09j?oc=5)**
+  - 来源：CSDN · 来源时间：12-13 00:33（北京时间）
+  - 信源分层：新闻聚合（需核对原文）
+  - 来源摘要（截取）：豆包免费额度渠道实测：网页版、客户端、手机端与API差异 CSDN
+- **[DeepSeek Harness不是远程桌面，而是AI服务网关 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTa0Z3TE0zbEpobGtyX1RfOHNXZ2dQOWZwM3FSaEZERmMzanMzNTc2Z1hKVVJlTWVYYjFuRjJsNzNtaFB0WGJ0WVJTemZrWWNDNFFGdm04UXM3M1NLalBv?oc=5)**
+  - 来源：CSDN · 来源时间：12-13 00:32（北京时间）
+  - 信源分层：新闻聚合（需核对原文）
+  - 来源摘要（截取）：DeepSeek Harness不是远程桌面，而是AI服务网关 CSDN
+- **[DeepSeek概念掀涨停潮，2连板浙大网新业绩承压，回应：正尽力进行一些业务调整 - 新浪网](https://news.google.com/rss/articles/CBMiggFBVV95cUxOczhnazM3clZ2aGlPUWFaNm5UNzAxa2tpcmlkbUx0cy1lZFE2WGhSdVZZLVhTZmZCYVlVamRpVWt3OGZFbkRteGI3VWJ4VE5zQXZMZExxZkNNQ2tZUWZ4QjJSbDhRZEc3LWVGNFphUV9tbV9SbXFsZEp0cUZsQnFkZTNn?oc=5)**
+  - 来源：新浪网 · 来源时间：12-12 23:58（北京时间）
+  - 信源分层：新闻聚合（需核对原文）
+  - 来源摘要（截取）：DeepSeek概念掀涨停潮，2连板浙大网新业绩承压，回应：正尽力进行一些业务调整 新浪网
+- **[Codex本地配置实战：API Key模式接入DeepSeek兼容服务指南 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5BOGVjTGJjYy1YRU5VVjZIMDlnWDh6TjJFVVNoZXh2Q3diSURvdy1mbG1ZNjdzclNyUUVyMndfS1hsM3l2U2dQNHk4V1ZEb3lLeWY2b1RJRjk4bXhVTGpn?oc=5)**
+  - 来源：CSDN · 来源时间：12-12 23:02（北京时间）
+  - 信源分层：新闻聚合（需核对原文）
+  - 来源摘要（截取）：Codex本地配置实战：API Key模式接入DeepSeek兼容服务指南 CSDN
+- **[中国开源基模批量复制DeepSeek时刻？中美AGI人才已零代差 \| 投资人说 - 第一财经](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1vSHowSEN3dWpmc2ZVeElSRmw5VXFGY3ktLTl2U2tneTg4TXpZeElrN0E3Nm1pTW1saURibVFiMlhqWVhhUzh0a0ZFNm9LbWhSaHlRUw?oc=5)**
+  - 来源：第一财经 · 来源时间：12-12 19:45（北京时间）
+  - 信源分层：新闻聚合（需核对原文）
+  - 来源摘要（截取）：中国开源基模批量复制DeepSeek时刻？中美AGI人才已零代差 \| 投资人说 第一财经
+- **[前华为“天才少年”公开吐槽DeepSeek面试流程 - 第一财经](https://news.google.com/rss/articles/CBMiU0FVX3lxTE8xY092SFFnaWhWTVJ3LUtjN2poTDgyNkpNYXFseER5QjBpNkJVVlJDclZNY2hBVGtGYU8yMURjRkszNk1JR1c2clVRcGpvSHE1RVlF?oc=5)**
+  - 来源：第一财经 · 来源时间：12-12 18:25（北京时间）
+  - 信源分层：新闻聚合（需核对原文）
+  - 来源摘要（截取）：前华为“天才少年”公开吐槽DeepSeek面试流程 第一财经
+- **[Kimi与华为昇腾完成K3.1Pro超节点训推适配 - 新浪财经](https://news.google.com/rss/articles/CBMieEFVX3lxTFBxUVUxUHdoRWM2RmRSSW9LSjFCNElZRkc5V1B4S2w4ZUVHc3Z5UzlKNF9Fb0VxOGtOakEzODZnYWlhRWdWdWk1dWh3WjMzZDllVzd5Ynk1RXJ5WEVxVG9NWjduYlpJR3VGczZDVlNaVnM0VFZmTlkyMA?oc=5)**
+  - 来源：新浪财经 · 来源时间：12-12 18:11（北京时间）
+  - 信源分层：新闻聚合（需核对原文）
+  - 来源摘要（截取）：Kimi与华为昇腾完成K3.1Pro超节点训推适配 新浪财经
+- **[DeepSeek-Infer开源推理引擎深度解析：内存调度与动态批处理优化 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KU3ExWWo2VzFxSEFaSFRQbU8xZGJQVDhJYnF1TG54dUR2WHNkSEVNbHVzSGRqanVjTy1WTDIyakFqM29oQTROM1FuQWtjTlV2TFY2RG4zWXJaNmotX0Rr?oc=5)**
+  - 来源：CSDN · 来源时间：12-12 12:52（北京时间）
+  - 信源分层：新闻聚合（需核对原文）
+  - 来源摘要（截取）：DeepSeek-Infer开源推理引擎深度解析：内存调度与动态批处理优化 CSDN
 
 ## 行业与综合
 
-- **[I finally made $2M with my virtual gf Lucia and am ready to finish GTA6 tonight. No spoilers please. Also, I don't care how good AI is it's not going to be as good as 5,000+ people spending 10+ years working on every...](https://x.com/petergyang/status/2131576138317336586)**
-  - 来源：Follow Builders · X · Peter Yang · 来源时间：12-12 10:25（北京时间）
-  - 信源分层：Builders/X源
-  - 雷达导读（上游提供）：一位玩家称已在游戏里和虚拟女友Lucia赚到200万美元，今晚准备通关GTA6，并认为再强的AI也比不上5000多人花10多年打磨每个角落。
-- **[我们的 AI 追踪工具上线了 https://t.co/HTU80myqR0](https://x.com/swyx/status/2131522834652692482)**
-  - 来源：Follow Builders · X · Swyx · 来源时间：12-12 06:53（北京时间）
-  - 信源分层：Builders/X源
-  - 雷达导读（上游提供）：全文仅用三遍"our ai tracker is here"加一条t.co链接宣布AI tracker上线，未给出任何功能、数据或价格细节，想了解最新动态可直接点开链接。
-- **[AI 正把所有人变得千篇一律 人们需要更好的方式来展现自己的个性和品味](https://x.com/zarazhangrui/status/2131493777907003718)**
-  - 来源：Follow Builders · X · Zara Zhang · 来源时间：12-12 04:58（北京时间）
-  - 信源分层：Builders/X源
-  - 雷达导读（上游提供）：文章指出AI正把所有人变得千篇一律，让人们难以表达自己的个性与品味，并追问需要怎样更好的方式来彰显个体差异与审美主张。
-- **[SpaceX 正在其数据中心四周修建一堵 64 英尺高的墙。这能挡住投诉吗？](https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints)**
-  - 来源：TechCrunch AI · 来源时间：12-12 04:57（北京时间）
+- **[杂乱、开放式的任务，或许并非批评者所预想的那道AI永久壁垒](https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect)**
+  - 来源：The Decoder AI News · 来源时间：12-13 21:22（北京时间）
   - 信源分层：精选AI媒体
-  - 雷达导读（上游提供）：SpaceX 的 Colossus 数据中心因被诉噪音扰民，正在周边修建 64 英尺高墙，文章追问这道墙是否真能止住投诉。
-- **[Midjourney 回归，AI 图像生成器迎来 V9 重大更新](https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator)**
-  - 来源：The Decoder AI News · 来源时间：12-12 03:43（北京时间）
+  - 雷达导读（上游提供）：Benjamin Todd 分析 METR 数据指出 AI 可完成任务时长每 2 到 5 个月翻倍，并预计 Redwood Research 的 LMCA 哲学推理测试或于 2028 年初达人类专家水平。
+- **[Google 可能已暂停与数据标注初创公司 Mercor 的合作](https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor)**
+  - 来源：TechCrunch AI · 来源时间：12-13 04:50（北京时间）
   - 信源分层：精选AI媒体
-  - 雷达导读（上游提供）：Midjourney将用户迁移至V9，支持更长提示词、排版与图表生成，新增Thinking模式、4K upscaler和保持人脸一致的编辑模型，并上线实时预览网页界面。
-- **[AI Security Risks Have Created a ‘Closing Window of Peril’](https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/)**
-  - 来源：WIRED AI · 来源时间：12-12 21:00（北京时间）
-  - 信源分层：媒体报道
-  - 来源摘要（截取）：Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.
-- **[AI fan films have none of their low-budget predecessors’ human charm](https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman)**
-  - 来源：The Verge AI · 来源时间：12-12 20:00（北京时间）
-  - 信源分层：媒体报道
-  - 来源摘要（截取）：Most of this year's bigger AI "films" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were 
-- **[WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works](https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/)**
-  - 来源：WIRED AI · 来源时间：12-12 18:30（北京时间）
-  - 信源分层：媒体报道
-  - 来源摘要（截取）：The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.
-- **[GPT-6.3 Astra 上线日快乐，重置已到位。](https://x.com/thsottiaux/status/2131602423676641488)**
-  - 来源：Follow Builders · X · Thibault Sottiaux · 来源时间：12-12 12:09（北京时间）
+  - 雷达导读（上游提供）：Google可能已暂停与数据标注初创公司Mercor的合作，原文称这一消息表面上与针对Mercor中国业务的指控无关，值得关注两者是否存在关联。
+- **[DocsAlot 支持小部件——基于你的文档，在网站上直接给出 AI 支持解答](https://www.producthunt.com/products/docsalot-2)**
+  - 来源：Product Hunt · 来源时间：12-12 06:23（北京时间）
+  - 信源分层：新产品
+  - 雷达导读（上游提供）：原文实际只是CAPTCHA安全验证页，提示需确认非机器人后才能访问，全文没有DocsAlot Support Widget的任何功能介绍、数据或使用说明，读者读不到实际内容。
+- **[Aucert — AI 专家，每次构建都帮你测试移动应用](https://www.producthunt.com/products/aucert)**
+  - 来源：Product Hunt · 来源时间：12-12 01:21（北京时间）
+  - 信源分层：新产品
+  - 雷达导读（上游提供）：目前页面仅显示安全验证与标题信息，Aucert 宣称用 AI 专家在每次 build 时测试你的移动应用，具体机制与效果尚待正文披露。
+- **[AlexsJones/llmfit — 数百个模型和供应商，一条命令就能查出你的硬件能跑哪些。](https://github.com/AlexsJones/llmfit)**
+  - 来源：GitHub Trending · 来源时间：12-14 00:01（北京时间）
   - 信源分层：聚合资讯（未提供细分层级）
-  - 雷达导读（上游提供）：文章反复宣告「Reset landed」与 GPT-6.3 Astra 发布日的到来，并附链接邀请读者查看最新动态、加入对话。
-  - 雷达点评（上游提供）：只有一条庆祝推文，没接口文档没定价，等能调通再当回事。
-- **[Show HN：RDUI——反应扩散沙盒（WebGPU）](https://rdui.app)**
-  - 来源：Hacker News · 来源时间：12-12 11:38（北京时间）
-  - 信源分层：聚合资讯（未提供细分层级）
-  - 雷达点评（上游提供）：打开浏览器就能玩的 WebGPU 计算着色器沙盒，学 shader 可以拿来改着玩；跟业务交付无关。
-- **[我看着没问题：评判 AI 输出，需要你自身具备知识基础](https://www.infoq.cn/article/H5K2ZsqZHIyT2mKm2E8C)**
-  - 来源：InfoQ CN · 来源时间：12-12 11:00（北京时间）
+  - 雷达导读（上游提供）：AlexsJones/llmfit 检测 CPU、RAM、GPU 与 VRAM，为数百个开源 LLM 推荐可跑模型，并新增 Kubernetes/Ray 集群模式，测算集群能服务的最大模型与并发会话数。
+  - 雷达点评（上游提供）：clone 下来就能查本机能跑哪些模型，省去手动比对显存，小众但实用。
+- **[There’s more to the AI viking slop that’s circulating the internet](https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/)**
+  - 来源：TechCrunch AI · 来源时间：12-14 00:00（北京时间）
+  - 信源分层：媒体报道
+  - 来源摘要（截取）：These videos echo Viking-inspired imagery that lingers around far-right political movements.
+- **[DuckLabs Extends DuckDB Across Many Nodes with DuckDB Scales](https://www.infoq.com/news/2026/12/ducklabs-db-scales/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering)**
+  - 来源：InfoQ AI · 来源时间：12-13 23:59（北京时间）
+  - 信源分层：媒体报道
+  - 来源摘要（截取）：DuckLabs has introduced DuckDB Scales, an extension that lets DuckDB run a single analytical query across many nodes while keeping DuckDB’s SQL dialect. It is available as a previe
+- **[用了 AI，为什么还不是 AI Native？从 FDE 到研发团队的组织重构｜AICon北京](https://www.infoq.cn/article/HudecAvLqT7KaIJ8dtKr)**
+  - 来源：InfoQ CN · 来源时间：12-13 20:00（北京时间）
   - 信源分层：RSS/OPML
-  - 雷达导读（上游提供）：Oakley在GOTO大会讲护士把10×10输成1000却说看起来没问题，说明批判AI输出需长期记忆神经联结，建议让ChatGPT反向提问。
-- **[Google’s SynthID Detector is checking for C2PA metadata now](https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video)**
-  - 来源：The Verge AI · 来源时间：12-12 07:13（北京时间）
-  - 信源分层：媒体报道
-  - 来源摘要（截取）：Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is 
-- **[密码学研究人员的一份声明](https://cryptography-letter.ai)**
-  - 来源：cryptography-letter.ai · 来源时间：12-12 01:27（北京时间）
+  - 雷达导读（上游提供）：AICon北京站谭宇以BA客户咨询、FDE现场交付与Agent平台研发协作为例，拆解“用了AI”到“AI Native”的组织重构与现场交付、平台建设取舍。
+- **[CircleCI 扩展智能测试能力，降低 CICD 成本、加速 AI 驱动开发](https://www.infoq.cn/article/q3t1Hl9l6I6jbFSPvClt)**
+  - 来源：InfoQ CN · 来源时间：12-13 19:00（北京时间）
+  - 信源分层：RSS/OPML
+  - 雷达导读（上游提供）：CircleCI 的 Smarter Testing 用 Dynamic Parallelism 动态分配机器并按变更精准裁剪测试；Medallion 拉取请求增10倍、测试套件扩2.5倍仍显著降本，Kustomer 测试成本降约25%。
+- **[何夕2077 AI 深度信号周报 2026 W50：实时干预、记忆权限与协作成本](https://hex2077.dev/zh-CN/blog/weekly/2026-12-13-ai-deep-signals-weekly-2026-w50)**
+  - 来源：Daily Digest · 来源时间：12-13 12:29（北京时间）
   - 信源分层：聚合资讯（未提供细分层级）
-  - 雷达点评（上游提供）：只是一份立场声明，没代码没标准没接口，看完继续写你的代码。
-- **[Claude Duet — 面向工作的主动型 AI Agent](https://www.producthunt.com/products/claude)**
-  - 来源：Product Hunt · 来源时间：12-11 08:59（北京时间）
+  - 雷达导读（上游提供）：周报覆盖12月7—13日，聚焦实时干预、记忆权限与协作成本，提到GPT‑6.3 Astra音频理解及Anthropic八代理实验24.5%升至100%。
+  - 雷达点评（上游提供）：个人周报拼盘，无具体工具或接口可落地，扫标题即可跳过。
+- **[OpenAI 声称证明了 Schanuel 猜想 \[pdf\]](https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf)**
+  - 来源：github.com · 来源时间：12-13 07:51（北京时间）
   - 信源分层：聚合资讯（未提供细分层级）
-  - 雷达点评（上游提供）：Product Hunt 页没写清能做什么、怎么接入，先等文档和定价出来再动手。
+  - 雷达导读（上游提供）：OpenAI 在 GitHub 的 openai/math 仓库以 PDF 形式发布文件，声称证明了数论中的 Schanuel 猜想，想了解它给出的论证思路与细节，值得一读。
+  - 雷达点评（上游提供）：数学猜想证明跟日常开发没直接关系，等同行评审过了再看。
+- **[CopilotKit/OpenBot — The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.](https://github.com/CopilotKit/OpenBot)**
+  - 来源：GitHub Trending · 来源时间：12-13 00:53（北京时间）
+  - 信源分层：聚合资讯（未提供细分层级）
+  - 雷达导读（上游提供）：CopilotKit推出可自托管的OpenBot，桌面版把前端与Docker后端打包，覆盖Mac/Windows、iOS/Android，并借AG-UI接入Claude Agent SDK、Google ADK等代理栈，企业版含登录、权限、审批与审计。
+  - 雷达点评（上游提供）：能 clone 自托管，想摆脱闭源 bot 锁定的可以先跑一遍；上生产前先翻 issue 和活跃度。
+- **[免费 AI 母带处理——浏览器里运行的 AI 母带处理，无需上传即可完成](https://www.producthunt.com/products/free-ai-mastering)**
+  - 来源：Product Hunt · 来源时间：12-12 14:51（北京时间）
+  - 信源分层：聚合资讯（未提供细分层级）
+  - 雷达导读（上游提供）：标题称提供免费的浏览器内 AI mastering、无需上传音频，但正文实际只显示 CAPTCHA 安全验证页面，读者暂时无法看到任何功能说明或使用细节。
+  - 雷达点评（上游提供）：做音乐或播客的可以马上试，浏览器本地跑省掉上传环节；纯写后端的没你事。
+- **[🚨 Sen. Elizabeth Warren calls for a new federal agency to regulate AI, saying “executives who set loose AI that puts people at risk” could even face jail time https://t.co/hTggHtFQHY](https://x.com/TheChiefNerd/status/2132126942623408330)**
+  - 来源：@TheChiefNerd · 来源时间：12-13 22:54（北京时间）
+  - 信源分层：高级源
+  - 雷达导读（上游提供）：Sen. Elizabeth Warren 呼吁设立新的联邦机构监管 AI，并警告放任 AI 危及公众的高管可能面临牢狱之灾。
+- **[用 AI 生成的 gif……你也是原因之一😭](https://x.com/bnnyrabbt/status/2131989223616155862)**
+  - 来源：@bnnyrabbt · 来源时间：12-13 13:46（北京时间）
+  - 信源分层：高级源
+  - 雷达导读（上游提供）：全文只有一句关于 AI gif 的"you're part of the reason"重复三遍，末尾仅提示查看最新动态并加入对话，实为情绪化喊话而非报道。
+- **[最新消息：🇺🇸 Trump总统下令美国政府使用AI防御网络攻击。](https://x.com/WatcherGuru/status/2131910849816342916)**
+  - 来源：@WatcherGuru · 来源时间：12-13 08:35（北京时间）
+  - 信源分层：高级源
+  - 雷达导读（上游提供）：快讯：President Trump下令美国政府使用AI防御网络攻击，正文仅重复这一标题并引导查看最新动态，未给出具体措施、预算或时间表，可作为跟进该政策走向的起点。
+- **[真少儿不宜，我丢，全是AI去马赛克 https://t.co/VBSslUEbaW Jasna-LTX 资源库 #NSFW](https://x.com/amiaoapp/status/2131796233341804592)**
+  - 来源：@amiaoapp · 来源时间：12-13 01:00（北京时间）
+  - 信源分层：高级源
+  - 雷达导读（上游提供）：想了解 AI 去马赛克的人可以一看：内容指向 Jasna-LTX 资源库并标注 #NSFW，正文反复强调全是AI去马赛克、少儿不宜，末尾附 t.co 短链引导查看最新动态并加入对话。
 
 ## 政策与安全
 
-- **[Skype Co-Founder Jaan Tallinn Says AI Labs Choose Profit Over Safety, Urges Full Training Halt - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE5GS3JhNWEzaGVNamI4X0psbW40ZURIUEJ4ZF8tNzBySmRoTUxlM3JvSWFENFNONnZWZHAzMzV0Z1UtMmJBVkRlaGYxYjA4MVJRT1NOMlhyYTQ5S1dLTTQtSU1HQ28xcXItcDYtclZvd0JFVnowS2c?oc=5)**
-  - 来源：BigGo Finance · 来源时间：12-12 23:35（北京时间）
+- **[Demonstrators at Key Biscayne Bridge Park protest against tech billionaires, urge AI regulation - WSVN](https://news.google.com/rss/articles/CBMifkFVX3lxTE12dVFkaWpqQkJxbEdjYXppdmpOMDJUV3FaM1l6QVpoaEZlZVFGU0dzaHdFdkg4YkNLYUVJdUh0SGJ2aEdHV1FwS1FyWDdXWVp4Qldlc19Ka1pfWElxSjAtM2MtdnJ6YlZ6VzNwalQ5RUY5anhRTWFUM2p6X2lQdw?oc=5)**
+  - 来源：WSVN · 来源时间：12-14 00:15（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Skype Co-Founder Jaan Tallinn Says AI Labs Choose Profit Over Safety, Urges Full Training Halt BigGo Finance
-- **[Common Sense AI Toys Fail Safety Checks - remio](https://news.google.com/rss/articles/CBMic0FVX3lxTFA2ODQ1d3JtVkFvTlRkT3dkQkhMVERQakhBMWxLU3dOc1paTkJyMVh2U1BiUkZNUlVlYUE3TloxWFNuUHJneUNGZ1ZNSTY2TUZqWjBST1FQdjYwblktRE9UdEJvUzkzYU5QTW1QQ3FGMzFCdmc?oc=5)**
-  - 来源：remio · 来源时间：12-12 23:11（北京时间）
+  - 来源摘要（截取）：Demonstrators at Key Biscayne Bridge Park protest against tech billionaires, urge AI regulation WSVN
+- **[Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned - CNBC](https://news.google.com/rss/articles/CBMieEFVX3lxTE1YNk1iM0VJb2dQTXN2MFhQRlp5QTdWNDEwUFVJRS1nRWJvcU5pV1BGVkZKVWxPc1BzMTQ2WXNkUDdpS1BRWE9JZzc2YTJGVGRRMDIyZzZvY1dzSnF4YjUtYU4wemZuZVRKaWtIdVVhTXpkRVhTUV9UVNIBfkFVX3lxTE9Ic01TRUJKcWNuVXFBNzZqVmRiTkxMMlgwQndNc0tQZGVRV1NCalJraWxlT0VuMGFSN24wQnQwbWNJSE41aTVKZEdGS0JvRk0zMmxrX0tHTzdwQ3ZET2FJOTFXUE5SWnZOUjZtdFgxVTFMbXAtVTJGek9HeWxFUQ?oc=5)**
+  - 来源：CNBC · 来源时间：12-13 23:46（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Common Sense AI Toys Fail Safety Checks remio
-- **[Anthropic backer Tallinn says AI labs put profit over safety, urges halt - Cryptopolitan](https://news.google.com/rss/articles/CBMif0FVX3lxTE5zS3JTWkdJcktaa3ZGUE12YkhjcVJwMDZaSUlNaUZuWlA1N25ZUGlpZm5sbURSdVJXSk5fQ3dCdkpOaHk2Y1hFdW5GNF9WOVRRYkFReU5WdFNWWGJVaTZ1dm4zYkxVd2dLeXlSbnBqSG00Ylo1M2lWeDRrNnNkeVk?oc=5)**
-  - 来源：Cryptopolitan · 来源时间：12-12 22:45（北京时间）
+  - 来源摘要（截取）：Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned CNBC
+- **[Andy Burnham heads to G20 summit seeking global AI safety deal as Britain targets 2027 agreement - Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTFA0d1VqaktsTFpRZzl5RGFRcUVFbFlrNEVpNWYwWDYxRUpCWWpwS1dzczZYcHBBTllnT3Y4?oc=5)**
+  - 来源：Howl.Link · 来源时间：12-13 23:24（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Anthropic backer Tallinn says AI labs put profit over safety, urges halt Cryptopolitan
-- **[Real-world business test shows leading AI agents still cannot turn a profit - The Decoder](https://news.google.com/rss/articles/CBMitAFBVV95cUxQRDdDY0hoV21yMGZPdDBucFlxRmczMmUxNUVRUHRraTB1ZXk4UmZpVnY3NW1wMUFFd2loMk14UTBVcjBOUms1YVdSZkpIaTVTUUtGRExpQjdZdTBuRFFnYzViUUNINjNEMDJMVnp2a2RmRkFhWGdFQ3J2Uk9GY1JpRlhsWV93clNkaHhQbG53aWZBY1liRUd0ajA5aVlMU0NRc1ZtMTVMa29MekI3ZHB3TUlmczY?oc=5)**
-  - 来源：The Decoder · 来源时间：12-12 19:58（北京时间）
+  - 来源摘要（截取）：Andy Burnham heads to G20 summit seeking global AI safety deal as Britain targets 2027 agreement Howl.Link
+- **[Google Partners With SA Presidency on AI Policy Tool, Opens AI Skills Centre in Soweto - iAfrica.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSW1DOWRjbERLZ1NYTnlSSXRxM0VfTXNFZndVMTdMa1paVThTMDE5NkQ5YUxBMDFnY2hvRHFGNnUzUlJESXlpSks0cVAyT0VkaHFaREtfZENuM0JEQ2lUSlBnUEJOTGFrWTBPRmxSVHpDMVcwT2VLUTBPUU1mVEZXN3plcTgtdGtwY2Zidmppc2xBY2tjMHlKU2c5dEY4WGk2MzhlSGpKdDZ5dw?oc=5)**
+  - 来源：iAfrica.com · 来源时间：12-13 23:00（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Real-world business test shows leading AI agents still cannot turn a profit The Decoder
-- **[Anthropic, IBM & AWS: This Week's Top Five Stories in AI - AI Magazine](https://news.google.com/rss/articles/CBMixAFBVV95cUxOWV8wMFQ4TWZxUTlKOXV3eEpfQ3JLTW9zMVB1WFFTMmM2aWVkZWxoRFR4UjdDZ1BWamk1ZDdoemxDSkVfWm9UUE9Qbk42dnM1SnlBaTZNN0dLR3M2OVc1a19UYjYyZnotLVRpSzBPTGFONThheHg2Yl9kLTNMajlmUXBoMkxVbzdWUTNtaURzVElmNVN0NlE1b0xSZVJGTVY1cGg2bWFRRy1JRHZRQllkZ0VtSUtXWUVjQ01GUHVaWmRTaGVf?oc=5)**
-  - 来源：AI Magazine · 来源时间：12-12 18:30（北京时间）
+  - 来源摘要（截取）：Google Partners With SA Presidency on AI Policy Tool, Opens AI Skills Centre in Soweto iAfrica.com
+- **[Why Tools for Humanity thinks the AI cybersecurity crisis needs a new identity layer - The Times of India](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPSGhPQkV4X292TFc4REEzSUZvbTllVjJlUWI4ZjRiMUxXaVBiSmdOWWJxU0YxbWdIMEFKWUlQaURRdG9EYUluMFVLX0NFWi0zckRHVjRHYkgyOFNOUFFuOEhrZkZNTjVNQUoxbWRvRG9oMVZ1eEVvTXVMT0M4M3pkY0lxSjdZNmZ3ZXl2eWYtcmlxN0tYOUZJUGVIRTN0ZXVKZ3k4RDFHTVRnQVlKYl9WQ2N4dnN0aUs5dEFYUy10OGV3YmRZRUJ4NWhzamZhNWdoeFBIUFY5LVJ1R2F5b2ZncncxRTFCeThQaGRxdlRXZDJfLWJqQk1fN2lzVmdYZ9IBgwJBVV95cUxQMkFJTGgwZDA0RTJJNW1Ta1hsd1p2VDFOU0xGY0R4QWlVd1V3aS1xRkdSSGlYdGM0WUMyZXlJUmd6SC1XSnFORlUydnRfdmNWa1c0cjNBVUZrY3hoa2xQSXNYcm93N3h5MXRXTS1sYjV3SzE3VWtmeC16U2hsYjNmcThzYXdlbGdVWHAyLUN3anNFS1MwdkhrWGlDSndwTzlhQUFHTHZhaEp1NDlDTWd2SGZHc0p4ZzZwRnRZSlpEWldwWm40Wi13cTU2c2RaTjAxOEltT1J3ZFRlNTFNS0xiY1ZQYXZ2UzhrRWxQUnZEbGJRc1JWblpaeDVFb3YyM0xaWG1r?oc=5)**
+  - 来源：The Times of India · 来源时间：12-13 22:52（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Anthropic, IBM & AWS: This Week's Top Five Stories in AI AI Magazine
-- **[Anthropic’s First Major Investor Reportedly Warns AI Labs Are Putting Profits Over Safety — ‘We Just Need To Stop’ - Yahoo Finance](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVWpLaTVGMGQwVEp4ZVVBYTRJcVI3eGFhaHl6aWpOLTZmNXRfVUVjcnl2UXZVeEFWS2VnT2x5MmdBdno0d2p1Qnd4dndveGJQWjlFdXpkSG53QnQ0UWMwdkFzX19oOFEtTmxNN09Ld1lqX3ByWEZKOE5TYy1RcW8yZHh5c2Y5U3FyWlJqMjB4dkw4NGdSSDhvMklsMVdSb3dqcG9YamY2ZlI?oc=5)**
-  - 来源：Yahoo Finance · 来源时间：12-12 18:24（北京时间）
+  - 来源摘要（截取）：Why Tools for Humanity thinks the AI cybersecurity crisis needs a new identity layer The Times of India
+- **[Anthropic Vets Target Staff on AI Safety; 5 Deals on Record - FourWeekMBA](https://news.google.com/rss/articles/CBMijwFBVV95cUxNaVlOd2NwOFpyWS01TlZLb1FXMWUwaElsNjRYYXh3SjViNlhfVFZrMzRUX1ZNeWNZcFZJVFgyamFpMG80UWVNU2p4elpha25IeXhCWGVYbElqZC1YWTJXTXpmVnN5ajBDcWhRb0dNampyRWtUdkVzRDBJRHB5cXV6SC1vV2lHUGxBYXYwUFpnYw?oc=5)**
+  - 来源：FourWeekMBA · 来源时间：12-13 22:51（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Anthropic’s First Major Investor Reportedly Warns AI Labs Are Putting Profits Over Safety — ‘We Just Need To Stop’ Yahoo Finance
-- **[David Sacks Anthropic Charge: 4 AI Rules in Dispute - shattered.io](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZkxhNnA4NWF1NkowMXlGQk12cFdIMGt5V3JCTUFScjVIMmpkZXBWTDZRdkFObUFrcGFMN1VyNFhCcDdfOGJ0ZlRrWU1TS0kzS1Y5S29INjMxeFRhSmtSX3hiQTFvbVJ3MEo2enBiZjdQQllZSGJsX0hwalN3aXVDQ2daZUhXRHN2cDhlMVl3?oc=5)**
-  - 来源：shattered.io · 来源时间：12-12 18:20（北京时间）
+  - 来源摘要（截取）：Anthropic Vets Target Staff on AI Safety; 5 Deals on Record FourWeekMBA
+- **[What is neuralese? Why Microsoft is worried about how AI agents communicate - CNBC](https://news.google.com/rss/articles/CBMif0FVX3lxTFBxME5jWUVFR2lKSURvSGZLNllmTnh6YmxTbUdpR3ZHeko2N0gtbWZYVzBWcHZwUlNkdkFBajRkeVJqODhLd09nTlBLUWZyQW5YblBjRmpab3NqWjVVS2tpWk1xaHV4cFZZUUtfTHIzcUlnSTE5c2NDeUZtX29keTDSAYQBQVVfeXFMUHkzd0FOemcwczRQRDljd2JQOTNXSW9iRVFCR09TMWw0TFdvb2hoTUg2cVhzWm5VblV1cmgyd3pQdndQOHNqeFlZb1dITEU3M1FvWExlQ185WTRsQ1pBcUZ1OGRkNFNFbVE2bXlMZFQ3ay1OMXVNVGx6elZZWVpkYllMNDFB?oc=5)**
+  - 来源：CNBC · 来源时间：12-13 22:48（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：David Sacks Anthropic Charge: 4 AI Rules in Dispute shattered.io
-- **[Experts sound the alarm about AI-enabled toys ahead of the holidays - The Washington Post](https://news.google.com/rss/articles/CBMivgFBVV95cUxQMEk5TTNZOENxTm9oWEF5OG03a29mNjVOX2lpU3IyVkNTQW5nNEJDWDV5WHd2OVNXV21Yc1ZsR3BhblFwdS1WaGFCQm9kcWtfYS04UzNjV216ZG9lWEUzTnhzWHdDRTVmYzBjTVVoVHplNXR4NGlsbk9abjR6d2FVNERscjB1T1g4c3UtNG8wNFEyRTExbTB5LVcxMDJBcktDSE40cXNPSEJEOTdCWEhvVmJFTzQxNlBITFlRajR3?oc=5)**
-  - 来源：The Washington Post · 来源时间：12-12 18:03（北京时间）
+  - 来源摘要（截取）：What is neuralese? Why Microsoft is worried about how AI agents communicate CNBC
+- **[There is a path forward to AI safety — if we’re willing to take it - Inquirer.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxOY3VIa1pZdjNmOG5heVFjdk11djhtOTV1RG1LQkJ6dU1sSzMyQ3pKaGhmUE5CNmkwRlJxekM3bmxDSXRDRHB2MFJLT3ZtcDVza1lCSzN2TlVPN1RVX0hSQ1F1dnhTeUpPTEgtWWJIOUx6RU4wQjF1RmxiT0RDQVVuYXk5ajJET2M3eVdHeVpYVlUwMlJwYUQwdGlQQ2hQVkgtNmNobTVDUVU5cTI5YmxUQm0xakdJTHdCT3daMDVB?oc=5)**
+  - 来源：Inquirer.com · 来源时间：12-13 22:30（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Experts sound the alarm about AI-enabled toys ahead of the holidays The Washington Post
-- **[2 AI Bills Could Hit Open-Source Models, FIRE Warns - shattered.io](https://news.google.com/rss/articles/CBMingFBVV95cUxOSFN6Uk9ld0RpS2dWbW9mems5MnFPQ2lWM3N5Z29CM2d0T0pMbXBPSHMwMmJPeWpjZ2xVRVhQRjBpcXRTclBnWWduOVpFTkNkdERVUEozSmVGZDRxNDFHUFF4Vm5peUZ2X051UWlDNTdIaXBzbDBTRnByRlJaTFctbHlxRU9NSU9jYVE0Y1MxQXdSR0UyY0RXem9ieTRQZw?oc=5)**
-  - 来源：shattered.io · 来源时间：12-12 18:00（北京时间）
+  - 来源摘要（截取）：There is a path forward to AI safety — if we’re willing to take it Inquirer.com
+- **[US-China AI safety talks stall ahead of Xi-Trump meeting in Miami, Nikkei reports - Crypto Briefing](https://news.google.com/rss/articles/CBMickFVX3lxTE0wOVBEeDVOdjNsUGFaZzNWZFJoVUNxOUhUd3N2QjhGVlFCYXhRYzgtYUFSUWlJZ1MxVVR6LUwzeVktYktFbUxfdDN2U2RQWkNOZ05NWWVzWWJPY0ZTOE9QOXVuTkJ4Q0hnRUZ0RGNjTTI5QQ?oc=5)**
+  - 来源：Crypto Briefing · 来源时间：12-13 22:24（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：2 AI Bills Could Hit Open-Source Models, FIRE Warns shattered.io
-- **[Board advances policy requiring inclusion of AI in SD university degree programs - Black Hills Pioneer](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPbUV0ZERjYzRoX2o5YTZsNXJHeXQwZUJSc2ZRQjk3Tlh3NXZJeWg1UlFTU2Nvb1J1aVVadzFwNG1NbFpmaWROYnBjTUxVZ2dQdE1nTWxzdDhRV28tTVVUWXBpTVJRc1kzakVkYVdWZmhTalpNZW1CUnhqbldGc0pmUGdXV3c5enlpYVdrWTdqMTA4b01wX3FHT1NfWDBpTm9SOUxnZnVnUjNoQVZ0M3BJRFpKNWRBV1phWFBzRTktSmtheGhjNTZvcW9YakVVR2JhMGVaa3JQWU1DOUpVSUF0SlRpcGZxcEl2WVRrVkZ0eExrNDNLWFcxNVk5QQ?oc=5)**
-  - 来源：Black Hills Pioneer · 来源时间：12-12 18:00（北京时间）
+  - 来源摘要（截取）：US-China AI safety talks stall ahead of Xi-Trump meeting in Miami, Nikkei reports Crypto Briefing
+- **[Anthropic’s early investor calls for AI training pause as market pressures mount (ANT) - Seeking Alpha](https://news.google.com/rss/articles/CBMiugFBVV95cUxPMU9nakdxdTVzVHBLNzExcWxfc1MyaDBtb0lXX1V4M0VZNUtETUZXajcxczZ3UWVyajF3TmpPTV9CVjc4RzJnVTV0cnZvNzBNTEJnQklDVng2THRuU3kyNU9EcmdoN2t0Tko5UVFIR3NzTlFycHp0ZTZZRVVSZUwtcEh2VTNyNTlDOE53ekJZY1pUeE5jTEJTcFR0NGtXYlFtUEtCSUxvMjk2eWJQMjRhZ0hoWjg4aUR3VEE?oc=5)**
+  - 来源：Seeking Alpha · 来源时间：12-13 22:18（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Board advances policy requiring inclusion of AI in SD university degree programs Black Hills Pioneer
-- **[OpenAI launches new model amid growing calls to slow AI race - Tech Xplore](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NX1NBN0I4eVFJTEpXUkNmUTVLRzVGNTdKX21sMzh1dGMwV3QwaTRIWHRGUHR0b2UxTGpWZGFsVWc2a25RWGZXQ2lBM3pfZVZvVUpUNDJRM2hWUmxkNm9j?oc=5)**
-  - 来源：Tech Xplore · 来源时间：12-12 17:25（北京时间）
+  - 来源摘要（截取）：Anthropic’s early investor calls for AI training pause as market pressures mount (ANT) Seeking Alpha
+- **[Stuart Russell Urges India To Prioritise AI Safety Over Total Self-Sufficiency \| HTLS 2026 \| Hindustan Times - Hindustan Times](https://news.google.com/rss/articles/CBMi5wFBVV95cUxONVJGSTVDcW9HV09tTXVGZm9oUTlvaDJIVXJSRzdXMWE0eU1OVXRCdFIzaXZwalNldDkwZkVCMktWSjNXZmhTWHAyZkdsUzUtU0ppdFJmUVJuWVhKbWozYjRPS2JxMWFZVThUT1NDVEp0MjZJOWpycTltbnNZaXpVSFFXeHI4Vjl4YVJsTy1RUVdjUXJxSWFYbXVZSGtUVExodDZMeGp4MzBacnQ5MURaVVlSMEtNakZIVnZDN0lIMXhvQzJSWFlEQnVoUkh4bDZHS0RKXzdMYTZjMlNKaWt3YlIwV0FTb1XSAewBQVVfeXFMT3lfa1JGemZKb1ZvUDRNNGJvRFdMaU5PN1JjblY4cy1MREM1eTZDTFZHMEdJdFI2c2ZxbGNsM0h1WlBxRS1CM2FqQ1pVWEpnc1l1Y3hnQmNVQXZkUTNFUnZtT0ZHcWVXZ2syNVBhSFVzSzZYVFdQaVYzMmtRdkNiSHNpUHZlT2hvQW13Z3ByMmIxSTJicGJNdkJwaTlOSWhoMVpiYXBWNW1EZ01uOXhYMnV0UUZ6S2FUTWpqRlFKd0hWQTE1R19rRkRBdVZJdDdTVDRUaUpOVS1XMVpSR3JUb3BIQmtUTGdicHlKeWM?oc=5)**
+  - 来源：Hindustan Times · 来源时间：12-13 21:42（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：OpenAI launches new model amid growing calls to slow AI race Tech Xplore
-- **[Legal AI Maps Policy Clauses With 86% F1, but Cannot Judge Compliance - Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxPQlh4WWphM1l3RnNVY3BOUFg1QWJKTTMwdXNRYUppWUowdHdIdzJtYkVDXzZVQUVpRl95NVRTWGRha2ZvOS0yc3RiSHNlZjYtM3pFZXpWMDItaEFWSjl4aHFpZUpmYlhQbE96RGVNd01YUTNDVnJNZ1VCaW1UOGh2Q01kQl92N1pFUXVPaHlnYk4xZTF2Q093?oc=5)**
-  - 来源：Bioengineer.org · 来源时间：12-12 16:03（北京时间）
+  - 来源摘要（截取）：Stuart Russell Urges India To Prioritise AI Safety Over Total Self-Sufficiency \| HTLS 2026 \| Hindustan Times Hindustan Times
+- **[The left wants AI to reshape America's national security agenda - Axios](https://news.google.com/rss/articles/CBMie0FVX3lxTE9vZlhva1dyUTNaUUtNUVZHYUt2bVEyOUl5b0J6b2tvdzNjZU1TYUY5SXBDbXVUOVIyZ3h4eHFEcG1BTHR4WURnWm9jWkJ6OU1RVlJVc3JBc2JmelhmMjM1TmRCSXZ1dENHdzlYMW43TGowWVlhQVMyZDJRcw?oc=5)**
+  - 来源：Axios · 来源时间：12-13 21:21（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Legal AI Maps Policy Clauses With 86% F1, but Cannot Judge Compliance Bioengineer.org
-- **[Poll: 53% Back Assault Weapons Ban, 62% Want AI Regulation - shattered.io](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY2JDTGlSbjh2cGRxRk1DMU9GR0szVzdwcXJxYWFxQ1dVTVlHRlA1eElmWGlaUGRVaDZCSkVXYmo3WV92UmVHc0tzZmtMTloxQk9uUU1mMU1tNHRNbFREbTBEYjRXOWduN3JwTHZvdW13aHhGSW11c21WNG5fUXNwWlZLUEVfQjdmNF9vOHE1NEM3UTNpZzdQcndzZm1obEdHVDk0cWNnbERuQlYwS1MzeW9JN1hsdEVG?oc=5)**
-  - 来源：shattered.io · 来源时间：12-12 15:35（北京时间）
+  - 来源摘要（截取）：The left wants AI to reshape America's national security agenda Axios
+- **[Careless AI regulation could hurt California and the nation - Orange County Register](https://news.google.com/rss/articles/CBMinwFBVV95cUxOU0VJaWtUd3huc1M0LUJ3aW9FYXdzV3VrVllhLUp2bUkteDZCVlFBLUdmRHRyLU5aR1I3SkpjLTFRRnRXRUNDT0dBelE1UzlaLUpfV2xoWUNtWDg1cWczekxQQlBiSVM1UHVxXzNURGxsVkxNdmkxNmVDUmpyME1hTjJ2TnFfRHdJM3hjNGFKR1owajR1S3EwdjJoVkpVM28?oc=5)**
+  - 来源：Orange County Register · 来源时间：12-13 21:00（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Poll: 53% Back Assault Weapons Ban, 62% Want AI Regulation shattered.io
-- **[Stanford AI Governance Lab Policy Fellows Program 2027 (up to $115,000) - Opportunity Desk](https://news.google.com/rss/articles/CBMimgFBVV95cUxNeXlMLUZua3o3NmNBNGktSGxoWGZ6OXVhQjA3c0wwQkh6ajM4MW9pYldEYzJSemo5TElBZTUtY2YwcUl2bElzYUdGVnFXcFIwRkZfX0xtd3lLS3ZxU0NvOFhEcFpDTk9taFJaY0VGb1FQUEloUGR1SzNGbkhuRldSMTVXRmVVUXY0U05jYi12amQyY0ZQY1IwTzdB?oc=5)**
-  - 来源：Opportunity Desk · 来源时间：12-12 15:33（北京时间）
+  - 来源摘要（截取）：Careless AI regulation could hurt California and the nation Orange County Register
+- **[BEL and AI: Centres, Policy and Partners - Envanter Medya](https://news.google.com/rss/articles/CBMigwFBVV95cUxPcGFfNXBjN0IzamRBSl96ZHZTeklpRVc1QVdzZVlHMXNkV3pvQ2JrX1pfSXZVMDNXSDEtdXptUUtnSTRNbWJzbE52TTFEQVZNU0hzREFuR1NRRlJ5MkwtdnoyVVpEelFxdHBPck00Y3BiMURQbTY1bml3d3FVbTFlcHJmYw?oc=5)**
+  - 来源：Envanter Medya · 来源时间：12-13 20:52（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Stanford AI Governance Lab Policy Fellows Program 2027 (up to $115,000) Opportunity Desk
-- **[MPS produces draft on classroom AI policy - Minot Daily News](https://news.google.com/rss/articles/CBMingFBVV95cUxNRERyYndHUnBDRG1xdXdqZ0RqellVOFJma1R4YXpUSzczRkxQaEVtamRVRlFmdUlDODJmbTlzUjFVUFRNVUhINHpEMWFnbVlzU0pqNjlXY0dhZmxBcWF3ekVHbDJUNHpLY1ZrZWc2NEQwYUZ5Y2JJdHYwZFRwMk9sODFmblE2aFVGR3paTVVSRGU5ZTRVUzV2UkdYRGJidw?oc=5)**
-  - 来源：Minot Daily News · 来源时间：12-12 15:32（北京时间）
+  - 来源摘要（截取）：BEL and AI: Centres, Policy and Partners Envanter Medya
+- **[UK unveils draft AI safety standards ahead of G20 Summit - ET Enterprise AI](https://news.google.com/rss/articles/CBMiygFBVV95cUxOemFMalpPQUJzcE1BdWxzRU1CMVNZT01qbDlxcDdSQ1VocnozNkJaNm5kZVZJV2g2WFJFejFVaDJXaGtQQ2tyV2EyUllFSUc3NS1RT2JIQzFMUnNPSFFoYUdxOHZUTEMwZEN3OUlRaC1lRVpLMS1TSVBMLUxOWjRmcmxYUXZsNU42R240RkU1NVpnM0w0X2o0eWRGLVpzTDljNC05ZU5YLWJMa29nVGxZNHNGMG5vVkRoOWVodk5ZQnl4cnBNQzFYVDRn0gHPAUFVX3lxTE92dXRYZFI1RzE5b2xFWHpxOWg5dWNFLUlTUXB0SzVpU29CU3BsN1lSaG9TQjh6eWUtaDloai1fNGZSUXAyQkt4SGRzeUNLU0ZSckIwZS0yUHY5dTdkcFF2VE9wZEF6LTNVWlpPUS1jdlNqRVA0aDV4Vmo3Z0pVZEdFLTk3Wm1aUjZTNkJpQWJKUzY2MkRMYUQwVzdvQURMMEZRRS1YbFFQSWhJMzhqbW9yQkJ6TW82eTJOdFpCTDFHSWgxVkNxYTZySUVpZFl6bw?oc=5)**
+  - 来源：ET Enterprise AI · 来源时间：12-13 20:43（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：MPS produces draft on classroom AI policy Minot Daily News
-- **[Poll finds majority back assault weapons ban and AI regulation - Ticker News](https://news.google.com/rss/articles/CBMijgFBVV95cUxNelV1XzlsOGF6czNjdjVCLVVUM1l0Vk9JLWlBYnBrZS1RQTN4YTlBeEpYRVRrNnN5a3Q1WDc2MnU1bm1GeC0zLWFET3IyZWZ2bkRUaVAwLUdLRjhETkowRG1YQV9PWlNjVS01enBrQUYxUVRQTWFPUHUweU1la1FqNXBjUjBVZmpndWlCbUZR?oc=5)**
-  - 来源：Ticker News · 来源时间：12-12 14:46（北京时间）
+  - 来源摘要（截取）：UK unveils draft AI safety standards ahead of G20 Summit ET Enterprise AI
+- **[Microsoft AI CEO Mustafa Suleyman blames AI race on 'stupid, male, competitive paranoia', says; real reas - The Times of India](https://news.google.com/rss/articles/CBMiqAJBVV95cUxQVXdFcDIzM19fVWhta2t4eEpMbHJ1cm5wUEwtUGtxdHVWa1hWNUpRZjBSVHVVd3duRmRCdG1lVGZfTXJvVUtKQzAwVHBfY0NwX2w4WWNkakVXUHBiaFQzd1lYZ180eHhFeG9kcEhLYzBuVlIxTnJqSkQwTnlKOEtqS1VscW9GNjZBX1F2MmEyQ0VLazcteVdURVNPMTluSFhzUDgtTm1aTnV3TGZoYlBsWWhZcS1yOUlWeEpfakJKT3ZNWjBEOTctZ2hYNkdqTF9sOVZydnpyTlhwcm5keFJoaU5lYm1hUEtiYXFGVV9Tc1MxT0JhSEt2N0NvM0xibk9aNVpqV0NqcjdVOTRtUjdnZ3lhMFBsXzNFUHZ6SUx4MkM3NF9JbmFqetIBrgJBVV95cUxNelY2U29UMTZ3dkV2Y2RNdUtIWWZrUVRSZU9uYzhLejhybkpNY0RkZmxMWlpPUlY5M2xhaTVQVXZtLW52dE1vbk1XNk94b092aGVxaktKS0JPbTl3a0VtalNvbVlnenBMcW44UnhlLXgyRDBvOW16Vnh5ZHNuREIxeUY2ZXZPNS1PNDBla25sWEU0X1FfeWtaM2djVHFZQ2Fob2VCSno1Q0pYcFdWZ2M2ZHhITG1YZUpHYlRJMkZvQThFTXJuR1Y4aTJxck5vMW9PS3NQLUZxaXNUSENaWjVvYzNiUE95VDUtT2pMOENCWUFvc2wwUkdFN0ZfekNqeFcwb0g1Y3J4Y0ZUM1ROT3YtMjhqTjJuYkJYRVk4T1I0SG9XMXlyU0hBOUthb3dtUQ?oc=5)**
+  - 来源：The Times of India · 来源时间：12-13 20:37（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Poll finds majority back assault weapons ban and AI regulation Ticker News
-- **[As global AI fears reach fever pitch, China races to recruit safety engineers - South China Morning Post](https://news.google.com/rss/articles/CBMivgFBVV95cUxPenpvX3Z0VFBmZ0gxbTRCS0QwXzR5NndidUN6RVdSZWc0RFVSVkVwOUdrRTZkTWw1UGR2UV92OTZZX1pOZFZqZmVJMlQ4QmVoMjI4eG5zU1VVT1FMSjhhel9fZG92ODRabmVEcXlLZlZmcmVZMzZ6Z1FIYTlucjVDbWpWNXVqNWpDcFZkZURNMTRpSFQ5c29qWUpueGkyclZCRU9uMDgxOHF6WXY3V0R1aHYtQU9FaWgyZ0NWOUJR0gG-AUFVX3lxTFBFMTNwN1U1Yy15elItYXNHek40MElvNEJIT1pELXZtSDhDbVNQV1RLdlFaTzYwRFhnMVJJUFdEZVdEamd5eEpLSTB3Ry1IdEJVR1ZmYTlXbDA0MHFVZHlON2pYZmFXZU1JZ0d2OEt4YUhpT1VhbUR6VTBUZHFvTXhSUmV1aktPUkNQbFpPUFF4SzNqXzZzaEtsZzdFeDhyNnptUFZMTEM0MzhXaXBjUUdJSTNobGctUkhuWU5TRlE?oc=5)**
-  - 来源：South China Morning Post · 来源时间：12-12 14:00（北京时间）
+  - 来源摘要（截取）：Microsoft AI CEO Mustafa Suleyman blames AI race on 'stupid, male, competitive paranoia', says; real reas The Times of India
+- **[Carney heading to Miami today for Trump’s G20 summit to push for AI safety - CTV News](https://news.google.com/rss/articles/CBMisgFBVV95cUxQM1RtalV6U2dqZUNZQ0MxalhFZVdQSHR5NGYxcERDRUdfc28zR3hJRnJHSThHcGY0QWRyTGR1NkxVTWRwN01NZ3BwTEQ2NDJYSEtSV3hRUWROTjR3emJtMmlHWUxJeElnUUJ2Q0FtTjZ3bWN4SkVNbXZDaWI3aDlGQkpiVkpVMG9SY2JvN0R0aEwwSFJBOV9hbExLa01iS3JaT0dCYzQ3Vm13NVJidzk2NlJR?oc=5)**
+  - 来源：CTV News · 来源时间：12-13 20:28（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：As global AI fears reach fever pitch, China races to recruit safety engineers South China Morning Post
-- **[Europe is betting on homegrown energy startups to power its AI ambitions - CNBC](https://news.google.com/rss/articles/CBMihwFBVV95cUxQMGV6UVZUV0lWU2JjaEkwdWRpeTZrVDZjN3BKMmkzbzB1YXZLM2NQR2ZVTnRoYjdPeDhaOFBkbGF1amh1Nk5hdDBxbjRoS3locGNWcFRkaVVKS1FVbVg4eVZnQUwySUVFbnBTdEItanZFWFJ5dHI3SmtkQ0ZxNURmVklEUkpKTUHSAYcBQVVfeXFMUDBlelFWVFdJVlNiY2hJMHVkaXk2a1Q2YzdwSjJpM28wdWF2SzNjUEdmVU50aGI3T3g4WjhQZGxhdWpodTZOYXQwcW40aEt5aHBjVnBUZGlVSktRVW1YOHlWZ0FMMklFRW5wU3RCLWp2RVhSeXRyN0prZENGcTVEZlZJRFJKSk1B?oc=5)**
-  - 来源：CNBC · 来源时间：12-12 14:00（北京时间）
+  - 来源摘要（截取）：Carney heading to Miami today for Trump’s G20 summit to push for AI safety CTV News
+- **[Burnham Takes Frontier AI Safety Push to Miami G20 Summit – QNC News - Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE5BMDBPOUx5UEphSTFQYjlaSHo1VVduTHR1Rjl1YlFJMi1HQ0cxZ0FTM1hJWEgxVTVyOHkw?oc=5)**
+  - 来源：Howl.Link · 来源时间：12-13 19:40（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Europe is betting on homegrown energy startups to power its AI ambitions CNBC
-- **[A reckoning on social media addiction came late for many kids. Will AI safety be different? - Post Journal](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOT1RBenp3WnFNRWtzVnVOeU5pYkFaVnpSellMSmZRZGEzazRMQ3h2bDE4RXFGd0poMHJGSEctdnJQZzFEZGtjVDVBcTV5UFVBTjZGcXk5VzJYM0JCb2FZWkxMVW4xNjJ4eWpuZGxDaFA5SFZBR3RtdExDbGVxaWFDRGZfc0dZdXlqM1hFU3d4c1VobVNUZEtwdE5LTm50NGd1c19mUTgyOWhNVTFHTkoyN3JkblZmUlNJQzdjaGU5SmdOdWFrZUIyS0x5RlVOZzB6RTBrYmRpSXk?oc=5)**
-  - 来源：Post Journal · 来源时间：12-12 13:56（北京时间）
+  - 来源摘要（截取）：Burnham Takes Frontier AI Safety Push to Miami G20 Summit – QNC News Howl.Link
+- **[Disturbing safety campaign exposes the dark side of AI chatbots - Creative Bloq](https://news.google.com/rss/articles/CBMingFBVV95cUxQa08tVHdqNDRXU0JzeG5XWm9OcG1rd29hRUZTMVJwYXZXcElrWlpCRHNCRlJ1ZHdRX2JLUk9PYWs0dzZmamY4aHlPTy1Ua0g4aTB3cDNpVXdsV2tzOWlKSjZJa1h0azJhbnlJeFR4dW16SGc0M2Q4RlFmNVlvX1ZYS2ZXZ0RVVWtxcWQxUng2aVk5Y2EwT0xCWjBXcUJtQQ?oc=5)**
+  - 来源：Creative Bloq · 来源时间：12-13 19:00（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：A reckoning on social media addiction came late for many kids. Will AI safety be different? Post Journal
-- **[Artists can’t see what AI learns from their work. EU wants to change that - EU Perspectives](https://news.google.com/rss/articles/CBMihAFBVV95cUxQZC1tckxhTUdzeUJpMVVGNndJdEE3R1hBaW90YThlZS16MlNndDFfdnY0RDVNOGYxRDk1N0tsUDREVWRHcTBpR3VqWGNIbk9jd0t3RkkwVHh5OGVXRmtNZmtTXzZhRzZkRTV6NVJTSWZ1UHFESXJPcjM4YVU2N1BPMXBKX2Y?oc=5)**
-  - 来源：EU Perspectives · 来源时间：12-12 13:33（北京时间）
+  - 来源摘要（截取）：Disturbing safety campaign exposes the dark side of AI chatbots Creative Bloq
+- **[Early Anthropic Investor Jaan Tallinn Warns AI Firms Prioritise Profits Over Safety - India News Network](https://news.google.com/rss/articles/CBMixwFBVV95cUxQSEFWSlNJOHNOb3JVdVlOZTFtdFJOcVcwU0FTLXBxR0QwejJUajVfa1JaZmEyRzVVMk45OEhtR3I2TTBBTzAwNG9FWFAzeFZ3bFVkVEZ5c3RaMXNlakRBWHZmUmtNNGZTMzNDRUdLVWtXSzRBZHVDM01feG50LTlzZWxzRk9OOHNBbFZtM3ozS3g1M25rQW1DNDNvLVFrQk9SZFE0bGhBZm8wMHpPVE5KSm1fMnVVeTN2cEE5UUZLNUk2cUU0VTI0?oc=5)**
+  - 来源：India News Network · 来源时间：12-13 18:06（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Artists can’t see what AI learns from their work. EU wants to change that EU Perspectives
-- **[DCSA turns to AI to screen contractors for foreign ties - Federal News Network](https://news.google.com/rss/articles/CBMisAFBVV95cUxPM0g4dzlEcTlsUUQ0bWc5YVBsYUxwLXZ4cXVWR0dpVVFCZ2IwR081YmJMWXVBY0FJVkxSYkhQaF9tdUJvYlUyRTZ3eFlMcGhudkFqSGF1OWpya0hRbV9aSHU2MWtkdFZZaS1FN0EwdU5VcDZPTjhvSXpQVVl5NjVYb3hXOXdDcnhVcGxONFhQUVFYRlc2bTdkRUhRWDE5RVRkSWd1dUhaVGlaNTFpWUpXMw?oc=5)**
-  - 来源：Federal News Network · 来源时间：12-12 13:26（北京时间）
+  - 来源摘要（截取）：Early Anthropic Investor Jaan Tallinn Warns AI Firms Prioritise Profits Over Safety India News Network
+- **[Wells Fargo CEO Charlie Scharf Calls for AI Safety Cooperation as Cybersecurity Risks Grow - Tekedia](https://news.google.com/rss/articles/CBMitgFBVV95cUxPejdqbkZ5Z1dXRjJ3UEdfQnUyS3RnaFVTSlY1SjcyZUJkWXo3V21uMmpncjhKWVVHaUpZMVcxV1FvVGxVN2phUXhXeGJUUDVoQjlnSFB3LTFZVWlhdmpoYjNkc1ZKUGt4OFlxSkxIYzk1T2ZJUGM3RVUwT2hsNG8td09fSWFOMEplV0VieU16TWprT1BPREM2bDNIMjkyeDY1RHZXLXdDd3lyaHZOa3lUeXMxSFFmQQ?oc=5)**
+  - 来源：Tekedia · 来源时间：12-13 17:30（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：DCSA turns to AI to screen contractors for foreign ties Federal News Network
-- **[Congress gives Trump power over Copyright Office, stoking AI fears - The Seattle Times](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZFFXakd2R01nNnMyeDkzcDBPaWFJTTBOZUhRamFOTWpVMjJsY2pqdHJBdWhzQm1rdmx1T3h1UldNdlh2aExvWDNtM1piaFUzTHNIV3Rzdkx2RU54MGxEU0Y2aGZMSkU0cndRM0FIWG5lOU5sOFlIS3ZHb053QnBGTVNYWk56VEVCTWhJR21Kc2EwMWN1bzdIWFRHOXZRV2FZUmd1VEFWczZaak1UMGZKTlMwb0c0R1hqLWVmLVA3Z1VLdw?oc=5)**
-  - 来源：The Seattle Times · 来源时间：12-12 12:35（北京时间）
+  - 来源摘要（截取）：Wells Fargo CEO Charlie Scharf Calls for AI Safety Cooperation as Cybersecurity Risks Grow Tekedia
+- **[AI Safety Takes Centre Stage as Magic Rejects $10 Billion Valuation and Anthropic Faces Cryptography Backlash - Tekedia](https://news.google.com/rss/articles/CBMizgFBVV95cUxOR2xpVHJtZXpsTnlKOGVnMHFoWkJybDdYZzN2SW1YdEFpRndlYVZSV0dZeFdwZFpiTHMyNmFremg4SmdiSllPYkw1ZF85WnVSVlpDWWJEb0dsbE02YjJQSm5xekNvMkhESTFnaDEyUm1RLTFnVlBycHlkdkhoOGI2YWtsVjdRU3kzMVNpejhPLVZsYl9fN0lJTER5ekw0ZWlzTTcyOHhVeXVnWXIwNjNGcXNtVXNSN2U1ejVoUnlESXhzdkVfckhqcGFJWmdkUQ?oc=5)**
+  - 来源：Tekedia · 来源时间：12-13 17:27（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Congress gives Trump power over Copyright Office, stoking AI fears The Seattle Times
-- **[Palisade Research: AI Safety Lab and Its Papers - CASRAI](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RQmJXbHA3SVNCX3ZvY2VxSmFDbURoR1E5NnA1OExTWjNERXNUbmx4UkJ0cEpHdU45UldONy03TWJJTjZMOWVXSi1QekhKS1dUd1FDLUZn?oc=5)**
-  - 来源：CASRAI · 来源时间：12-12 11:13（北京时间）
+  - 来源摘要（截取）：AI Safety Takes Centre Stage as Magic Rejects $10 Billion Valuation and Anthropic Faces Cryptography Backlash Tekedia
+- **[Burnham seeking to broker AI safety agreement at major summit - The Independent](https://news.google.com/rss/articles/CBMipwFBVV95cUxQNXRaUWtsNFpNQTlmc2JsdWg0TFZTUTRYdklnV3A0MzBkV3ZGaDNuUzFIc0g5SjlYeXBUOUxQVE9pMEZZb0V2YXkyVDk1bENvVTU0OUdDU2JCTmJNOWtXSFZHcDI5enkxR3FqdjZiYS1OcEVnai1JWEtRX291Um9pR0xTSmdrcGp3Y09fREgzUjV5TG5hWlZtX0dUS0lJZWEyR1dBNUJwZw?oc=5)**
+  - 来源：The Independent · 来源时间：12-13 17:07（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Palisade Research: AI Safety Lab and Its Papers CASRAI
-- **[AI hacking: cyber offence vs attacks on AI - CASRAI](https://news.google.com/rss/articles/CBMiTEFVX3lxTFB4M19oRVdkU3dwcWktNWRuTkViVzRJTnZvMi1LMzUyREU2TmlUR19XMkN1b0RIUW9CMWJMSm5rYi00cWRLZ0lIV2owbTU?oc=5)**
-  - 来源：CASRAI · 来源时间：12-12 10:46（北京时间）
+  - 来源摘要（截取）：Burnham seeking to broker AI safety agreement at major summit The Independent
+- **[UK Seeks Support for AI Safety at G20 Summit - Voice of Nigeria](https://news.google.com/rss/articles/CBMickFVX3lxTFA1WjBlVm1SZHR6UmtGb2dzWE5WOU90aG1EeE50eEtIclo0MnZzQnA3R09LM0t6VzFVWDNKQlZVckZiWFNZRmZEV2J2cldwMGRSRThFV0tWa3ZYV1RSYV9sVGhzLVh1Z1BJMm1BV25fTUozUQ?oc=5)**
+  - 来源：Voice of Nigeria · 来源时间：12-13 16:49（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：AI hacking: cyber offence vs attacks on AI CASRAI
-- **[Bill Gates says more cyberattacks to come if lawmakers don't pass more AI regulation - NBC News](https://news.google.com/rss/articles/CBMixgFBVV95cUxONnB4MldYSzUteDdOdzZfQVBaUVNCSkZyUlJpVmkzb25mbUhWOEdKNW1NUnU5RDcxSXUtV2hXRjZ4STdRcFdOTzRhWlJvalI0SkZFd3lkc2gtekMzSDhBYURoX0dkVWxGN3R4OF9CeDZuRnBrUlQxTTBmZ3BqcG16VjI5Wk1tUTUxNzEwNVNNbTJZQTdGMXJraF8zei1uYWc3VTVVOHZNQWsxTnhVSzZscDI1cHpvLWRiUXd0N2hpbThDSjd6cVE?oc=5)**
-  - 来源：NBC News · 来源时间：12-12 09:00（北京时间）
+  - 来源摘要（截取）：UK Seeks Support for AI Safety at G20 Summit Voice of Nigeria
+- **[AI Safety Walk #1: Regent's Park to Primrose Hill - Superpower Daily](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcTNEdUtsOUFkVTZuc1BRMVhsTDJXdUtySFFGeUtxWkt5cjNWU0xCTGE2QWdNU0QtX2ZPUGNqZ0ZBVVR2dlVxZWZRbUFtR3pkakNIZUxlVUlQMTJRaTFyNU1hbHBzMlBnZi1ubmNsV1QwN0g4MmF6aF9JLW0wNmVPOVpYdXFFSm5WUzBNbGMxWDZkdlBycDB0SjAyRndMNm5lM1dsak9nTTExVzkwcnV6aXJEaV9fNVBiSnVN?oc=5)**
+  - 来源：Superpower Daily · 来源时间：12-13 16:02（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Bill Gates says more cyberattacks to come if lawmakers don't pass more AI regulation NBC News
-- **[White House Reviews $200M Industry-Funded AI Safety Institute Plan Under Super Intelligence Task Force - AI Weekly](https://news.google.com/rss/articles/CBMipwFBVV95cUxNcjdsR0txTTVNbjBXdDB0QUl5TmsxSkJ3S2MyR3paWlcwNGlNS2Y5LUNaNWZvdlVfWmw4RTdIaGFyN3E3bG9ydXhneTQ0cEUzNHBYOE9EY0lTMW55Z0ptWTJ6aEZUbzRvZjhjd05kbDhpblhvQ1FvNF9RdGZEYTNqOUtfUGdFYnctZ3AwTVRKakNlVm5tQTRNOXpYcWFaREhxbDh0Y3JMTQ?oc=5)**
-  - 来源：AI Weekly · 来源时间：12-12 08:26（北京时间）
+  - 来源摘要（截取）：AI Safety Walk #1: Regent's Park to Primrose Hill Superpower Daily
+- **[Ahead of G20 meet, Australia urges US AI companies to help combat global hacking wave - Anadolu Ajansı](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbU5WSXhLcXBsSnJSeVhXSnRGZmRyUzNNUjZzc2d0eERCTjVFamRwaTNHQjFPOTg5NE9QZ1NwdldMNV9Pc1k2VGtUU2NGVUR2eFpJMGE0X1JDMGNWUWUxT0NkMm80MHAtOHZMR2plRTduczZ0MFFJRXdnWXU4OW1ya2tzRTJESVlRZUVSVVlENEZyY2huZzJCQ2dVUXlPaDg5cmRoTnNWQzlNSmpKU0JOT2FRQWRPaEdjeDlEVWN3U2RtSkFqanlWdE9aYzRKeENmbmZYX0hhVjc?oc=5)**
+  - 来源：Anadolu Ajansı · 来源时间：12-13 15:11（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：White House Reviews $200M Industry-Funded AI Safety Institute Plan Under Super Intelligence Task Force AI Weekly
-- **['Safety needs to catch up': Microsoft president urges action on AI risks - PBS](https://news.google.com/rss/articles/CBMipgFBVV95cUxQS3hzUDZyTnBtQk1rMi14V1Z1WjhWNlpZVUt4WVFLYzJBeENqYzIyOUI0N3FQWDNLN1pCb0MzbGw0b3N5NDM3RUdrcHBvVVBHV2RPR2hpTXZKelFETEU1WXZXOTZRQVk2VWxrZlF6aGxCNVFvdnpoZTMzaG51UEx2T0VDLW5OaG1jWWo5ZkNwRlhkejhvWXNXQ1NKSFRGWjYtX29laXd3?oc=5)**
-  - 来源：PBS · 来源时间：12-12 07:50（北京时间）
+  - 来源摘要（截取）：Ahead of G20 meet, Australia urges US AI companies to help combat global hacking wave Anadolu Ajansı
+- **[Former White House AI Chief Accuses Anthropic of "Regulatory Capture" in Washington, Open-Source Ecosystem Faces Siege - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE1ocUUzR3c4Nzg0bW4tUGo4b0d2QjhodDRVXzBLeE5qNTJFOGozaFBfYWVFb0NqeDlCRWM5UXBpaGhfVVpyU1NXYkduZXltYkMwcE82T2VjWE1TR2dobWNXSVZBb19tVDlNR2NBNXVZaEhSQVc5Snc?oc=5)**
+  - 来源：BigGo Finance · 来源时间：12-13 15:05（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：'Safety needs to catch up': Microsoft president urges action on AI risks PBS
-- **[Trump directs agencies to take fast action on cyber gaps in response to AI threats - Federal News Network](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZUtvbHJKa0RSdEExclZxdVlPcWZUV2FlREhNZVNWbkQ5T1FicndyN081ZXdsOV84WUhEejNCOHVUdEZxQXBzdjdqcUxwaHo4el9sTzdvNmpRTHVRUHBqOXlOQmVPV3JkdTg3TEVWdldZSVl0WXpjRlRhVWZhUUVyOVpYdHFtLWR2eC1KcVY2MjMzNkoxWko2VHE4WUY2UFVUSjlTeFYwN0xmMExUd2FFODdncDJPekdIY2dlTGJlOFZYR095Uy16ZGR0YVB4MkxiZVE?oc=5)**
-  - 来源：Federal News Network · 来源时间：12-12 07:50（北京时间）
+  - 来源摘要（截取）：Former White House AI Chief Accuses Anthropic of "Regulatory Capture" in Washington, Open-Source Ecosystem Faces Siege BigGo Finance
+- **[Xi's clashes over Shanghai AI policy reportedly fueled Chen Jining purge - MLQ.ai](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV2w5Sy0xM0RRLW5OZFBOdjNoTTN6Vmlkc2d3d0NNUE1RODJ6LW5sS1R2U1dlVzd2MXdWYXZDRy1CT1NoY2YyV0JCUmE1V3lVQWlQejh3Z1hHNUlybnlER3h4M2FfVl9TcFlidTJWNkxoN2tSUGxSYmtZaUt2VlBqV05TRXRBMVZ5bURIVnU1TVJIN1l5VzJudWFkUHB3UFBTTlYtMnk1VG03Zw?oc=5)**
+  - 来源：MLQ.ai · 来源时间：12-13 14:47（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Trump directs agencies to take fast action on cyber gaps in response to AI threats Federal News Network
-- **[Minot Public Schools considering new AI policy - KX News](https://news.google.com/rss/articles/CBMijAFBVV95cUxNSms3S3lHZ253ZjRxaGVScEpOaGZ6WDVfZDk3NHdabzZoTkF0Q1ZyM0h5aWZqeWtMOVRmbnlsQnlmN1pENEVvMVhVd2FxUkg1WERDVElGUEp4NXd0d3YwblF2cV8tTnVSY0h3TDVQcXczWlhSRHJRVVFEektFT2hmS3VsZi02eFFJMXRDTA?oc=5)**
-  - 来源：KX News · 来源时间：12-12 07:47（北京时间）
+  - 来源摘要（截取）：Xi's clashes over Shanghai AI policy reportedly fueled Chen Jining purge MLQ.ai
+- **[Shanghai AI Executives Summoned in Chen Jining Purge Fallout - AI Weekly](https://news.google.com/rss/articles/CBMikAFBVV95cUxOUHp3c21EVzdtbXE5eGRnNFBKZUpQaVptZENKRnpVRUZ3dUlEdlRucVJ4ZlVmcmR5YWJDczNscjZyX0ViTWJrd2pTYzlZUTRLV29XcktpQnIxSjRwVEFVY2t0Y0I0c0xNaHFQTjYwYTlQOTBPTDJIVlpSS2ppeVBKZ3BRaUpBSWtBbW1DWnJWZGI?oc=5)**
+  - 来源：AI Weekly · 来源时间：12-13 14:28（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Minot Public Schools considering new AI policy KX News
-- **[AI Policy Agenda for the 120th Congress: Affordability and Accountability - Ash Center](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQWhKQXlwQWN5UF9TT0NCS0M4RzgxY3c1ZWVqV282a093UVZVanpIQXMtRjFzbnlzWk9UXzdiV1BuV0pQRmlaSXJ0TWc5UzVCQ0g5MUt5YWMyNGNPSFlDdWVSdUxiWFd0NEdwWHU2dER5RE0yQU94WFJtWFVoTk13VWVJa3BwUUJuNGQwXzdfNkFrcXNMamt2dXY0OEZrZUEyMGpyaElTMERrQQ?oc=5)**
-  - 来源：Ash Center · 来源时间：12-12 07:30（北京时间）
+  - 来源摘要（截取）：Shanghai AI Executives Summoned in Chen Jining Purge Fallout AI Weekly
+- **[AI in Healthcare Needs Proper Regulation - The Astana Times](https://news.google.com/rss/articles/CBMifkFVX3lxTE1LMnpSU0w1TXlmVURvR2pWUkZQblZDZ3FxV3RQeDZ4dkQxNFJCV1AtbFA4eUx3amtRd2ZuTi0wQ1BkZUc2M1EySFpCQnluQU01Z1JGV3NVTDJnRlo1czFTcTJpMG9YV0M5UXBuWkVWdEstS0l4cFRGaTRlSEUxUQ?oc=5)**
+  - 来源：The Astana Times · 来源时间：12-13 13:37（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：AI Policy Agenda for the 120th Congress: Affordability and Accountability Ash Center
-- **[Stopgap Bill Hands Trump Copyright Office Appointment Power - AI Weekly](https://news.google.com/rss/articles/CBMijwFBVV95cUxPRmdMUHNKVnhGVEdUTmJVRXZheHdfV3BhNXpQRzJZMTRObHZGR1pPU0RtT01qVU5CdkFEbDg4R09IUWtNNUpmUEVXeGZNQkNENGxjYXBncHVMR3ZIdEdLVS01bFRuVngzejFuRkR3Y1hhMklCY2hfYTNpbjhtSHFxdlRrWDBtTXEwemZXZW9Xbw?oc=5)**
-  - 来源：AI Weekly · 来源时间：12-12 06:58（北京时间）
+  - 来源摘要（截取）：AI in Healthcare Needs Proper Regulation The Astana Times
+- **[Nigeria faces AI policy test ahead of Geneva global summit – Stakeholders - Business News Nigeria](https://news.google.com/rss/articles/CBMirAFBVV95cUxNNjh4MEdGY2N2eENfTzNvVW42MG1FVHRKOGlraVhqNjJtVU9mWjNlZ0JFSjVSdG1VM25LaEFmRXpma3doVnkycERLTDJKSnppNktfNVA0ZDN1REZJZEJQVV9Sc1VIUnhFa3VpLUZxZ2pGc0poUGNYUXpxLUZnRkhIWkNrYlVkTFctbEt4ZTJOYmRycDg4OXNldnJuOUcwWVN4UWVjSmFRbVlfM2hw?oc=5)**
+  - 来源：Business News Nigeria · 来源时间：12-13 13:36（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Stopgap Bill Hands Trump Copyright Office Appointment Power AI Weekly
-- **[Stopgap Funding Bill Hands Trump Power to Appoint Copyright Office Director in AI Policy Shift - AI Weekly](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOLUNSbGFSOG5GbTFsckJDOVlMZ2xrQms2NTZWNG93WXQxdFdmeGRjSXJhZTZKekx4QkJ4QzBPNkZDdFQtZkVfc1pRamVNbDF4YXBlcjA0TGxyRW50bVJ3MUlmWUdhYVZpTXlYMEM2VGhzVHQ4YXo0MGViQ3FZODJKTVhrbUszT2d2dExGU2NIWWgzcFpiUjF2RjcyNl9IN21OU2djbUl6djY?oc=5)**
-  - 来源：AI Weekly · 来源时间：12-12 06:58（北京时间）
+  - 来源摘要（截取）：Nigeria faces AI policy test ahead of Geneva global summit – Stakeholders Business News Nigeria
+- **[Xi reportedly removed Shanghai party chief over AI policy clashes, WSJ says - Crypto Briefing](https://news.google.com/rss/articles/CBMicEFVX3lxTE5IOVRxSlpwcWNtMG1VamliMzNBUXY3Wk1ISGU4T1IycDlMVVNmOUJzOVpQVmlsZzVhWG95WEtsVlFHUUJVNk9kbTBaX1ktUmpJZTFTOHNoaGlMSWQzc2l3RGM3VmZoMXhZWVdYczA5WWU?oc=5)**
+  - 来源：Crypto Briefing · 来源时间：12-13 13:15（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Stopgap Funding Bill Hands Trump Power to Appoint Copyright Office Director in AI Policy Shift AI Weekly
-- **[ISMG Editors: Microsoft's AI Safety Rules Face Hurdles - BankInfoSecurity](https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ21wR0FWOXVFbE5yZ3plWW1lcVk2MXZPRG9RcmY1REpJdW53dHR6TTE2cGJZWE8xdmFoZWhtclp2ZE56NC1odGl2RTRpYks5OFY5WEFTQkZlRUtzS1AxX09TOTBzTjlQZkZZaHNVY0E0Ui0ySWJwVDVRcHppNnpFRkw0UWxGLU81bFZHbmRscUF4SjVfbzZtSQ?oc=5)**
-  - 来源：BankInfoSecurity · 来源时间：12-12 06:43（北京时间）
+  - 来源摘要（截取）：Xi reportedly removed Shanghai party chief over AI policy clashes, WSJ says Crypto Briefing
+- **[Bill Gates Calls for AI Regulatory Body to Track Cyber Threats - 조선일보](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbU1jWmlQSkdxcXd4eW5Ddy00cXFZSE1NWlFFcndHX0ZjUVo4Qms4T0x3cHBiRTlnM3dsTTMxNkhTWFloNnFIZWJMVFhIYU5EOC1oY19oNnlGbE9DOGc1Qnc3akhXVnhrTkpodVplODdjd2hFTlR0aXVaUThwZzdIUkRScXREVFIz?oc=5)**
+  - 来源：조선일보 · 来源时间：12-13 12:55（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：ISMG Editors: Microsoft's AI Safety Rules Face Hurdles BankInfoSecurity
-- **[No teachers on NYC’s new AI and screen time coalition? Here’s who made the list - Chalkbeat](https://news.google.com/rss/articles/CBMikwFBVV95cUxPNS1EdE9jR3hlbGdFdUVsLXluV1RGcGpiS1RHcnBjQUszMWtNN3liR1FiQV93ZVRhNmU3OTMzOVVJRzFpNlZIX2t2UV9VZU95Yk9SMEVkTExKcjJicmJFWXhWQTBTRmNjQUJTRklNTlBJakw5d0h1S3FSdlpjRHIzNlRDczVJRUthcmpFYWpLTWFIV0E?oc=5)**
-  - 来源：Chalkbeat · 来源时间：12-12 06:18（北京时间）
+  - 来源摘要（截取）：Bill Gates Calls for AI Regulatory Body to Track Cyber Threats 조선일보
+- **[Causaly and Springer Nature sign full-text licensing agreement for AI research - CASRAI](https://news.google.com/rss/articles/CBMijgFBVV95cUxOMVdaMDRuMTRLQ18zZEZMV2VJb0ZXUlNYVDlqSUxLRHNlOWl3N3FieDJwOEFtSnBXM0VlRVI1UGltcEIxN2FQSFFFRFo4VlEteVJTWkV0QnpMQkJlRmlrS3NmZnVXQ2pDWEp1TzlCVzNGT0FqNlk4dnlqUXYzaFV0aEN2UHVrbmJhT05fdExR?oc=5)**
+  - 来源：CASRAI · 来源时间：12-13 12:34（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：No teachers on NYC’s new AI and screen time coalition? Here’s who made the list Chalkbeat
-- **[AI Buildout Pushes US Trade Deficit to Post-Tariff High - Global Finance Magazine](https://news.google.com/rss/articles/CBMipAFBVV95cUxOVXF0ZFNwUnM3SE93VEZqOXBPVTd2TGxzUWc0U3hSdldfQlNrb3RaelN0UlpNd2prMDlWa1NmSXMzNV9SbUpFaWF2R2N4dEt6WkJraXFzU0dWeGk4WENBakl4S3JjaVcyS1MzN2Q0QjY3MlJJMmZrWS15VU5Xcm5QTk5OVEVmSEhYWXdDVk10b0JXMzJDYVR2Z0J6YW9TMWI4VElmYw?oc=5)**
-  - 来源：Global Finance Magazine · 来源时间：12-12 06:16（北京时间）
+  - 来源摘要（截取）：Causaly and Springer Nature sign full-text licensing agreement for AI research CASRAI
+- **[China condemns reported CIA intelligence briefings for US AI companies - CASRAI](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZF8yUlU5YlpOVzVrcjhFdWdtSUsyVEJpNkN5VFNBTmVXNkplaXd4TXVpbVBGcFJGQmVMaElVS3R3T0dBZHZuYWN1cDVUeE13MXpEdDNLblNHSkM2THhEYUd3OGNBU3VsbktLbmpkM25yMU5XRHdxazhnZW53Zk1IVlJleUdYU0Zp?oc=5)**
+  - 来源：CASRAI · 来源时间：12-13 11:54（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：AI Buildout Pushes US Trade Deficit to Post-Tariff High Global Finance Magazine
-- **[AI Decision Support in Oncology Is Ready, but Policy Isn’t, Says Markman - CancerNetwork](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVTBvNUlvaHRKZ2E5eFBZUjRWTk5BT3p2V0tXMHVxenotcnhiQVp1N0ViQlN1UXRJZTd0Tzh3dkN1TzZOTHFydXdpemVjT252NHJOeE41eFhtSzV3aXhIWm9Ya2s1VktNVl8yM1h0NXZDSjdBRlJxVTJtanZaUDVQR0M4cmk3Zk13OXg4TnJtZzdXYUtTZDhhek1LYUJkSklMZ25RbUdac3g?oc=5)**
-  - 来源：CancerNetwork · 来源时间：12-12 06:07（北京时间）
+  - 来源摘要（截取）：China condemns reported CIA intelligence briefings for US AI companies CASRAI
+- **[Congress Hands Control of AI Copyright Office to Trump - The Daily Cartoonist](https://news.google.com/rss/articles/CBMirAFBVV95cUxPSnhNRUZfeHRENW1XRl8wdVJCdmU2YUJBXy1EN2hGV1Zja1RwU0R4T2swV2tROFFaUGdsb1JaRUh2bmxBcUdYOU9BR2Q3X2djSGtGVFVpcDB2V25Xb21wWGRPSWtnMldaRHQ1bXo1ejZPakg0VlRjQjVJQ2FMRExIU19iOHNQYklmUm1lMEZhQy1hUlNKbzdHNkNfc2V0d08zTDJ3SFowSDM1TWts?oc=5)**
+  - 来源：The Daily Cartoonist · 来源时间：12-13 11:34（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：AI Decision Support in Oncology Is Ready, but Policy Isn’t, Says Markman CancerNetwork
-- **[Trump memo directs agencies to improve security with AI ‘wherever possible’ - FedScoop](https://news.google.com/rss/articles/CBMib0FVX3lxTE5SRVN5bWN1ZXByUGcwSDcydnI1VWNhSzRXZFk0aHhDVUdXMHgwckdqNWtmRzNPSVVDMVEydENObTI2WUdXN3VWX3ZDT2JCMUdsVHV1azlTOVJTR3Q5T3EzOFVwOWNva0lfRWxUbllhVQ?oc=5)**
-  - 来源：FedScoop · 来源时间：12-12 06:02（北京时间）
+  - 来源摘要（截取）：Congress Hands Control of AI Copyright Office to Trump The Daily Cartoonist
+- **[Jesse Pollak says Coinbase manages AI agent risk with controls, not fear - Crypto Briefing](https://news.google.com/rss/articles/CBMidkFVX3lxTFAwOWpGTHJvTTVZdHlkTldzS1NsaUhvTjBHQUp2dEVITUl1djdxd3c3YmlJdkxjTHVMbFA4MWlTdWVJbkF3dU9QWmVXcWNISm9TRi1VSlZGUnJwbFBfV1BISi1mY01NNjFpVUhOWnF0dEw3QUdRTnc?oc=5)**
+  - 来源：Crypto Briefing · 来源时间：12-13 11:14（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Trump memo directs agencies to improve security with AI ‘wherever possible’ FedScoop
-- **[Could California Pull the Plug on AI? Gavin Newsom Signs New Executive Order - Independent Voter News](https://news.google.com/rss/articles/CBMidkFVX3lxTE9XQ2VUR3RUTzZMYU9zZ3BScEMzdURPZ3gzdVViWTVtdWJWZHllZk1UODBtMDdLV0laTlc5S2lZcm9OWVBhemM3ZnEtX3l5Q01qbGtrbEEzeU9SY0ZCNkozYzBhcTltNjNkV0FvcnptMWN0VThnNXc?oc=5)**
-  - 来源：Independent Voter News · 来源时间：12-12 05:47（北京时间）
+  - 来源摘要（截取）：Jesse Pollak says Coinbase manages AI agent risk with controls, not fear Crypto Briefing
+- **[Easterly Warns AI Is Opening a 'Closing Window of Peril' - AI Weekly](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaG05dkxZanh3VlBkUzRlZk1YbFdGVHV1TDZnQlRkYTdmZXZleURWb3MyRlF4dl9KSEdMaTJwRzRrUnVRaHJuRFA0UzRqVFZnbDhBYnhORlZBT3U2c0k5NkNFX1hxdWJzbEZLMTdHSlhKRW84VFZlaTlMRUt4dHdlVkVHWU1KWmpi?oc=5)**
+  - 来源：AI Weekly · 来源时间：12-13 11:12（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Could California Pull the Plug on AI? Gavin Newsom Signs New Executive Order Independent Voter News
-- **[Senate Advances Bill to Let President Appoint Copyright Chief - Unite.AI](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbk1LU0lGb0gzeVIzYTlWZm1wdFEzVExJcDFodldZemtIREJZeGlnZ3FTWTBvWFdreVpiRFFDVkl0eEI3eWsyaGd4ZUVkUTZPT24xbmpPWWpTZVlNa2xNWkljemNKOERGa20zXzU4cWpNTkdfcURBNlFjek13WVlIV1lXOGRpSlpfLUVR?oc=5)**
-  - 来源：Unite.AI · 来源时间：12-12 05:47（北京时间）
+  - 来源摘要（截取）：Easterly Warns AI Is Opening a 'Closing Window of Peril' AI Weekly
+- **[Exclusive \| Behind Xi’s Purge of Shanghai Boss: Clashes Over AI Policy - WSJ](https://news.google.com/rss/articles/CBMingFBVV95cUxPRUVDVEdtMTZpSVpMdFl2M1ZHNXBrR3lVWFByQVpEbjVLRWZrUGx3VlVoZHJ0Yjh0WC1OZzZndi01Y1FDQ3FVUE04NkIxS0hpQ2VZQkNUb1hlbmMyX2VXQlpPQmpDMEt4cWVlN2FneS1iN240dUpVNVVIOHJibi1Tc2U2UmhMOTVZYk9VREpmaFhkLWNQWXBDTEJMaXgzUQ?oc=5)**
+  - 来源：WSJ · 来源时间：12-13 11:00（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Senate Advances Bill to Let President Appoint Copyright Chief Unite.AI
-- **[New AI safety law intends to implement outside evaluators at each of California’s large frontier d - CBS News](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQUpQbFB0dm9YZ1NNQ3V6NnV5UC02V09GV0M2ZTIwMlRFdHpWb3dlSjFYZ0xXcEJBNHJMZkN6WjVUVlpTUlpDS09YbUhRVlcyRGpIR0dqVmIxOU0wRXdwR2ZxM003aG8tT3NMZVpQQVFQeUhWYUJfQktSaTQyNXJ2bnhFdzk4emdTcnBDU3N1MWl3Q09zazBlSllMdWlIeGhoY1hEUGNiMXA0TkJUMkpyTEd2X1FIc0xDTDIzMmMyZ0ViUnhvVmF6MTRmMndoWXdMUmlTU21B?oc=5)**
-  - 来源：CBS News · 来源时间：12-12 05:43（北京时间）
+  - 来源摘要（截取）：Exclusive \| Behind Xi’s Purge of Shanghai Boss: Clashes Over AI Policy WSJ
+- **[AI Agent Security: Risks Mapped to OWASP, NIST and MAESTRO - CASRAI](https://news.google.com/rss/articles/CBMiVkFVX3lxTE50S0lINDlIbEswemlDMDRISkIyeVF5ekdfLXpQNzM0cV9UaFJsTk8tZnJmSEFraTdpYXBtVnF3LURVOU9SQnFzdTVpRF9XdERnbDB3LW1B?oc=5)**
+  - 来源：CASRAI · 来源时间：12-13 10:57（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：New AI safety law intends to implement outside evaluators at each of California’s large frontier d CBS News
-- **[Unions, progressive groups press Democrats on AI moratorium - The Hill](https://news.google.com/rss/articles/CBMihwFBVV95cUxONmQwalc4c2dsWkJxUnBaWUtKa0wtS0hzUTZSQUJiSVhjV3B4OVpuWVZ3U0F3UTFjWlhNVkFvdDFwSVBUU3dWc0FyMkU1NHlHNEZJbXRULXR5NGpwSW91MU56RzhmOXNWbDYtUDlmWndCdnplYmwwc3VEQW9xUnRFNDJyNjhNQzTSAYwBQVVfeXFMTUxHNEVRMjlQY0V5bHhEdUNOYTZXSkR3QTl4SG95WUdpZ093aDhtTXpOWWJWM0ZJZkhQWWRHZVh0NjJPOTd3WG1weFlVT1FWUnJsZ3o1ZHR5bE51X0RMRUxWMmFTQmdPa2ZzMXNsLVg4dUo2UndUcVd1WXFpNkVDY0hFOVRrRHhuSU9raFY?oc=5)**
-  - 来源：The Hill · 来源时间：12-12 05:28（北京时间）
+  - 来源摘要（截取）：AI Agent Security: Risks Mapped to OWASP, NIST and MAESTRO CASRAI
+- **[Britain’s Burnham to push for global AI safety agreement at G20 summit - Investing.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxQZGo5RnU4bjdCUTBHMUkwXzJRQlRCbWx6UkZ5MUpsYTJzM01JR2hpeUVpRFZUZU0xMFVXTHh3YnN6M2JNaW5NOVRXWmdlbnRlQ0N1Z1l6bl8xQkdtY0ZxdUlMZmJKSHFKSWxOWXE0Skk3ZV9zZVdyZ0ZqQlBiVS1UWkhuZ0dSTGtjdmp1aUw2RHdFb19Qdm9lQ2E0WWJuYzFrMGdXTlVoa194UVUzV082eHZhWnA2UVVKeVlSN01n?oc=5)**
+  - 来源：Investing.com · 来源时间：12-13 10:16（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Unions, progressive groups press Democrats on AI moratorium The Hill
-- **[US shouldn't have to choose between AI safety & competition: Fmr. assistant AG - Yahoo Finance](https://news.google.com/rss/articles/CBMivgFBVV95cUxOdW9TdnJtdnlkdk9tc05LRkhDaXJHelJpdF9CNldjdmhaaWd1NlRjRkJEV3FRMTJJYnVvelNUcFhidzVrSWRuNVVGMl9wUU5Lbmk2cWFkdjZyQ2RVSDF3cVhMTGFjQWxXaUN4VnVMOE56M3lqdEpMeHRGMmlETWkxMmxOR3NEbGdFTkdveVBqaXZ3anR1MERiZzR0TXRwZ2lwelA5R2tHamlKcW5ocjRNNmdCSzFDaEJXbTNzc1Vn?oc=5)**
-  - 来源：Yahoo Finance · 来源时间：12-12 05:25（北京时间）
+  - 来源摘要（截取）：Britain’s Burnham to push for global AI safety agreement at G20 summit Investing.com
+- **[US-China AI safety talks stall amid new chip export curbs - AI Weekly](https://news.google.com/rss/articles/CBMijAFBVV95cUxPeG1teU1La1QtYWVDRF9Jb3VlRV9samlrQTYyNlZta1loR2ZOdEdudC1uaUhVa2J1VEN1aGpicVJiUVVGM085bVZNRG1HR1RzaWZtWWpqTU1Sb214OG9IT3FaLUV3SnhGSzZNOFk1d0VZaDdkbEdjVnFlTUJ0cjlNM01WdVlFNGxkbkhwNA?oc=5)**
+  - 来源：AI Weekly · 来源时间：12-13 08:29（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：US shouldn't have to choose between AI safety & competition: Fmr. assistant AG Yahoo Finance
-- **[Know Your Clanker? The Emerging Contours of U.S. AI Regulation - Galaxy](https://news.google.com/rss/articles/CBMidkFVX3lxTE01VEFsVThfYVBERk1vVlFoUE9tZHVJeklwMlVyUkVremJfN2VmN3g5Y3pfdkdwQk1KWm1aWmlQZkNzMlJrYXF0YmJ1Njd5WUp6T2ktVDVOcVEzRTVQRHZTZ2xJQWx6Sng5QU9oSWhlbmFWUGF2LXc?oc=5)**
-  - 来源：Galaxy · 来源时间：12-12 05:14（北京时间）
+  - 来源摘要（截取）：US-China AI safety talks stall amid new chip export curbs AI Weekly
+- **[Newsom directs California agencies to prepare added safeguards for powerful AI systems - KMPH Fox 26](https://news.google.com/rss/articles/CBMitAFBVV95cUxOclhVaDBGQ3VlenlyTTZjTlJhS2FBN05SdFZKOElEbkxKeHlhbVRBOW83TUNQZnJ5RjhtZEZKMnBGWnlXZ1p4d3JULXlSSWlxdTBGa01VazhZZUhudTFmNl8wZ01nQTlvT281WGtqUVpiaHU2eDJCbzRpRlkwNjRsYXcyZzRzUFlwelpCTEhkRWZLTVIxM1BESGlydlJsY0Vrd21TRDh3TURKNWJlMjVzTmg5M0U?oc=5)**
+  - 来源：KMPH Fox 26 · 来源时间：12-13 07:59（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Know Your Clanker? The Emerging Contours of U.S. AI Regulation Galaxy
-- **[An 'old fool's' take on AI? This reader's letter is more clear-eyed than most - Cleveland.com](https://news.google.com/rss/articles/CBMipAFBVV95cUxPSDdqVXBacnV2cWdZVkZCWmhrWjVKOHlaczJEMHNIaU03bU9VaWxKT05teUd2T0xncGtTQi0zcEM2NHZLZzUxSHZLd09LeFlTYnNZdFFKZ3JHZ0lLUEJhMzZublFNUlFGNTVyQlFhUXlKcWIzOTV1RUJPWEhDNHcxWVJZVjlaRzdsM3NHd0NTUWgycV9QaWt6NmVfd0hKUkdUSGhxRw?oc=5)**
-  - 来源：Cleveland.com · 来源时间：12-12 04:51（北京时间）
+  - 来源摘要（截取）：Newsom directs California agencies to prepare added safeguards for powerful AI systems KMPH Fox 26
+- **[Microsoft’s president warns of ‘losing control’ of AI - Fox News](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNd1d6YzNOU1lRVE11M3hGNm9HNmdXV1ljNWFCOGtoUUgydWw5bG9hM1U2ai1tUGc5ZXQyc1JvZDZKdkZBVG52SGFkdVR4eno4UEJFcXhR?oc=5)**
+  - 来源：Fox News · 来源时间：12-13 07:45（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：An 'old fool's' take on AI? This reader's letter is more clear-eyed than most Cleveland.com
-- **[White House weighs new industry-backed AI safety group - Politico](https://news.google.com/rss/articles/CBMihAFBVV95cUxNbTNSZDdpRmxKOS1rM1pLV1ZuUk5PaW93OThuQW9tcWJyLTV0STVsbnlFSGZZVGt3U01xdzhDM3hqLWNoSDZjTmoxS1pXQ1FiMjc3eFJWMmpud3JScnZoRlZiV1l6THNFUEJESFFxdnNhb0FwQ0ZKNUpUekswV3JiR3BLZXE?oc=5)**
-  - 来源：Politico · 来源时间：12-12 04:47（北京时间）
+  - 来源摘要（截取）：Microsoft’s president warns of ‘losing control’ of AI Fox News
+- **[White House weighs industry-funded AI safety institute, Politico reports - CASRAI](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ0tXRXRXQmt1ay1UZmpQRm1wT05raXExTFNkQlJZWG9jcW5ybHFnb2VxTE41NWNEUmxxbVcwbmtESFZOTGFFU0tGcGd3OFRJR0pyTFVhMFdRRm5GanpNODV6R0NEWk9BUUctS1pVTjhSWGtITEhpc3Y2OUpCRmRlYnh1dEtDbERaWXA0?oc=5)**
+  - 来源：CASRAI · 来源时间：12-13 07:38（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：White House weighs new industry-backed AI safety group Politico
-- **[Minot Public Schools drafts policy on proper AI use - KFYR-TV](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRjlWcTE0ZWxuMVp6TnN3a3dfUUlZMHhUcW9sRzJPa012cEhtbGxMaWI1NjBYM2hNUFhQN1ctZHpGQTRUZkNtV005cEVKdW5CUXllN0JzNFVOd0dZeTliUmRxdE9aUG1pOWl5NUZDZVhNUDJ6VUxzVk9laHJPQXJFMlNhMVQtdjJVRG9F0gGfAUFVX3lxTE9ORVBvLVB0OFB6VkhOUUlRcDYtaXRpaEIySTRqXy1RMTNGdExvbjJDYnBtamgtb0c5U0hBSTB5MnpWblNwOWUxdHBZVjFtQUoya3JvbnhuTGpiNG5NY2dhbHBadFgzVDFLUDdPUkFRN1p5eXFfNDJiUnFLcE5Fa2ppZWVKLTlkbXJvdkdfd19vNElYUWp2U21ac0RTUzFLWQ?oc=5)**
-  - 来源：KFYR-TV · 来源时间：12-12 04:39（北京时间）
+  - 来源摘要（截取）：White House weighs industry-funded AI safety institute, Politico reports CASRAI
+- **[Former OpenAI and Anthropic staff join Encode to press for AI safety laws - CASRAI](https://news.google.com/rss/articles/CBMicEFVX3lxTFBkYVUtb3NHV1BuSmRiN3RSdGNETy02ZmtpVjhpLWYyWUFJOU4zU1dyQkJpTkJJQm55YmlPYnY0a0FBbHhsSDVkMjlhQmhsSzBoYXktcV9QV1dLcG1iazNDdmp4UEZaTk04ZVNlT1lXeHI?oc=5)**
+  - 来源：CASRAI · 来源时间：12-13 06:32（北京时间）
+  - 信源分层：新闻聚合（需核对原文）
+  - 来源摘要（截取）：Former OpenAI and Anthropic staff join Encode to press for AI safety laws CASRAI
+- **[Albanese’s AI pitch will land flat with Trump – but it still matters - AFR](https://news.google.com/rss/articles/CBMivwFBVV95cUxOdFo4QnVlUFpfTVJnYUdGYTM5NVoxYlk5amxyeGFQdjZaMmtkY3phVkxiNFlqdTJFNEZ3b3RPSHFlaWhKaUN1QmdYU2gxTWxIeW9iRG5MN1FOX1J1TU5qSHN5emY5YWNmX05KMXRoZDhVZzhYX0lDaVRrTzBnYTBpaVhfOXZ2NzdGYmpDeW5sbjBkal83cWhuOXZ1NGdsaENuVjZ6M0oyX0RNNzVkSmc3anhQa1VOeE51cjBORmI5SQ?oc=5)**
+  - 来源：AFR · 来源时间：12-13 06:27（北京时间）
+  - 信源分层：新闻聚合（需核对原文）
+  - 来源摘要（截取）：Albanese’s AI pitch will land flat with Trump – but it still matters AFR
+- **[“No More Jensen Put” for AI. Put Differently: Neoclouds Just Lost Their Safety Net - TIKR.com](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNanROWWYxeGw0VlZ0QUUxTDd1M2JmOERBYWplUTNOZU1NRTdTak5MMURlTEZYajE1TW8zaUJWMWx1YkF0eXJLVWNVRWthZ1RlcjVoN0h6N2R4aWo4WlVYTGg0c0QwQ21TdDJZcEpZZjdHLTNaSDczQ0ctZnMzWmE2STlvcTRaMnRINUZKMEgwdjdPY0VWQUgzUkhUWFBvbkcwR1BCeC0tcU8xQnotUVhUTk14Wm5jUS1I?oc=5)**
+  - 来源：TIKR.com · 来源时间：12-13 05:40（北京时间）
+  - 信源分层：新闻聚合（需核对原文）
+  - 来源摘要（截取）：“No More Jensen Put” for AI. Put Differently: Neoclouds Just Lost Their Safety Net TIKR.com
+- **[Ex-OpenAI, Ex-Anthropic Safety Staff Join Encode to Lobby for AI Bills - AI Weekly](https://news.google.com/rss/articles/CBMinAFBVV95cUxQYU1rMV9BTC1CQnYxcTZ6M1ZKOVdnTzJoNVlyNlpqZHVXUmp1bzdsY3lwV2FidTVMcHFfMzVGcVYzUi0wQW1hSVRvOTdfNkljeVZpVWVLa005ZTNPc3FSSU9kZ1J1R1B3NW5RUnA1TVctUWd2R0FpcnR2TDZEbW1jUTZwaHRjM2dldFZHQ09IeUtqUWNIbVZiajI0TVY?oc=5)**
+  - 来源：AI Weekly · 来源时间：12-13 05:28（北京时间）
+  - 信源分层：新闻聚合（需核对原文）
+  - 来源摘要（截取）：Ex-OpenAI, Ex-Anthropic Safety Staff Join Encode to Lobby for AI Bills AI Weekly
+- **[Carney puts frontier AI risk cooperation on Canada’s Miami G20 agenda - CASRAI](https://news.google.com/rss/articles/CBMif0FVX3lxTE1fTkxWUmFNRC1ZTF92Q3lON2VId2RnY3pSTkdNS1didWtDSnBiT21GaFotSDFIUUh2cUZYTi1hcUl3QXBiZmthZnVYQmxueUxmLWhGWjNfeWY2d1dtZlBxZUQyM1JzNWZCZVdUQ3pZZTdwSHh0aEhfSmgxM1B3V00?oc=5)**
+  - 来源：CASRAI · 来源时间：12-13 04:21（北京时间）
+  - 信源分层：新闻聚合（需核对原文）
+  - 来源摘要（截取）：Carney puts frontier AI risk cooperation on Canada’s Miami G20 agenda CASRAI
+- **[Giving AI Delivery Robots Firearms Results in Terrifying Behavior - Futurism](https://news.google.com/rss/articles/CBMioAFBVV95cUxOeEhLR0ExUlVZX0daWnYtU09tN3Y1SnpyTTVuWGdCbHpVcWpNRW50UDdBZjBiZkpYNDRHeExjSzZidUZZOFM2Rm9Yb09Fa1R6cW84WUV5V21vMk0xSWlHbURMZWZhOENSaWxaOXUybFNIUno2Z2FSRUlRczZlQmJXelowQmFTVGxpYUtXU0xyMlRrZXdfT0xTbXVOQk9ab2VE?oc=5)**
+  - 来源：Futurism · 来源时间：12-13 03:51（北京时间）
+  - 信源分层：新闻聚合（需核对原文）
+  - 来源摘要（截取）：Giving AI Delivery Robots Firearms Results in Terrifying Behavior Futurism
+- **[Minot Public Schools drafts policy on proper AI use - KFYR-TV](https://news.google.com/rss/articles/CBMikwFBVV95cUxPVG1WR0xiaWVFTW9MZFpSLUliTG9adVJ6alRUUGJsX1NEdXpaSDRLWDNBVFhNTWxHYzViZzJXRDE4aF8xcFAwQjV4MF9CT1dOR2NCa2xDU2dKRGZ3ZWhzTko1akRvNmVJZFpVMGVyb1dvX1M3NkhXRkFYZ09MMFZDcnpKWWxTZHFDSEJ2dFl4SmJwV1E?oc=5)**
+  - 来源：KFYR-TV · 来源时间：12-13 03:01（北京时间）
   - 信源分层：新闻聚合（需核对原文）
   - 来源摘要（截取）：Minot Public Schools drafts policy on proper AI use KFYR-TV
-- **[California governor orders state to prepare for new AI safety measures - Anadolu Ajansı](https://news.google.com/rss/articles/CBMirAFBVV95cUxQemtSSjlWYm5GWEJlR2dHazhqaUJlVVdBZTMxaGpEenNObFhwM3BVZFVvNXRNRFVKdlZibXJyaWNEZjRteHNpNl9MQ1owalhnRkM2M1E2N1BJSTBHckRhRURUZTR6VkczQjd0STVXR2hjMlhkSU5DZU5vUS1oa3NiSVlHQjZQX1d3VVEtZzhlMmxycVI3MVB6OGVwT1dDczZVX3dzLXAzTFEzTEc5?oc=5)**
+- **[Former OpenAI and Anthropic safety staffers turn to lawmakers for AI rules - Crypto Briefing](https://news.google.com/rss/articles/CBMigwFBVV95cUxQc2ZWTjZhdTZRQjBNbHZFR3h2Mm42LWlXNnUtSmYyeTllcml4VWt1UGR3U0lPaFMxdW9RazdyTnpKME1nY1F5bmRJLVBQTkdPVVF4dXFocEliTVIxQ05VTlpTOGEtMkIycnRJVF9LbjdRQ1RIM2tGRFQ0NGVvN1JNOHIwaw?oc=5)**
+  - 来源：Crypto Briefing · 来源时间：12-13 02:32（北京时间）
+  - 信源分层：新闻聚合（需核对原文）
+  - 来源摘要（截取）：Former OpenAI and Anthropic safety staffers turn to lawmakers for AI rules Crypto Briefing
+- **[OpenAI and Anthropic: Calls for Stronger AI Regulation - KarloBag.eu](https://news.google.com/rss/articles/CBMivAFBVV95cUxOdGhROFMwcmh3RFVWc0lNallfYzIxczhTMTBwemZfV1JPVWJzSzVzaEZBdzJmdm5HYno3bUZocFZDTzdEem5xSU1pbXpkOElCSEc2cWw5MTliX3QtVDYta05tLWI4VG9pcmE0OGxIcXc0Y3FscnpkREM3SXBQNjhUS2txcmgzaGdiSU0zanFIdE9GUE1QcVJnOEtDdVZHVGlQVWtESE14SmRhMnZvaThNeVhFcWVHNTI1SUdWYw?oc=5)**
+  - 来源：KarloBag.eu · 来源时间：12-13 02:17（北京时间）
+  - 信源分层：新闻聚合（需核对原文）
+  - 来源摘要（截取）：OpenAI and Anthropic: Calls for Stronger AI Regulation KarloBag.eu
+- **[Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers - TechCrunch](https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ2NYMS1Kd3V1UG40Vjk3RkNDZFpxelhrUTJwLXg2RElzQkdDNUhyNnRQcVdXdDd0bTY4ckZsOVZYRnlwZHdaRGxkWTJJakhDWEdNUGhmZngxQVE3QjByRFNqaTR4ZVBFdnJ5TGt0SXA2OTlyb3dKNGFNVzNfMFp5TEgteVZNUjRYTXRqcXVJWExQSmVYSmwxdVZYamJKS0JXVnowUDYxdkhUWm80LVQtYjZhbm1UaGRwa2dtMg?oc=5)**
+  - 来源：TechCrunch · 来源时间：12-13 02:00（北京时间）
+  - 信源分层：新闻聚合（需核对原文）
+  - 来源摘要（截取）：Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers TechCrunch
+- **[Obama defends AI execs on doomsday hype - MoneyWise.com](https://news.google.com/rss/articles/CBMikAFBVV95cUxQYUFlb3VRRERPRGNtdGREQnB0UUF6VFlzb2MtSmt5dEZiTkZTOGNiRWtqSFVQYzhQUFFWckFoekx3OWV3ZEt3bFpOcjdxMEU2VXppM0t2NFlEd1RmajdGNVpXb3JuOXRkeW1LY3JvOHZKbzZxYjZLTzFOMjdhNDc2ZmR2NHpfaFJhT3JObi1vbHo?oc=5)**
+  - 来源：MoneyWise.com · 来源时间：12-13 01:41（北京时间）
+  - 信源分层：新闻聚合（需核对原文）
+  - 来源摘要（截取）：Obama defends AI execs on doomsday hype MoneyWise.com
+- **[Britain's AI safety watchdog laid out its first playbook for frontier models - The Decoder](https://news.google.com/rss/articles/CBMiogFBVV95cUxPaVZkenRsNG82ZnFLcF91WFFSbk1nQmg4cVZ1eTNKMjM3bU1TaW9HSkJ5S1Q3UnFFOHk0SUhMN2hEdGtZR3JtLXZLVFQyOGFlckhFemZKT2QySjcxYmVOQi1pelhXdmk2MXk4Mks2aE1rUTBRQ1Y5dFZodFpQdnRiWHZYdXdyWHhQZnpOYXFHTmppem9vNmU3ZERnUEhTRGpwUUE?oc=5)**
+  - 来源：The Decoder · 来源时间：12-13 01:18（北京时间）
+  - 信源分层：新闻聚合（需核对原文）
+  - 来源摘要（截取）：Britain's AI safety watchdog laid out its first playbook for frontier models The Decoder
+- **[Where is the “LATCH” for AI safety? - Cybersecurity Insiders](https://news.google.com/rss/articles/CBMifEFVX3lxTE93TzJsY2k4VjdyVHQtZEVHZVFDbmVfbjRLalVmbjVxUUpXY2lIWnVGOGx3MEp3TnZ5YkVBVzFaQ3IwTHVqVExVZXcycHJJeFdtV1Izc0ZHdHhuZ1ZtU1gyOXFZZVE2RjhpRnVXeXJWYl9yZC1hRWxSTG5mSDY?oc=5)**
+  - 来源：Cybersecurity Insiders · 来源时间：12-12 22:05（北京时间）
+  - 信源分层：新闻聚合（需核对原文）
+  - 来源摘要（截取）：Where is the “LATCH” for AI safety? Cybersecurity Insiders
+- **['Safety needs to catch up': Microsoft head says of AI risks - THIRTEEN - New York Public Media](https://news.google.com/rss/articles/CBMieEFVX3lxTE1VWXBrMGNzc0lTbXd2RE5nbHBKMWxWQzBMVUdua0FyT2tLVTNJeE5iWEhVWl9GeDFDeE9abmVFOVFtTUU4RkJQYjUtMk5PQTYwcWduSFZXT1NJaTFFNUxVQzhqZVdrMGVsb2tIOTJZRDFpam51Vk1FRg?oc=5)**
+  - 来源：THIRTEEN - New York Public Media · 来源时间：12-12 09:58（北京时间）
+  - 信源分层：新闻聚合（需核对原文）
+  - 来源摘要（截取）：'Safety needs to catch up': Microsoft head says of AI risks THIRTEEN - New York Public Media
+- **[‘Devastating’ Ad Campaign Puts AI Chatbots’ Advice to Kids Into Parents’ Mouths - Common Dreams](https://news.google.com/rss/articles/CBMiY0FVX3lxTFB3aGJCSDhhZ2RhNWJBNFRuZWhiUDZiUGgzVmplYUFUTEZDUjdXV1d0LVhQSDh1Y21sR0RYVEFmcDVQV0hjTHZWeFcyeTZUeXhtUHpxTm05N0c3a3EzYXYtNG9aRQ?oc=5)**
+  - 来源：Common Dreams · 来源时间：12-12 06:12（北京时间）
+  - 信源分层：新闻聚合（需核对原文）
+  - 来源摘要（截取）：‘Devastating’ Ad Campaign Puts AI Chatbots’ Advice to Kids Into Parents’ Mouths Common Dreams
+- **[The SAFE AI Act’s Verifier Scheme Grants CAISI an Excessive Amount of Power - Cato Institute](https://news.google.com/rss/articles/CBMilAFBVV95cUxQdGZyQUo2elZwMENkdmNzQzE3b3R6WFZ2Qi1UNWZHN1NFblhzY3V2VHFwVy05OVlkTm1YTGtNNEx2WlhjOWNVNGhTYjB2UlphdnFzYzhIbnVwMXpZQk02NFhHci1aNWFVcGk3cDJYLU5GQ0ZRUW9wRHlPRWxSUFFBS185V2hIc3lCeWFsXzR6V0VvUU1O?oc=5)**
+  - 来源：Cato Institute · 来源时间：12-12 06:02（北京时间）
+  - 信源分层：新闻聚合（需核对原文）
+  - 来源摘要（截取）：The SAFE AI Act’s Verifier Scheme Grants CAISI an Excessive Amount of Power Cato Institute
+- **[ICYMI: “Support mounts for SAFE AI Act” - Jacobs, Sara (.gov)](https://news.google.com/rss/articles/CBMijgFBVV95cUxOUVl6UWtLTkgtXzR3cldzZ2xuaVVINFhmZ2N0ZUJCVVNlV19qS0J2VGtyczdNTHc3YzMzN1JuSzd5aEtzQlFMZEY1WkZBLTROdnRMZ1Ric0RodFZISnZXeFF6ZU9icXhGQnZ4N21wS3M5MHNwYmx6bWpGVjQ3YUdPVXRyUEx5RVdUZUxWY053?oc=5)**
+  - 来源：Jacobs, Sara (.gov) · 来源时间：12-12 04:34（北京时间）
+  - 信源分层：新闻聚合（需核对原文）
+  - 来源摘要（截取）：ICYMI: “Support mounts for SAFE AI Act” Jacobs, Sara (.gov)
+- **[California governor orders state to prepare for new AI safety measures - Anadolu Ajansı](https://news.google.com/rss/articles/CBMisgFBVV95cUxOOU1XTVRhSWNuaVJ4Uzc5U1hYbXZkbGljZWJWaXJOVHJ3bFdoTXZxbnlmR1lkRFBIYXZwNUlxVjVrZlNMZjRsWERtRHRPOHdJN3RMSjdlZ0ZNbUdiRFY4ekVwNXBmSTdJVzJEQUhnUjF3SjlDVUlHSHY3UXhiYjBZdXN2S3dIcmFWMjBleWFaNG16aDNOQjJ3UWtFVnVhMk9KLW1scEM3QXhZQVhGdkZ1SmRR?oc=5)**
   - 来源：Anadolu Ajansı · 来源时间：12-12 04:20（北京时间）
   - 信源分层：新闻聚合（需核对原文）
   - 来源摘要（截取）：California governor orders state to prepare for new AI safety measures Anadolu Ajansı
-- **[Virginia governor, legislators propose AI safety rules, emergency powers - MLex](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdmRMLTExMzFUZzBOMGM2WDdWQXN3YmR3SGE5ek1qLVVOSUR4YTlLNVZTMDJ4Q0xVNFBiTC1GR185NE80NUtTOTluRjRta2lsazFaWVlTOTg0Sk5aTEdRLW5zdGEzRUxUVnVwUmM3eDVFYlBMSFVlNHB2amdGRENfdV9SZVN6dlFpaUp6d204RFE1d3d0dngyM3hwSUkwNWlBckVRNEdIODdHdGNLVnEyelFXZHNOcThROVVXbmZ5bENqRFlrRS1rTWc4Qlh5UzVfV0Zr0gFaQVVfeXFMT0Y2aEFKck1aVnR6dmtzRE84T1FnLXJtTzhTMGFwR3dBSTZMUW9JSE9pM1RvdDVEQ29qZUN4VndOMnNGclZSX1NUb212Q0FvYmJzcnVwV1pCOFJR?oc=5)**
-  - 来源：MLex · 来源时间：12-12 04:18（北京时间）
-  - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Virginia governor, legislators propose AI safety rules, emergency powers MLex
-- **[Stability AI not liable for UK secondary copyright infringement - A&O Shearman](https://news.google.com/rss/articles/CBMipAFBVV95cUxQbHdQUGdZVEVwbmxPM1o0QVFPelY3bEgxeEdVeHdmQXVtZVZWMUp3VDR6cmI2dEhCYjFLQzVxcWZUNGcyNzZkVU9SY3Q4cVI1T0ZSUEdQZGVianBCbnRJdzJ1R0dZRU94dkJtM01LcndLeEtrVjNzU2lQaWNiYjVDckRib2N0bXI2ZVFxM0JEYXZPQVc4Y01vLU0zSG03X2ZSX3hiLQ?oc=5)**
-  - 来源：A&O Shearman · 来源时间：12-12 04:16（北京时间）
-  - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Stability AI not liable for UK secondary copyright infringement A&O Shearman
-- **[What CIOs need to know about AI safety - CIO](https://news.google.com/rss/articles/CBMihgFBVV95cUxNQVlzZmFZSUlLWjZzM0F4SlJpelhoUmtnMnA2ZTNYZThudDQ1QVJfb2dJT1pEd01VTVFId2xhYUtSbEpsT24yMzJEanNXZWVPRXd5cHZZNEtGSDFxa0NXSjlCbnI2cUhqZHVPYzdCcThnTFhBRlNzLS1XYmltMmkyRmQ5Q21rZw?oc=5)**
-  - 来源：CIO · 来源时间：12-12 04:13（北京时间）
-  - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：What CIOs need to know about AI safety CIO
-- **[California Gov. Newsom lays out new AI safety measures in latest executive order - MLex](https://news.google.com/rss/articles/CBMivwFBVV95cUxPeG8yTVBLY1B6dHpmdmJITkVGNWJYUHF6ZndoNjVOQVo4OUVyeS1CSDhwdTA4SXlDb2JFOUlYX1lvaTdndFhBbjF0OWlSZ2RXTGhKcWNrcUdlT0lMMFF2R1o1eTQ3WmJJZmg4T2lRT0VfWGpYb1hwYUNuM3NVZ19Yb2lUTG1uVll0dXN0VDE0UWlzcE13MmdxbGFsSUxZY0JkUVBZZEpCQWFQaWEyWkxndkxyS1hqVHRzXzd1ajhpNNIBWkFVX3lxTE5jMXgwRUJlUHlfTDVjV05KRHhJQ213aXBuNXZVcFh0VzlDSGQzRUJMOExJY0FCZ1kzS0V1Wi1iSktVVDdEZEVHalhNbmcwbDNNMFQyZjNpOVJEQQ?oc=5)**
-  - 来源：MLex · 来源时间：12-12 04:01（北京时间）
-  - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：California Gov. Newsom lays out new AI safety measures in latest executive order MLex
-- **[The Authoritarian AI Paradox - Foreign Policy](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTzRRdkdFSzFOLXV5RVNVT01lOUtrTFhQTDVhTkF4bHE1Q0ZRQWJGbWN3Sk1BY1piN1RXa3R2dkJQU0d4RGJkdmpUTWpUejV5ZjZCeEdHT05mcXJ2YTFkR0tCSjk5SnN1MDNORWFwdTFDMl84X0s5TzFRaWtURXV0alpmdTROZXNtRW1neG92QlJSREVacUhPYjZtVDQ2a3BLREZBY21zQk9RU01VRUdXV05HejA1dTNCTEJ6ZzZQcXQ?oc=5)**
-  - 来源：Foreign Policy · 来源时间：12-12 04:00（北京时间）
-  - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：The Authoritarian AI Paradox Foreign Policy
-- **[AI giant Anthropic gives $600,000 in campaign money this year to state, local politicians - WBEZ Chicago](https://news.google.com/rss/articles/CBMigAJBVV95cUxOTm4xS3U4Q2RSek4yQVZiV0JOd2JabmM2MlpiMmxXTkFBY0txVzhaTHFtQTJFcHBESDlIX0EwTVl0RmJlak9FbE4wX2lpRy1tWDd6aUtmaE1oU3B1dk0zZEgxWFliR082ODBETVBId0d6eWlKbWo5QnRadkpNU2V1bXk0NmlYcnRBaW1FVGphRzdCdDFxWkVTSXVwQlJxLWpOMVF5N2FmaTBEYjBiVlZLZ0hrSTdqVzVDWklXakt0M3J2aUhTTzdXNk5JbHQ3XzUwSmJhUmVPNnpGNlZVSm1yOTNSYzdvRWxDbHh3QzlCUlB1akNQLWgtV2RuVEdFTGx5?oc=5)**
-  - 来源：WBEZ Chicago · 来源时间：12-12 03:58（北京时间）
-  - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：AI giant Anthropic gives $600,000 in campaign money this year to state, local politicians WBEZ Chicago
-- **[Minot Schools weigh first-ever AI policy - KX News](https://news.google.com/rss/articles/CBMihgFBVV95cUxOWm1Ld1NDSFlCM2k2WWVPQnEyWVlKOV9lUXlxRXBkZ2N2LUh4S2lweXhYNDUzTzlCN1hfOVpuSkZLMGFiMzJTc19DTHRQMjE2VlJXdUVJbno0R3NzSHBGWkw1cVNRU2Q4ektDSTM4WEhnWWU3SDNubjVKQ2dNRGJ0SGpMLW5UZ9IBiwFBVV95cUxNWHdPdi00cThfMkpROXowZFF3ajV5d0J1cDI0X0p6UGVhb2I0Vm9jUzBZY19CSUpaOEJlM2xBQTVqdnY4M3M1UnNrMVREX1hBazJweWIzTkZHOWJydm96N1h3c1NwT2p6bEJhNW9iM2JiU3poeVlDdUowdHhvaHgxTTMtdHBHclNIdEFz?oc=5)**
-  - 来源：KX News · 来源时间：12-12 03:45（北京时间）
-  - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Minot Schools weigh first-ever AI policy KX News
-- **[Watch Nvidia Tightens Chip Controls, AI Safety Warnings Grow - Bloomberg](https://news.google.com/rss/articles/CBMihwFBVV95cUxNSEI5dng2ejhRNEZMVjl5dzFmSXV4RjF4aGhTMUY4SFp1bkVHNHN5OS1Sb3R6M1VtdFZMbmhaeEoyVnNxMUktMTY1MzZGTDNNZzExZF8tc0tUMFp1NC02Zkk2bkxQV0NTM21iZERBckZDanVYanl5TTdqcFJKZDNVek9NX09kOHc?oc=5)**
-  - 来源：Bloomberg · 来源时间：12-12 03:38（北京时间）
-  - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Watch Nvidia Tightens Chip Controls, AI Safety Warnings Grow Bloomberg
-- **[Here Comes a ‘Dr. Strangelove’ for AI - Foreign Policy](https://news.google.com/rss/articles/CBMijAFBVV95cUxQTHBOa3drUk5VLU9XX2xNN05QYkJDaGQ4Qm9RYjZPZW5YQ1ZZeGVPVzdOUGxMVy03U05pR3ZiNEYwQjRORkVKYXFMUk9oV3dHSW9Ya1lUOW1ldVY2d3BUNjZjeFJULUZRX25wOWRIc1BBUVZJc3ZTYklMb3hUb1hqUEZ6bkFqRFd1ek02bQ?oc=5)**
-  - 来源：Foreign Policy · 来源时间：12-12 03:34（北京时间）
-  - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Here Comes a ‘Dr. Strangelove’ for AI Foreign Policy
-- **[FDA tech lead focuses on scalable internal solutions, AI post-market surveillance - Nextgov/FCW](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNUtEODE4TXdtYVVlOHVTSWNWOVNXcWhDTlJxWU5ibDd6SmhETkQwNHZ5OHp2VHRzbXJHSXlFX1lNay1kRFdIUlNobTVCYTZhcjljQW5LRXNRaDFDcHEtNzhjd2VDRTA3cHRObGZMUjRFWXpEa1ZVa3VaVF8tQUdINHFzSUVGT2ZOYTNlWDBKSzQ0T2o2UTFuVGtIamdVUmtaT0RVMHhORGJnVGxxSVJicHpvSGlVRHJ0dy1uYTNaVlJmZ1Y1N3NCYmEyU3hwUDFSWElIelBLRl8?oc=5)**
-  - 来源：Nextgov/FCW · 来源时间：12-12 03:30（北京时间）
-  - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：FDA tech lead focuses on scalable internal solutions, AI post-market surveillance Nextgov/FCW
-- **[Jeffries vows aggressive action on AI safety in first 100 days of next Congress - The Hill](https://news.google.com/rss/articles/CBMidkFVX3lxTE1vNldURHpyeG92aWlCUFNUOUJsYy1JeXlWbm5PalpjaVF5WlY4VjZJQnBEbTdrYXYxaTh1SG9QdHRmbXRWRFJjdHBKSmRMZFQxaHUzVHh6Z2VUU2pFTlhYbE10UVF2cFczUnFxOVo2WWdoMXBkcXfSAXtBVV95cUxPdTBhcHV5MmhFTjRjdWU0Nzg0WXNDdWh5RnFaWWhLbDB4X2c1X2hYc2VBWmxRTGZVQ1JvUHp4bXQySDkyeTczNWpNZnEyVVc3cWdLS0p2b1BvX3VtOUU3bkF5bE11S2t3QUJZMDR2ay16SWFsbnYwVGJOQnc?oc=5)**
-  - 来源：The Hill · 来源时间：12-12 03:27（北京时间）
-  - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Jeffries vows aggressive action on AI safety in first 100 days of next Congress The Hill
-- **[Newsom executive order prepares California for tougher AI safety rules - StateScoop](https://news.google.com/rss/articles/CBMimgFBVV95cUxQNmo1OGNqb3Y1QUxwRDJPX1RqdzN5LVozbHZoMi1aZ0RzZHFwV2RDaWdJQXE5WDEzMmFoR0hfcXJRU2htWjA0Vl9IeEJwc2xxemdCYk9ORmN2SVZza0ttWjBFUVhpWHlaTk1wTEg0ZzVxa2ZZT1RncXdYenZzeFJmaXE2cTJfNlhYc2Q1dVI4Q1E5Qll3SHd3UHZn?oc=5)**
-  - 来源：StateScoop · 来源时间：12-12 03:16（北京时间）
-  - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Newsom executive order prepares California for tougher AI safety rules StateScoop
-- **[California governor orders state to prepare for new AI safety measures - US Muslims](https://news.google.com/rss/articles/CBMivAFBVV95cUxPVGZXOHlvZ3V4MUlLQmFWdnF6NFRDeWQxVS1CVWpENG5BZnB2ZEZsbWNSeUxBQUVjZlNqQUZ6MmZydDVZb0VHeUkzU0pnSVc1ODliNUVqdktRZE5WS2JrV2xucFdKQkVmam9kdFdHZjgzR1kyVjRfWUhWbV9fY3dHcXFMRXNQak5VTWRsSlY0OWcycU1jTVhFeWVwakhUMDRCRVRoa0ZRQThpLWZHS2pzcDBNUWo5YWd0RXNaZNIBvAFBVV95cUxPVGZXOHlvZ3V4MUlLQmFWdnF6NFRDeWQxVS1CVWpENG5BZnB2ZEZsbWNSeUxBQUVjZlNqQUZ6MmZydDVZb0VHeUkzU0pnSVc1ODliNUVqdktRZE5WS2JrV2xucFdKQkVmam9kdFdHZjgzR1kyVjRfWUhWbV9fY3dHcXFMRXNQak5VTWRsSlY0OWcycU1jTVhFeWVwakhUMDRCRVRoa0ZRQThpLWZHS2pzcDBNUWo5YWd0RXNaZA?oc=5)**
-  - 来源：US Muslims · 来源时间：12-12 03:11（北京时间）
-  - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：California governor orders state to prepare for new AI safety measures US Muslims
-- **[California lawmakers ready themselves to strengthen AI protections - Route Fifty](https://news.google.com/rss/articles/CBMiywFBVV95cUxQemNNTGdDRXdkaWUyUUJvOERPXzRjZ3NGVl8tQlNEd1NuTTBXNndNalNQZlF1R3lrQWRCUDBJR3FFVUZvZU52bERnN3pucWJoMm9DRVB4TnlPcnl3VHQ5ZnN5Wk9wQ1lYbkNZRzgyNy03Q0ZGOEZDX0QxSkE5azRRUF9FYmJ1VkVsUm1HUGNvRjFOc3RCOHpqYmloMUZEYm40SHZJcGFXZ2lEbTlZZ3pIcTNvWnFEYTJBTV8yQ1lMTWw0cTJLS0p6NkctZw?oc=5)**
-  - 来源：Route Fifty · 来源时间：12-12 03:00（北京时间）
-  - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：California lawmakers ready themselves to strengthen AI protections Route Fifty
-- **[Britain tries to broker a US-China AI safety deal for early next year - Startup Fortune](https://news.google.com/rss/articles/CBMingFBVV95cUxQNmxYY3dsQUV0bnVQNVJLekdONy1JTnIxY2p1Mll5S01QeTFUOFBxYnhobnpyMW4yT195aHR0NUJkRDBSdzMyNWlhX0lTNkZxXzA1c0NVZmk5T2VZeFhEQXQzVU1vam83OTJKOW5CWkF2Sjd6ekRnQXdDS1prOWtQSzJvMXVmRHRXYkZnM2ZSNU9NUm9wNkVRY3AxWXJVUQ?oc=5)**
-  - 来源：Startup Fortune · 来源时间：12-12 02:51（北京时间）
-  - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Britain tries to broker a US-China AI safety deal for early next year Startup Fortune
-- **[Newsom Orders Agencies to Prepare for Proposed AI Safety Rules - Bloomberg Law News](https://news.google.com/rss/articles/CBMioAFBVV95cUxPWk5sSGkzNmVCU3d5QVgtblhMYnI2MFdJZHJRQVpwTEJ5T2RrVDlvb1RZTzlaM08yNGxaN1MweUo5VDd2YmNxSTNUV3haUmZoSmxFYmtwRVJUMktTc19ZcmprbmNCdGxFbHNVYkFZazR0el9pMGpCSm5kVGlKRm5YTDktNHV0cjR1Y3BUc252RjQ1QjFTZHcyMjBEazJVNHU0?oc=5)**
+- **[Newsom Orders Agencies to Prepare for Proposed AI Safety Rules - Bloomberg Law News](https://news.google.com/rss/articles/CBMirgFBVV95cUxOaFE3WFhLYjdaZTl3TEhNbFVpY01ITmEwbVItdy1Na004a05ZX28wY0RtQ29NRHVTTjFGVHFIdHM4VFpnb0FDWXZxdTV2Q19vdkRUWXRlTDlfOVh0clkxZUpUZFFKVHB1RS1BdGQyRExuUTN1QzlldzBTdDFkNVJRanVKUHpnOHktejhQVmdMcDFoclloY1liX0l4WXVQbHNPSWhOMGRmZ2dkQzd2cUE?oc=5)**
   - 来源：Bloomberg Law News · 来源时间：12-12 02:04（北京时间）
   - 信源分层：新闻聚合（需核对原文）
   - 来源摘要（截取）：Newsom Orders Agencies to Prepare for Proposed AI Safety Rules Bloomberg Law News
-- **[Newsom Orders Agencies to Prepare for Proposed AI Safety Rules - Bloomberg Government News](https://news.google.com/rss/articles/CBMiowFBVV95cUxQbE9wVWE3LS1tUUU2eUJfNWhzaFBTb3cwNU4zUlpsQXo5VWhrWEVyWVJGOHpzU1YxeGE4TE9JNTJwN1pZZUVGaTRyQmkyTDllTjdCVDlxOW1tT3dPT0p0b3NWbjRORVN2SDZ5VFdmVjNWYjM4amhWekVhT2taLUxHajk0OUJCZW9PTThFNVlYQkl3N2dSZWk2SFZ5R1M1RVRYNElr?oc=5)**
+- **[Newsom Orders Agencies to Prepare for Proposed AI Safety Rules - Bloomberg Government News](https://news.google.com/rss/articles/CBMirwFBVV95cUxNalBpejBMWWF2d2QwSkFWOWVKVHNLb2NfMTRsdUFXNUM2dkluMEtkS2RoWFU5UkpGbGZaLTFTZG5mTnlHdjN5eDdDQllGUmpSUDlkY3hjN19Vd0pWTXBBUGxfOTVDZXJJbXlLM0E5RjQ4Y0x2MHdSMDdCd1g3NjJiYlpsbDZiRjZNQkZZOG95N01SM0I1UmxLN2VCT25QX3IwOGNhQ3pfRHVvYld6MXVJ?oc=5)**
   - 来源：Bloomberg Government News · 来源时间：12-12 02:04（北京时间）
   - 信源分层：新闻聚合（需核对原文）
   - 来源摘要（截取）：Newsom Orders Agencies to Prepare for Proposed AI Safety Rules Bloomberg Government News
-- **[Gov. Newsom issues executive order to strengthen AI regulation, including emergency shutoff - KCRA](https://news.google.com/rss/articles/CBMihwFBVV95cUxPbkcwZ3hSbWJnajk4YVVmNmVydEY1Y00yeWpYSEZUcHV5eHhyNGJPME9XanNabWJUUTd0VkpRSmxxRi12VFN0VGFnMENPMVVINE54cDNFY2ZtbVNWVEJYSzI2RFBOSy1ndTBTYmtDVUxra3daTnlKNU5QRlVxUnZTbWtKcXh5VFU?oc=5)**
-  - 来源：KCRA · 来源时间：12-12 02:01（北京时间）
+- **[Newsom puts California agencies to work on AI safeguards, including emergency shutdown plans - CBS News](https://news.google.com/rss/articles/CBMingFBVV95cUxOWnFFcVd1S0FMWEtJZmxtY2ZhY2NVUllUTzlaTXFIWnlhNG01RUQ0SnVoS01hWWhuY25IdnI5d2tNMkg0OFhvRG1GS3hRcnVlcHJKMW52b05reFNPSVE2TGh1U2h4RFF6akIyZkNvRENsVEN2bXZXWVZCWUg2ZXVWeE1xenZQaVhDR3lmSjJvOElTT0x1YWFQM1VoSTV1UQ?oc=5)**
+  - 来源：CBS News · 来源时间：12-12 01:12（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Gov. Newsom issues executive order to strengthen AI regulation, including emergency shutoff KCRA
-- **[Board advances policy requiring inclusion of AI in South Dakota university degree programs - KOTA Territory News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOekdrV2tOUkZoUHRTUVFmX0owM1Jqbmtld19Pd2xPeHdpMjk5VnZxQzd5dGVDV005V283bEZ3dlZlN2ZPY01JWnVqclNwLVFTcHgwblJDNk4zSUU4YnBfbVI5bnVmMFBWa2J4Y1NZNTlSXzd6aUJ3WWRaUnhDZl9ZU3hJcHFabzBOZlZ1bXZ4U3VsVFpoVHhfOEVPYjQ4bTFQY2tJQ1lpNlR1bzlwWnBidFpmNlNmRkhIb2tv0gHPAUFVX3lxTFBhcUFneFNWWXVwakdrYU9ydkpWb2twSVVmbTJfRl8xeGhCVzdiX00wT0l1N1JKTHYtSVFyUWVHMGprNG9FMVdPZWJMUzlIMDlQb3R6TVhjM1dyS2s3UzByZm1fUzNfaEVKOHRmMGE2Ym03d1pCUU96MldUSVNoZ1lvNWp0aGZtZGJLMFVTUE5faVFTdERDOHdGUmFFbTN5QVFaQ2IwNjFyOVhvRndMTmVYTE9WYzZuR2tYT3IyV0FFMGdNbFp5b21MM2dxWUt1dw?oc=5)**
-  - 来源：KOTA Territory News · 来源时间：12-11 21:00（北京时间）
-  - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Board advances policy requiring inclusion of AI in South Dakota university degree programs KOTA Territory News
-- **[Anthropic: The AI Safety Warning Is Getting Harder to Ignore - Yahoo Finance](https://news.google.com/rss/articles/CBMioAFBVV95cUxPanU1M093TmM0T0NOazB4RU4zM2NlVlRyOS1OV2swZ2pOaXBWdEdxWVg3MnZLenJEUjlZMF9rSXJwT1ctQmhCdjhNcm5sU2I3OTFSOWpScllxVVVZRktwM2RxSk02LW1RbFEwMnFUQ0RrVUI2ZnNaUTVQRFlHVGFsR2o2OXNwSFd0Q0JTSlFiRG90RXUtTlVRLUNtdmVHOVky?oc=5)**
-  - 来源：Yahoo Finance · 来源时间：12-11 19:10（北京时间）
-  - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Anthropic: The AI Safety Warning Is Getting Harder to Ignore Yahoo Finance
-- **[Board advances policy requiring inclusion of AI in South Dakota university degree programs - South Dakota Searchlight](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdHpOdUktZkY3RUxRWnBjeXQ5TkIySEVyZmR6anRtbHBoX3pnM1JHTHRuSk5oRXktUTFZQXNBem1sdmthdmNiQlhlai0yZGdwdlJJMHJQd2N0TUx0eFkwY0JrSXV5bzVpUnBfUlRVLXZvWVBvVVozZEhKbFZObVhjR0dfNEI3Wm9uTGVSd0xmcGIycTIxRlE3aUVxS05vTVlEY0g1YkN1T3MzVEZiWUtqeDA5clZjd3RTY21oekxaTlJlcVZ4QURjSlZtSUhYYVRtY2M0?oc=5)**
-  - 来源：South Dakota Searchlight · 来源时间：12-11 06:04（北京时间）
-  - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Board advances policy requiring inclusion of AI in South Dakota university degree programs South Dakota Searchlight
-- **[Spanberger seeks power to restrict dangerous AI models in emergencies - Virginia Mercury](https://news.google.com/rss/articles/CBMirgFBVV95cUxOTEIwbG9SNTU3WFVLb3VxOWM3bHFGYVJIZjNyLWxoZGJXNTczNklrMGFIdnRMMWNrd3pscEVaVXY2VmxvN0p0Wk5MZ2kzLUI1ZUNPemNkQ1k0ZFBCdW5xT19nbTVqR3NRS1FBdHlqTE9zbjBTajRManpVRWZTelp4V2ZJM01fLWZLN09JWl9qb0x1R19KbE5xMkx3cVJzdm84TUZiTjBjZzVEQnkzZGc?oc=5)**
-  - 来源：Virginia Mercury · 来源时间：12-11 03:25（北京时间）
-  - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Spanberger seeks power to restrict dangerous AI models in emergencies Virginia Mercury
+  - 来源摘要（截取）：Newsom puts California agencies to work on AI safeguards, including emergency shutdown plans CBS News
 
 ## 融资与算力
 
-- **[Cadence Design Systems Enters 2027 With Record Backlog as AI Fuels Chip Design Demand - Yahoo Finance](https://news.google.com/rss/articles/CBMinwFBVV95cUxQX1R5cWNOSUxZaGh6U3lCZXRqcGdpd2pBdzl0aDNoNGREUmU5VkhpN2d1dEJ0MVhPd2Y2MmNTa1FmUkx6TmNOT0lBdVhZMzNnazB2b2s5dGVqSG5kd1FfQnlfSDY3dllxZFZtN0VZN2hFMjMtbi1pRTlwVVJqUWM5WlA5RWdITEpjVnRNNkRsRUN3TlhmTk9uWFFOYkJiZkU?oc=5)**
-  - 来源：Yahoo Finance · 来源时间：12-12 23:12（北京时间）
+- **[Hubbis Macro Corner: Higher Rates and AI Funding Strains Test Portfolio Resilience - Hubbis](https://news.google.com/rss/articles/CBMirgFBVV95cUxON2h4OGNHY1AtSHE0S3M4Ty04NzdPc09NSkh3Z0R2b2ZyUzBvZDUtNlZkTTFIbTNqVExNQlo0d2FqQnBONGRWYy1pdjRHTVBuMWFaRG5YRnRzZG1FMEY4LWM4d1N0M1d6RXRpY2dSZWlpRm11Qm53eHQ1WWhmbHBURjNwaGYyRTRJYjl6X285ZFhZc2liQi1sQ3l2ZFhfTk80OGtpa3kyNTNGcVpiaFE?oc=5)**
+  - 来源：Hubbis · 来源时间：12-14 00:02（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Cadence Design Systems Enters 2027 With Record Backlog as AI Fuels Chip Design Demand Yahoo Finance
-- **[3 AI Chip Stocks Retail Investors May Watch as Funding Risks Hit Infrastructure - Yahoo Finance](https://news.google.com/rss/articles/CBMikAFBVV95cUxON3VlaHNBb0ZQc29BWGk2eV9Da1VJaTFJMm1wU2xSaUc1dHMtbDdxOEJualpiR0UzUF8xZ3pORDJ2TXRJYTRMeENiMkNuWjJGNGN2UnhMWndLUTYxRHFNeFhHajdCS19zZTNpRl9Bd29fQkswR1ViblRob0JCRXQ4cW91M3RzY1E4SThjZkhhZVc?oc=5)**
-  - 来源：Yahoo Finance · 来源时间：12-12 22:10（北京时间）
+  - 来源摘要（截取）：Hubbis Macro Corner: Higher Rates and AI Funding Strains Test Portfolio Resilience Hubbis
+- **[Blunom Raises $2 Million In Pre-Seed Funding To Expand Sovereign AI Operating System - Pulse 2.0](https://news.google.com/rss/articles/CBMipgFBVV95cUxPdFh5MDlfekI4M3lnYVIxaFJGa1phSnJjdnByX25ubFNVUlItV2FVVk1YVUsyYjRHYzlRdjRTblFlRk1VMTRCTGJQalZMa1ozMHRqdFprNW1qVmZfMTlxMi1vM1J5MlpUeGtQY0d5SkF4ZHJpLWdHdEI5a296c05lcldNQWNGRW1sZEh1Sng5TnduVDRBWkNGb3I3cTFqcTF2OWxhaDFB?oc=5)**
+  - 来源：Pulse 2.0 · 来源时间：12-13 23:29（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：3 AI Chip Stocks Retail Investors May Watch as Funding Risks Hit Infrastructure Yahoo Finance
-- **[Rivian says its four-year, nine-figure AI chip is the key to winning in EVs - Startup Fortune](https://news.google.com/rss/articles/CBMipAFBVV95cUxQSWlQZVkzWGpuVXdzeUxrQXh3T0ZWOXRTQ1VfbXRUUmZvTkZIUFh2TDlyZF8xTTg3c0wtWFh0ZHdiNkZ1b3U2d3VlczU1ZFpQSzBfVnB5aldzdjhqLWhLRW5VVnkwSmg2WmY1TndsOHdwYnVxNVQ0eGZXcjJZRzFpRUhhaTh3MVNYOS1oYWRZNVZoaXJRNEFEclRZQVNvS0JYMHhxUQ?oc=5)**
-  - 来源：Startup Fortune · 来源时间：12-12 22:07（北京时间）
+  - 来源摘要（截取）：Blunom Raises $2 Million In Pre-Seed Funding To Expand Sovereign AI Operating System Pulse 2.0
+- **[Broadcom’s Mystery AI Chip Customer: “Perhaps the Fifth Is xAI,” per Susquehanna. That’s a Warning for Nvidia - TIKR.com](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeFVsaENJTi03QlJYWEdMUFprRTJlVk4ycEcyTWZyV3huZzdHMU9Xenp2MjRVTUNYYlhuUE45bG9YWU03bzY3Q1NYQmhOUVBYbkFDbU9PbFotQ0pwZDE5WTFSS0pIdDJHTUNHM3UzYXNnT3dmVWtiMHJmLUM1WmpCNjRMWXJxcERtMjRXRlNhN3l0bWdLbnhJTXZzWEYyNGpLbS1hcXVaZklTUjd5blBQcUdkeDZxMUdRY2Q5VlBqMVNDeWZzcTlORDJab0h6bGd2TDZVWFRoZVNKZThpRjRXNmNkVzhYOXpTeTRPek5mSDJRVWhOTkhlUFllSFo5dw?oc=5)**
+  - 来源：TIKR.com · 来源时间：12-13 22:25（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Rivian says its four-year, nine-figure AI chip is the key to winning in EVs Startup Fortune
-- **[Huawei Says Ascend AI Chip Shipments Passed 1 Million in 2026 - أراجيك - Arageek](https://news.google.com/rss/articles/CBMikgFBVV95cUxNSjQ1Umk4RExXX1V0QWE1V2dmZ0NncTlwMzdBaTEweXBBdXJkajhIQ0JTbGV6ZXE0UkRTU3pNRjJ2TlRHblJnUGgtdkZPcFZjSXhvbklmTWRrQVF0dEZXbmFxRlRadmFWbVNHalVkLXVyaURkNmFPTEoyLXlzaHhOWG0tU3o5Vm4xTkdjNGtGN3hlZw?oc=5)**
-  - 来源：أراجيك - Arageek · 来源时间：12-12 20:20（北京时间）
+  - 来源摘要（截取）：Broadcom’s Mystery AI Chip Customer: “Perhaps the Fifth Is xAI,” per Susquehanna. That’s a Warning for Nvidia TIKR.com
+- **[Defendify Raises $8 Million In Series B Funding To Expand AI-Powered Cybersecurity Platform - Pulse 2.0](https://news.google.com/rss/articles/CBMirwFBVV95cUxNd1V4eW55VzBxTlNZWVkyamZlMkhnVVB6NWVhZUd5WlZUazNrc2t2LWVKaDNhQmxvbXFRdTk2Nl9DdnhvZnFXVmdDREZxYzU5YzhxdVMyT0ppYm9qQXJZWkx0by1mSnpZM0diY25YUXpadnVhenZwWWoycEdhV2JCMW5Leld5WHNUcTkwcjM5amozeWxYZGtmWTBrUWR3bC1LaTFPZHpreE1IejRxaWc4?oc=5)**
+  - 来源：Pulse 2.0 · 来源时间：12-13 22:19（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Huawei Says Ascend AI Chip Shipments Passed 1 Million in 2026 أراجيك - Arageek
-- **[U.S. Stocks Slide on Inflation, Nvidia, AI Funding Fears - WSJ](https://news.google.com/rss/articles/CBMiogFBVV95cUxOQVJUSE9rVWhfcGY5Ny1HMUNCYmZoNkhycVFlSHk2bDBEWFlqU0gzaUVoSmQ4dEpMbktwc203NF92bjNVUlY1cElZalRzeWpxczNnM0hRSHhFZDAwUWhTaDFOcVhCMFBJdjJnYmtMNkdyTm9taVVEcnA3ekN6dVJSQlRhcmpsbHV2dGtpZ244QnFhVDA4ZGQtSjFwdDI3cTBLQVE?oc=5)**
-  - 来源：WSJ · 来源时间：12-12 18:55（北京时间）
+  - 来源摘要（截取）：Defendify Raises $8 Million In Series B Funding To Expand AI-Powered Cybersecurity Platform Pulse 2.0
+- **[Rivian four-year investment in custom AI chip - Startup Fortune](https://news.google.com/rss/articles/CBMigwFBVV95cUxPNEd0STRCdzhoNVJlQ2Q4Wm5GS2JZTFY4U0xTOGRjU1dSQUJiWlQwVF8tdnVmU0VoT3E0VDhRNXMwYWJXQjg2bHJkaTdGM2dROWdzWkRzWkVpUDJyMTR4alpQSHd3bkw3VmJ2VDAxQ3pOcXQtUG1qMkhMcFUtQTJmcmlNTQ?oc=5)**
+  - 来源：Startup Fortune · 来源时间：12-13 22:16（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：U.S. Stocks Slide on Inflation, Nvidia, AI Funding Fears WSJ
-- **[Nvidia Shifts AI Chip Business Model, Moves To Lease Systems To Prevent Diversion To China - Arise News](https://news.google.com/rss/articles/CBMisAFBVV95cUxQMDRudGIxeEpPNzJkWmdhNzMySnphSXdNQkp0eEVxdThJdlRhUGh6UEJ6UjFoSUFCUXdVQllaYklERGRhZkVwLUtwa3hrMXZsR0hsV29sN3BEcjJCUTZsZURab3hCeTV3S3lSQTZhQnViNGJFclhDMnRoVmtPYXE3dUZpcnpuaVpUTmxJLUpzRkFNNWRiWmJvd0JBR1R2TFpWeFBsUmVieERuS2RrRmlSSg?oc=5)**
-  - 来源：Arise News · 来源时间：12-12 17:08（北京时间）
+  - 来源摘要（截取）：Rivian four-year investment in custom AI chip Startup Fortune
+- **[SMIC co-founder says China's chipmaking now trails TSMC by five to six years - MLQ.ai](https://news.google.com/rss/articles/CBMinAFBVV95cUxNeEpmSDlhakxIYjJiNjFDaGNfbXRmcE9Jd096SmF1RXBra0tYdDZnZ09qYUFqT0dPYkhpUmtyYTdnOF9mZTNDb002TGk0MlBWdmtMSThoOGRvZUFfdm52SUhkTE1wS3lrWTlHcUhpQmtDS3pRWVlBVUdCN0tuX2hobDN6enVBZ2FpX1BOSGw4eHBPM1l5RG12Qy00aEw?oc=5)**
+  - 来源：MLQ.ai · 来源时间：12-13 21:47（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Nvidia Shifts AI Chip Business Model, Moves To Lease Systems To Prevent Diversion To China Arise News
-- **[Huawei expects tenfold rise in AI chip shipments despite US export curbs - Crypto Briefing](https://news.google.com/rss/articles/CBMid0FVX3lxTFBTUDl2Y0lSQlcwdHkxWl9Jd1dBX1RuUDlZVGFmZzBETUpUbEMzZjJyc0F6OW0yMzBqbS1zbWwxWWptUFpyUlQwQmxqTzdwdnRlSEgwenBYSmRiOVVDRTR5VUwxWldRdFZIUzdWVlNwQTdmOEgzaEFB?oc=5)**
-  - 来源：Crypto Briefing · 来源时间：12-12 16:24（北京时间）
+  - 来源摘要（截取）：SMIC co-founder says China's chipmaking now trails TSMC by five to six years MLQ.ai
+- **[Former Commerce Secretary says U.S. is risking its AI lead over Nvidia - NPR](https://news.google.com/rss/articles/CBMitAFBVV95cUxPNnd2SHRyc0dwR1hfZWtsVDdkYms4NHZwVE5Va2tFbDlFR0xZT3FYYTVjM25YQlp3eDNYZVZkRWNDWDUwMGJzYjFlWlhPd0g2NFdIYWg3NURIdWpGMS05MjJWLWZDZXFtQUhWVUEtSVNSX3JOYW9jVE1FSWxDZjM4UUJ0MGk0MjlBN3NsaFdhNnhUdnJUYkg2TzF3LWtjMHBRVlo2TEQxZmEzX2ZmbDRLTzJBM00?oc=5)**
+  - 来源：NPR · 来源时间：12-13 20:15（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Huawei expects tenfold rise in AI chip shipments despite US export curbs Crypto Briefing
-- **[Oura Closes $625M Cash Acquisition of AI Primary Care Startup Counsel Health - AI Weekly](https://news.google.com/rss/articles/CBMipAFBVV95cUxOVlpDVENCckxNdzJHZjY3MFE2SGg3NThoRDJlX0dLV05nbTl5WEkweUQ0WDhhS2FjN2RFVVY2cGRqaVRDek5PMVJsWUF6S0lROFdadEQ1R0VJUk9tSDkxaVRYME9nZHVXR1puQk5jcjNzTFlZRVVIcFNDYWRFbmd1MVA2dVBnSGtROTUxdUFidF9JZnBpY3JwdjZ3aTBkeVRTbEV3Wg?oc=5)**
-  - 来源：AI Weekly · 来源时间：12-12 15:57（北京时间）
+  - 来源摘要（截取）：Former Commerce Secretary says U.S. is risking its AI lead over Nvidia NPR
+- **[Apple's AI App Surge, Chip Rivalry and a Surprise Stock Purchase: This Week in Appleverse - TradingView](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNeDYzNEVzR2twTGZINzlQY2c1S2Qzd0NzOV9tc29ISUloWk1MRlNQNWN5M2d6V05uYXdHRFgwQlQya1U2TmRsY1g0WEhzMkRsTTN5LVNUT3d6Z3VjRElUNEp3X2RQcXViMlNXdzg2Q3V6YUx3TzJVcEJNOVNTZmJxcjQ3OTEwb1ZuM1ZzY0N1anBhY0Uyd3QyeV9WdXhRWExFU2loVEllaGtJemVvVFBmeXZkeWtPZHhRSkZZTzg0VXBLNEgyeWduNk5EWUs5YzVYeWxIWjhoUFhacHZ2UXBZ?oc=5)**
+  - 来源：TradingView · 来源时间：12-13 20:00（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Oura Closes $625M Cash Acquisition of AI Primary Care Startup Counsel Health AI Weekly
-- **[Zeta Global Completes $525M Acquisition of Customer Data Platform Tealium With Up to $200M in Earnouts - AI Weekly](https://news.google.com/rss/articles/CBMipwFBVV95cUxQSXZaT1lMZmpPLUxPb1lyUmg5aU43VGM2Qm9DSVZfaHJLX1dsbEQzd2lIa0dEV0cyMVd1U21IVFB0bUNrUHF2ZTMzQ2JkWGdGTEtOa3JQRlVPeHBSR00xSTJ3cnlzZWVRN2lDUk5OUjBiQVo2QmlDNHVQakM1ejVheWNIU0Fwa1FtQm15X0ZWd0I4R0xGSjNINXdSMTN5NThLT19CUjB2MA?oc=5)**
-  - 来源：AI Weekly · 来源时间：12-12 15:57（北京时间）
+  - 来源摘要（截取）：Apple's AI App Surge, Chip Rivalry and a Surprise Stock Purchase: This Week in Appleverse TradingView
+- **[Apple Weekly Recap: AI Apps, Chip Competition, Insider Buying And Rising Short Interest - Apple (NASDAQ:A - Benzinga](https://news.google.com/rss/articles/CBMitwFBVV95cUxPUm9ZZGMwWmphVUNDaElOd3lZRjFOa0t2VkdMNlFaVGdubzVERzZGQU9yV1lkb0dvWjNjNllBb2ZlZmU3M3VLRFhQbmRNaFZjWTlNRzFYQVVzN2RSTTdfV1ZpZFBHTHYxMVZSZXZLOTd1Rk4xWlFibk1jUDJZRnNZanluQUcyRnlzbXdnd09ZWWZ6djk1bUNEemZwSWJ2a3dVSlc4NVJvNUJvdE9kcDFEaUp0NlJNbUk?oc=5)**
+  - 来源：Benzinga · 来源时间：12-13 20:00（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Zeta Global Completes $525M Acquisition of Customer Data Platform Tealium With Up to $200M in Earnouts AI Weekly
-- **[Only Two or Three Chinese AI Chip Startups May Survive in Five Years - 매일경제](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9RQTNyakNscmQ4U1U5b3Q3ZGVIcWhjcU5kajVGYXYwLXNUYjdEWGk1dUN5MzA3QjlFT2NORk1nS2FiR3ptSlRUcFlKSmJPdGM?oc=5)**
-  - 来源：매일경제 · 来源时间：12-12 15:38（北京时间）
+  - 来源摘要（截取）：Apple Weekly Recap: AI Apps, Chip Competition, Insider Buying And Rising Short Interest - Apple (NASDAQ:A Benzinga
+- **[AI Stocks Take a Beating, but Foreign Media Singles Out TSMC: A 14.5x P/E Is Too Cheap to Ignore - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE9HOFRpUWZTcU40QThkRzBxVnpBbmlxcGFQZ3hPVW4wWlpGZHFFb0RkSzJzR1gxUldLTERoeGtWSDgwSmNfM2JRV0JGcWRYbDJ0dkk4azVha2pxOHQ3cC05NHBxRko2RnR1LXRrc3ZuR2xkVkJpbEE?oc=5)**
+  - 来源：BigGo Finance · 来源时间：12-13 18:35（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Only Two or Three Chinese AI Chip Startups May Survive in Five Years 매일경제
-- **[Huawei projects tenfold surge in Ascend AI chip shipments despite US restrictions - South China Morning Post](https://news.google.com/rss/articles/CBMizAFBVV95cUxOUEFNVHNzS1dqejVndy0zOHM3WmppcFNTdzJybE5LTUQ0VnB2cG4yWHVpYk1DOVNibUkzX1FHWEd1OE5uWldMVzZlVEEwNkIta1dKMUF5Z2ZhSmR4azVPb0E4OGtwSF9Hcnk4YWFJWEgwWU5hYkxjRXM2aGhkZWZIQVlWbG0zRnAxclBHQmV3SHdUWENwd3lqV1oyTHNCdW5NWmI4NzVWZmlXUjA4TFVlZFQ3cjhkd0xrbkRzcGdvdzdxTHQ4LVhacVVfbXTSAcwBQVVfeXFMTk85YndrS2xKX2NoQ3k1bWFHY09HVzN2VGU5R0oxNlZUcEg2bjdHR3IwRElkbkYxUGRJaHJhTExSUU9rYkdCYXBFWmlIUmtTTkNfWmk2SUFXZFR0eGRad2hxejY5VF94ck1pMnB0bXJxbldsV0tkX0VQM2g5UlZtdGlvWlMtRHo0TWlYdnpQMVBIeXlqV3V2SkFRU2NadHVycUk1WkRaRVZ3MUNlS3ZzTVExMTBDUERDdFJnOHJhX01EV0xkOGVBTFRxUC1K?oc=5)**
-  - 来源：South China Morning Post · 来源时间：12-12 15:19（北京时间）
+  - 来源摘要（截取）：AI Stocks Take a Beating, but Foreign Media Singles Out TSMC: A 14.5x P/E Is Too Cheap to Ignore BigGo Finance
+- **[Samsung Electronics Considers 300 Billion Won Investment in AI Chip Fabless Firm 'Rebellions' - 아시아경제](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1UVFFKUzR1bnRzQmh1aTFLcUZQZjYzSlJyUnlubWJGYXFoRUVJb3FpbUNfSnhCTDRhZjdGQWFxSXp2N0pmc19fRjRNVzE0V2tRX1AyU21OVFdKT1I1UV83dklIaHE?oc=5)**
+  - 来源：아시아경제 · 来源时间：12-13 17:50（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Huawei projects tenfold surge in Ascend AI chip shipments despite US restrictions South China Morning Post
-- **[Samsung targets 2027 optical engine launch as AI chip connectivity race intensifies - www.indiagazette.com](https://news.google.com/rss/articles/CBMixgFBVV95cUxOdlFqRUVkc25rMkZ5RXNXMFM3Zkdja0UzZDRITE1TQlQ5cng5VDhaV0FmOTQ5OEQ2OTlLQ3h5Q1otR2xoSS1leV9YeXRFNFpQWjQzR2Z1ZlJOd2RFdnRzY09SbFZQZWYxYVQ0cF9nbXBEMUJoVF9TOXoyc0ZFOGJxb19ZUWV4WU5KSkVrUGRqYUZ5M1BIc3o0ajBDc2RYckFFVktnSkhncTJsaWdhckd1WmhxR2FnaW9tZ3hMcXpGQVFUcEUtNnc?oc=5)**
-  - 来源：www.indiagazette.com · 来源时间：12-12 14:39（北京时间）
+  - 来源摘要（截取）：Samsung Electronics Considers 300 Billion Won Investment in AI Chip Fabless Firm 'Rebellions' 아시아경제
+- **[Samsung considers $226 million investment in AI chip developer - 1News.az](https://news.google.com/rss/articles/CBMipwFBVV95cUxOT0xZcmZ2OG10ODc1ZWJQbG5vY3BGS0ZxT1lkaGgtQ20xOXJhUGJjcFk1T24tTzVvSVpjOHpiR250ek1DUkVJemxXbXVacTZaM09aRmhEaG9UTzZuVXlMeFloaWEwUkRSSVE1OWZSMUZDSTVReVpUZktYTkZVbXVoN2hUeUpseGxhY2RJR3pMQVlVYS1qWjlUc21Oay1RMXdpcnprd1RaNA?oc=5)**
+  - 来源：1News.az · 来源时间：12-13 16:46（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Samsung targets 2027 optical engine launch as AI chip connectivity race intensifies www.indiagazette.com
-- **[Huawei says Ascend chip shipments topped 1 million in 2026 - AI Weekly](https://news.google.com/rss/articles/CBMijgFBVV95cUxPb21DR204bFNUZk13RERVZWRhd1Y5WkI4ekpqdXE0S050Q0xZclExcE1fVlpaYUpuZ05IZGVEX2dkTy02VG85aGYzQ01LWl8xcm4xa1BQSG14RFg3TmhjVkdBeWd6OThJTGIyaHIwTEJOeFFIR0JBUGoxSkR5bllxeHhYSWlQaWlyMW82MWd3?oc=5)**
-  - 来源：AI Weekly · 来源时间：12-12 14:26（北京时间）
+  - 来源摘要（截取）：Samsung considers $226 million investment in AI chip developer 1News.az
+- **[Samsung mulls 300 billion won investment in South Korean AI chip startup Rebellions - China Labour Bulletin](https://news.google.com/rss/articles/CBMisgFBVV95cUxPZUFQeGZwMkl1ZnRnT2pCQm50UGx5eG05SlplMHhpVzdDaU1qbHpNV2MxZkUyWVFHUmRtNGtEbGFCRkFTOFd1UjhlMVVlNjlLaUtUQ3VsR2JvMmc2X1ZMLVdjeF8xa0UtQXJjR1JhdWdTZTRzNG9iMFZwTWhraDczbTJaOFRxcGxiOS1jUktzbGs2TFFCLU1ZcUFuRWt0Z1NsVHZ1QlJPN3NxSXNiSm5JRWl3?oc=5)**
+  - 来源：China Labour Bulletin · 来源时间：12-13 16:33（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Huawei says Ascend chip shipments topped 1 million in 2026 AI Weekly
-- **[Local shops grapple with memory chip shortage driven by AI boom - Decatur Daily](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOYXh6eURMZ1NBdUx4VXhCdVJjcHBhZUV3S3EzS2t0WkVpeVlNcTZCYldsUEpUaGo5NzRzT3pMdFk5VUZ6dFVwMDhYenhsU1h5WTdsNmF6MUIzUVZ6cEFoQ01jMjRPZDA4MTFJZ1doaTVaYnAtbFN2dUt0dmh0UjJXQU5WMG96SERneUpiUGFsc0FRQVlOZGxoSXNVREU2ZnJWM0k2MFBHVGZIaEo4ckYzUXM1ZnB3SkpEeWY0Q0NlbXFNM2hrV1I0Tlh3TU9Yc2lHbXFienp4S29BYWdWS29hWHJfLThpY3Z0MmktN1BvM1pUN1B1YjdfRVJDU2p6QQ?oc=5)**
-  - 来源：Decatur Daily · 来源时间：12-12 14:15（北京时间）
+  - 来源摘要（截取）：Samsung mulls 300 billion won investment in South Korean AI chip startup Rebellions China Labour Bulletin
+- **[Bill Gates warns cyberattacks will be weekly as AI threats grow - China Labour Bulletin](https://news.google.com/rss/articles/CBMiswFBVV95cUxOLXZIbEFoY0VJeFA5aWs4QzkwMEhVTGM0bFV3V2cyMnlpV1B4aTA4V0hwcDZEVEIzUnJldGZ5bHdBWnpIMGV1OUVTTjBNdk5xeWwxRVM2X05FeVMtTERiSWlUZ2RMY3hjRE0tTDl3T3RZWXFMMGN0d19Vc0lZOFQ2TmVHVUtEcEpVeHBnZ2xRSXhoUnJ5bGpkMUtlRHlObXMwQzgxT0Y3dEhmMXVycUpkdkUzYw?oc=5)**
+  - 来源：China Labour Bulletin · 来源时间：12-13 16:28（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Local shops grapple with memory chip shortage driven by AI boom Decatur Daily
-- **[Xiaomi and Qualcomm prepare a new AI chip for phones - KarloBag.eu](https://news.google.com/rss/articles/CBMivgFBVV95cUxQY3ZUYjJsenBBbU0wWmFSMzh1MlpIU1RNY2g4Ym1JY2xmRmhyLVExR2NLYzRfQ1FNdFZrVlk3QXRrRld6Nms1Wk9ESnJiSHRXc1hFYW85Qk9wLTZhbFpkTWlONjZiYzdzZUNHbGlnaURrTWtIMHlxTTVYS3ZkUUlzZ0thbEpNcXRDWWJOeVFEMTEweWlDVTNSZXhjX0xER2tiQ1FJUFJyUEJkY0ZJNG03Q3ZFbVVMMEhtSXVOeUVB?oc=5)**
-  - 来源：KarloBag.eu · 来源时间：12-12 12:13（北京时间）
+  - 来源摘要（截取）：Bill Gates warns cyberattacks will be weekly as AI threats grow China Labour Bulletin
+- **[Samsung Weighs 300 Billion Won Stake in AI Chip Designer Rebellions - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE1ObmRiZWFuelRIU2lVOENMU3JCS2pIR05OODE1MVFXZ3lGUE0yTks1SXQ1ajlINGdCRW12VjhjYllFZjhoS3lUNVlJeld5eTUzY1FUS0YtNFBocTNYRXc3elNsOGMxbFhzZ2xYcElvUEtkUWs1cVE?oc=5)**
+  - 来源：BigGo Finance · 来源时间：12-13 16:05（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Xiaomi and Qualcomm prepare a new AI chip for phones KarloBag.eu
-- **[Oura completes $625M acquisition of AI-enabled virtual care company - Modern Healthcare](https://news.google.com/rss/articles/CBMid0FVX3lxTFBVa1d1Rnl5WHhuVzBHSDQyajBSaWJBQ3k5Y295LTdRS0xHSHIzcVNGbjBqakNfODYyUzRPVnJybFIyUFZ4TWRiNGJfWnBmcm1GVG80b1VNRHZ5UGJuYks3YnRvZldfM01aekphYkw1V2ViWURfdXpV?oc=5)**
-  - 来源：Modern Healthcare · 来源时间：12-12 11:22（北京时间）
+  - 来源摘要（截取）：Samsung Weighs 300 Billion Won Stake in AI Chip Designer Rebellions BigGo Finance
+- **[AI and the battle over the world’s smartest chips - Guyana Chronicle](https://news.google.com/rss/articles/CBMikgFBVV95cUxNZVZXX2NpTkN3a2I5blFLYzIxaWc0b3RzNm1NWlhZTGg3ZGp2dHVmU01LbjVRek1CQTEtUVpGdjJhQVJFR0tmU0lCbEEwYWVKN2JxUlVCQnBrWEhJS0YteWlhTUI5dmViRXpYUHRUVVJfczVtU0Q0WXFyaGhIbFRGWlVFVDM0cW9neXNRb0pXT19oUQ?oc=5)**
+  - 来源：Guyana Chronicle · 来源时间：12-13 16:00（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Oura completes $625M acquisition of AI-enabled virtual care company Modern Healthcare
-- **[Corning (GLW) Is A Key Supplier In AI Chip Packaging - Yahoo Finance](https://news.google.com/rss/articles/CBMilgFBVV95cUxORkN1XzdITU51eW1SVHRGUDVwVU9NRnhsN18tRjh1dlhTX0gzNzh5XzQ3QjBoeEwxTW1LdHduUzJVbnVkQXJVVldDVmVYdFkxMEl6X0QzT3ZzaERtNUFnaWt0OEdPc1Uycl9WRHdkYnZlMUZWd19LZ2VWeGhPQ1BqM0VUbmR3VmxXNDRGSF9mcjBpakdjVnc?oc=5)**
-  - 来源：Yahoo Finance · 来源时间：12-12 09:16（北京时间）
+  - 来源摘要（截取）：AI and the battle over the world’s smartest chips Guyana Chronicle
+- **[AI Acquisition: Secure Talent, Accelerate Growth, and Gain Customer Access - FlipItMoney](https://news.google.com/rss/articles/CBMinwFBVV95cUxOMHAxdzJTNHFaZEZ0UEdmMmFsTmxzbk1SZXZKOTFJUDFrSmNhYmg1S1VSNHVTbGlaUWhVenJHNHR1M1BQM0c1NGlmRm5KSnQtbnRJMXlhNlZpdUNxX3F2Z0pIeDRSUGkwUWY4VkZiVl9XT0FHMFJLVGxna2ctYUFBYmtwM2NqTDB4WXczTFJpcXh2dGNrMDI0aXNBWmxrVkU?oc=5)**
+  - 来源：FlipItMoney · 来源时间：12-13 15:58（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Corning (GLW) Is A Key Supplier In AI Chip Packaging Yahoo Finance
-- **[Funding bill could give Trump control of the US Copyright Office, a potential win for AI firms - Crypto Briefing](https://news.google.com/rss/articles/CBMidEFVX3lxTE1BeHZoMDlVbWVhVW1BaEIxSG5IWHhZa1k0U0k4OHdtUmhhUzJYbnN5cWxVem1NUGNJWldOaWxWVGpNY0FQOUktZXU0NjJUZlZXMW5JVXplTHdvOVlIQlByTWZpZkxNQjByLVBmbm15U0hnWVJN?oc=5)**
-  - 来源：Crypto Briefing · 来源时间：12-12 08:54（北京时间）
+  - 来源摘要（截取）：AI Acquisition: Secure Talent, Accelerate Growth, and Gain Customer Access FlipItMoney
+- **[Samsung weighs $226 million investment in AI chipmaker Rebellions - Yonhap By Investing.com - Investing.com](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRnJ6MDhPcUp3eXRDT3Yza2xyOXdYMExFVDVZUUZmZFU4d21QTUdPMGNwUGY0eldScmJjUWFyekJWMkVsclYybHdBS3ZPM2daa1Y1WGROOHhBTElVWVp0WUhiT080VDR6czYxei1qcmtwOFVSSHQ2TkphYXNUcXh0V1BRWVRrUV8xWkx0ZFRlaTQwcmdQS0JMWTZQb2I5MjdFOC1MTGZYaTZvanlNVkxESGE5bkg4VEtkX0poNDZHU2JiZw?oc=5)**
+  - 来源：Investing.com · 来源时间：12-13 15:41（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Funding bill could give Trump control of the US Copyright Office, a potential win for AI firms Crypto Briefing
-- **[After AI ate the seed funding, crypto venture faces 2027 reckoning - CoinDesk](https://news.google.com/rss/articles/CBMirwFBVV95cUxPc2ZDUVA2bUFjZS1TZGJtUHF3SURPSVd3NEluZG9pek5QSDZ3bjVyVkJSV0prZGV6dHZ2MXdJeDlGR1ByX2R6NkFOMlQ4cU14MHdtLUtQZHhpTWVsRlEtNWNjYVhoaEFKR0Y0bHB2b3NSSEtkVVhJZl85UEhCSTB6NzRJc3RVajZXNWRYTjUwMVdzcFN0ZFNXYlh4bEl5Z2dHaTNVRS0wTHVqLWthcndn?oc=5)**
-  - 来源：CoinDesk · 来源时间：12-12 07:38（北京时间）
+  - 来源摘要（截取）：Samsung weighs $226 million investment in AI chipmaker Rebellions - Yonhap By Investing.com Investing.com
+- **[Samsung mulls investing US$226 mil in AI chip designer Rebellions, Yonhap says - The Edge Malaysia](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5kVERZOEQxS0tseU5QTDN0MmlIOVByTjdfZDhiYjZna1FaRGpyaDJZbGtOdEVOdGttZS1WengwYjMtMm1TeG1GbnUxT2pSUWho?oc=5)**
+  - 来源：The Edge Malaysia · 来源时间：12-13 15:36（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：After AI ate the seed funding, crypto venture faces 2027 reckoning CoinDesk
-- **[Nvidia's leasing plan could slow AI chip sales, market expert says - Reuters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14TGEyZ05kaWduUTZqWjN5TjFSVmdxRVY0bXZ4QV9iQUVYVERBcE9TWXIxQkJzNl9NLTktcTZCYl9oaVl6dW5QS3VvbnF1STdzRlJzTnNua0lxUUtiTDVWemRTQUtBaEU?oc=5)**
-  - 来源：Reuters · 来源时间：12-12 07:06（北京时间）
+  - 来源摘要（截取）：Samsung mulls investing US$226 mil in AI chip designer Rebellions, Yonhap says The Edge Malaysia
+- **[\[Dongyeouido Weekly\] Oracle and Micron Earnings to Test AI Investment Funding - 매일경제](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1NQjZid2pEZjlBelRLNndfeTU4dmtxMmhjZFpmNFZJR3RMSVlwNEJYRnNiNVVfMnkyQmpOQlpDM1NNam1DY0xfLXZFbw?oc=5)**
+  - 来源：매일경제 · 来源时间：12-13 15:03（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Nvidia's leasing plan could slow AI chip sales, market expert says Reuters
-- **[Nvidia's leasing plan could slow AI chip sales, market expert says - Yahoo](https://news.google.com/rss/articles/CBMihwFBVV95cUxNVWI0dUdyaTh3dC1BTVRldEp6d3llVm1keXpLM0hxMXdPeVNJRDhIUEs1YlhJbkZGdUM0OFRNQVFVSkd5MmdsaFMtbmhBSjBLR0lUN1BkUlNicHU1T0tBYlZGVmdiSHRRbWV0OHpUWTVxT2p4WTExWmpXX2I5dVRtSXVFZXlDZHc?oc=5)**
-  - 来源：Yahoo · 来源时间：12-12 06:42（北京时间）
+  - 来源摘要（截取）：\[Dongyeouido Weekly\] Oracle and Micron Earnings to Test AI Investment Funding 매일경제
+- **[Reflection Robotics Funding: $12M Seed for Precision Manufacturing Robot AI - AI Funding Tracker](https://news.google.com/rss/articles/CBMiaEFVX3lxTE81MGY3MWdUQ2s5RFl2XzJFNFphdmdTOUdSMDExbUJsSmsxMDE5aGhPdi1Db19WY0Q2cV9KdE12X2JKOXY0dmJXMmhKLWRWQjJrV0MyQUZDUk5jMmxUREsxQ1lKNHR1ODYy?oc=5)**
+  - 来源：AI Funding Tracker · 来源时间：12-13 14:30（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Nvidia's leasing plan could slow AI chip sales, market expert says Yahoo
-- **[Qualcomm’s dedicated AI chip could debut in a Xiaomi phone destined for global markets - Android Authority](https://news.google.com/rss/articles/CBMigAFBVV95cUxQSmpsUi1QTDIzbkJ0Q1RrWGJhcEIyU3pnQlNrR3lIZ0xUN3haa0tkQlZOVUdFVmJEY2JueU1OOERqLXpZeEZzNkxiZ0ZhZ29SRXZwd2tRMkFpazRVMHFpNzJNcWkwYUg4cEZWdlEyMTBrYkM5WEVGa01DQXdiaFJTdg?oc=5)**
-  - 来源：Android Authority · 来源时间：12-12 05:06（北京时间）
+  - 来源摘要（截取）：Reflection Robotics Funding: $12M Seed for Precision Manufacturing Robot AI AI Funding Tracker
+- **[Samsung Electronics Bets $200 Million on Rebellions, Expanding AI Chip Push via NPUs - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE5sWl9IcDdCWVEzRTE0THVzZ1hiTVFwZUNQaHcxOU1PZWVwM1phMkg4Z2c0eHRyWEtaVnRUWm9Gc2xHVHZkYWR2d3g4OEdTa0htNDR2RERoWFBOR0NaQkx3SFZIQ2owSnpjY2tsdXNsdzNQOE1Ucmc?oc=5)**
+  - 来源：BigGo Finance · 来源时间：12-13 13:55（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Qualcomm’s dedicated AI chip could debut in a Xiaomi phone destined for global markets Android Authority
-- **[Congressional gridlock stalls bipartisan AI chip export bills tied to defense package - Crypto Briefing](https://news.google.com/rss/articles/CBMieEFVX3lxTFA4VTE5N2c0V0xxVmJLUHFvMkhSb3RLRFZYekR2OE0ydmxYVUJaRDFSNi1QY09fTi1sMm5BU3hBdGZhUllPZlg1ODlsRHUxaloyQWZRYldZZzV5bDZRU0JhQ05EVU9VeHBHMnhfc3RrUExTeEdKLWsxUA?oc=5)**
-  - 来源：Crypto Briefing · 来源时间：12-12 05:04（北京时间）
+  - 来源摘要（截取）：Samsung Electronics Bets $200 Million on Rebellions, Expanding AI Chip Push via NPUs BigGo Finance
+- **[Samsung Bets on NPUs as Next Growth Engine, Boosting Korea's AI Chip Value Chain - Seoul Economic Daily](https://news.google.com/rss/articles/CBMingFBVV95cUxNd0tNbXpFZkZwZm1BNUtWU0JrQjNZNDd4VzBPYzU5MUtZT295RkwyeEtRSmdYbDdYaTlpRjRpOXdpTHNlZ3dLbGFLNnRqV0pCWlVTSWg2M3lKZVlwVUVUanNRekFiRkpxSElKYzdNN0NqQjFKRTdObXU5QldVeTFXU0lZZkNyZEROb2lXTlFoOF9vVDlXNl9iZVlkRHRSdw?oc=5)**
+  - 来源：Seoul Economic Daily · 来源时间：12-13 13:29（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Congressional gridlock stalls bipartisan AI chip export bills tied to defense package Crypto Briefing
-- **[Starlink AI Acquisition 4Q 2026: Net income $809.6K — 10-Q Summary - TradingView](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS0ppa2F2bVZLZXFqRDd0Q01iVFJuS3NOYmpnX0ZQbEFIOWx4a3lFVXhCSmJqSFBEX3BveERzVmpsLUM5LS1sQjYtSTc0M3QzQjc3QWtlellGRWVNQ3BucUdKN1BtQkxyYkpwTF9NRS1MTjc1M0ZLWGpHc0NsWTUwLU5aS0hWa1FubENPRTlERXJET25lcGZzTG9yNzRodjFudWdjaENIeGY5QW1kbkVvSGxCLVFTc21SMlNKQ1ZmcnFOQQ?oc=5)**
-  - 来源：TradingView · 来源时间：12-12 05:01（北京时间）
+  - 来源摘要（截取）：Samsung Bets on NPUs as Next Growth Engine, Boosting Korea's AI Chip Value Chain Seoul Economic Daily
+- **[Huawei's Ascend AI Chip Shipments Top 1 Million; Targets 10x Revenue Growth in Five Years - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE1HMlRvVlR3U041RVV2aGxNLU9MLVRDQ28wcVdkOVdMRDZaYTFIUEFHMzJvQUxuQkVkQ2QtRXZlMVpaX21fQXQ1dllncnM1dExwdWRXcnNaUUNiQlVTSGRHeEFVSFRMSGttUlhWaHpncWMtNkNMcFE?oc=5)**
+  - 来源：BigGo Finance · 来源时间：12-13 11:05（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Starlink AI Acquisition 4Q 2026: Net income $809.6K — 10-Q Summary TradingView
-- **[Rocket One starts drone AI chip program with post-quantum security - DroneXL](https://news.google.com/rss/articles/CBMiggFBVV95cUxNSndQMWF0WkdhWnI1Y1pCSHBMbDlSRjIxOThNa2UxQ29HOHBXbjRSQXhxMGFfcjlaSU9yZjJxcFNSSWg0T2RuV2l2VkRGYnd3MEtWMzJqd3RpaDJnV1luRk5oYlQ5SlR1Uml6WVBMU2xma0d4VlFzQmVtR3l2c0NNMGFB?oc=5)**
-  - 来源：DroneXL · 来源时间：12-12 05:01（北京时间）
+  - 来源摘要（截取）：Huawei's Ascend AI Chip Shipments Top 1 Million; Targets 10x Revenue Growth in Five Years BigGo Finance
+- **[Clara Capital Surpasses $500 Million In Cumulative Business Funding And Expands AI-Powered Financing Marketplace - Pulse 2.0](https://news.google.com/rss/articles/CBMiywFBVV95cUxQd0dsQmFwd0VlNU9GMEFNNHpydW8wSUlRTTVKd0hHRDNZaUM2WGw5Q3JGdFhjSW1KSEx0SFpVeUUwbHdYZ1NkanlCaU9fd3V4VnU4UjNUVEwzRmNTcGVTOWstTGtOU3NjQ2pFdEs5SVpFbFVTaGJVQWZ6RlVNRnMySTFjcWdfT21GWDN3VjBOczRPOXV5dGpLVk9UamEwS0N4bGJOdW5EMkdMbmk3NXJFQzFZLXc5cmdrbVBkS3dSdktHU1Z0c1NmV1dybw?oc=5)**
+  - 来源：Pulse 2.0 · 来源时间：12-13 10:28（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Rocket One starts drone AI chip program with post-quantum security DroneXL
-- **[Weekly market drivers: Fed hikes and AI funding doubts drag indexes 3% lower - Yahoo Finance](https://news.google.com/rss/articles/CBMikwFBVV95cUxOUG9yVk5keFZfRE8ta1N0S3BqbWhOUjVYOHNIOWFQR29MbUJVbTI1MkNmRzlKdXhaeE9MYWplQUJlbmN0WWxPWm5VRVZ6X0UwTFFwZ1ppWm1rcU1WdXlvTnU0TmhBMlhtSlg0LUUzQ3VfbmhXM09rTTFNU2VaMFdqcnZENm1UVUU5T0NCclR1SG0zS2M?oc=5)**
-  - 来源：Yahoo Finance · 来源时间：12-12 04:58（北京时间）
+  - 来源摘要（截取）：Clara Capital Surpasses $500 Million In Cumulative Business Funding And Expands AI-Powered Financing Marketplace Pulse 2.0
+- **[Huawei expects revenue above 1 trillion yuan, says Ascend AI chip shipments top one million - Crypto Briefing](https://news.google.com/rss/articles/CBMifEFVX3lxTFBvYzNBXzBqaXlCQmRobC0xdERJSFB5cGZWVzZmbTQ3dVJpZy1ncndrVlhzUnBMc0JYM0pCckk0T3hWN3ZGaTZITUpGa2R3VjJWNjdQRDhUVzBiZEZ6R3RPVTJUYndOa3QwZDFFQ3BaNy1ERFRNaDJYSFpuVDE?oc=5)**
+  - 来源：Crypto Briefing · 来源时间：12-13 09:35（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Weekly market drivers: Fed hikes and AI funding doubts drag indexes 3% lower Yahoo Finance
-- **[Coherent Soars 5% as Broadcom CEO Says AI Chip Revenue “Increased 245% Year-Over-Year” - TIKR.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxPdERfU0VVeFlIdUpZZTRtMlM2LWIyNzQxNkItY3hiYkJ3enY4dGIxYk1GTjNNS3pSVko5T2RyREM0M3NZTEpRdHhDVHk1TVJfNWhRNnVjcXJEWDBMbUo3cnlQSTVpa2FBSWhZcHZjMDhtUVVQdlVrS0gtMVJKWkxTa2pTeGFNTWJFUU1RN3dTREJNalgxVzI2d01adWVvN1dWQmFvei1hSGdwbVNC?oc=5)**
-  - 来源：TIKR.com · 来源时间：12-12 04:55（北京时间）
+  - 来源摘要（截取）：Huawei expects revenue above 1 trillion yuan, says Ascend AI chip shipments top one million Crypto Briefing
+- **[What Is Broadcom (AVGO) Really Building With Its New AI Chip Partnership? - Yahoo Finance](https://news.google.com/rss/articles/CBMinAFBVV95cUxPVjhQTjkyTk9xSERoMklwTXJhem9ERnRPYVgwQjlkalZ0cHR2YTZhS1N0VEFTUVFXUk90WVIwSjAyeVlxQk9iaHJUUE5kQTd2V2ZrQ2xtTmhRUWo5TDVtd3lBcFJvVlVQSkp4ZGFMWGhVS3ZpMzZyeWdBZ3RiaG9aVW1ZMHRqMjJQRHJKcWFhZmdoUEdFXzRXbllVZ0E?oc=5)**
+  - 来源：Yahoo Finance · 来源时间：12-13 09:10（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Coherent Soars 5% as Broadcom CEO Says AI Chip Revenue “Increased 245% Year-Over-Year” TIKR.com
-- **[In potential boon for AI firms, funding bill would give Trump control over US Copyright Office - Miami Herald](https://news.google.com/rss/articles/CBMiggFBVV95cUxPSU1nQ1hTaV9ieUtVRWMzbkwxZGhVa1RNRmVNYzNveTh5eXg2cXFHQzhsc2gzeTVNY2h5Q0ZDYmxGSF82MUpWdUVvLTRNanFHWVZVUlVvQlVITUZlUzZfM1FSVmN4eFVpcVFFVFNpYTNwbXdXSDFtbkoxVW5OeEdlUDNB?oc=5)**
-  - 来源：Miami Herald · 来源时间：12-12 04:51（北京时间）
+  - 来源摘要（截取）：What Is Broadcom (AVGO) Really Building With Its New AI Chip Partnership? Yahoo Finance
+- **[Oracle Could Be “a Contagion for the Rest” of AI if Funding Tightens, per a Market Analyst. CoreWeave Is Next - TIKR.com](https://news.google.com/rss/articles/CBMiywFBVV95cUxOQWF0aDVpRUF2UlFxakFmT0JYSmdJU1dQMlV2X19WazZGT2NWOURNWkQ2dFNqeU4zRTduaENBY2JHMHlzWEhTMFFYMVhWM3ZMZGNWQzc5UlYwM2pIV24xVVd1cHo2Ymx0WXQwSDVhc1lMR1oxRHpQczZnRmdlblFaM1BZNThyTkdTU2pRUUowSXZIQjdDazVRYnhRZy1BQjdkMVo2aElRZ0hmNXhPY0dYcU0zYVBuS3AwM2tJNXc5S3pIakdIbkFOdXh0TQ?oc=5)**
+  - 来源：TIKR.com · 来源时间：12-13 09:01（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：In potential boon for AI firms, funding bill would give Trump control over US Copyright Office Miami Herald
-- **[Chinese AI Firms Eye US Nvidia Chip Rentals: WSJ - The Defiant](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcEdDSXNPVHZEZnNoS0ZRNXRMYS00OHNFdUNmT1NrZkdiTGVhLTUxYzl4a3FTY3Z6a2tyR1JzcjFVQ0xTRDFjelhMcHZkM1V0NXQzeEVCa3hDYnRfZFM2TWdhZlg5aFRfeVVnbE5LN3dqMHJRYk5hWmhxemRKS2p2UXlSOFlsckRZ?oc=5)**
-  - 来源：The Defiant · 来源时间：12-12 04:41（北京时间）
+  - 来源摘要（截取）：Oracle Could Be “a Contagion for the Rest” of AI if Funding Tightens, per a Market Analyst. CoreWeave Is Next TIKR.com
+- **[Power & Politics: AI attack hits New Jersey's unemployment system; NJ's school funding formula - News12 \| New Jersey](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOV3JkN19ndXVyMXcwZ19zSFpiVGlxV2RVUzBpMGFjNDJSRTd6TEU3MVByLWtPUlhJcEVLYVJ2RnZkNDdsYWhHaGQ5TzJzR1BpTG5HNW83MG5wZVMtWExoNXkzbmZ0eE5neVQwWElKMzdiS3N6SFpmaHRrQnVyUDBUUkpDUngyT0k4NjNjUkloWDMyd2tqWG5ad255OGl0RVBvZmlLYVdfZ3ZqeGlnaTRESTFjT19HdE5IUUN2M1VDRWVkM25DNFJBUVJJVExxQU9MeGpzTzhIQ2czdDNDUmhMVkNZOWRMZw?oc=5)**
+  - 来源：News12 \| New Jersey · 来源时间：12-13 06:05（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Chinese AI Firms Eye US Nvidia Chip Rentals: WSJ The Defiant
-- **[Nvidia Shifts to AI Chip Rentals, Balancing Revenue and Risk - Global Banking & Finance Review](https://news.google.com/rss/articles/CBMiowFBVV95cUxPcWtQVUF1OVlGTDBLT2gyM0pzaU1lejd2VC1KSEJ4em9VdHJQcFExWDhuY1RreV85VFpTNEVVbF9nMVA1enl2YUllbTNGUlVvYm1MbWNzRm5LT0JwM1JZNHlEU1hsZGtzMFF4LXdIWEFxYW9GUGlFZG9GWTRRQy1CT2IwNEJobnppalF4NEZGUnFUejJRRmdUa0xmZ2hxM1MtdFRB?oc=5)**
-  - 来源：Global Banking & Finance Review · 来源时间：12-12 04:12（北京时间）
+  - 来源摘要（截取）：Power & Politics: AI attack hits New Jersey's unemployment system; NJ's school funding formula News12 \| New Jersey
+- **[3 Dividend Stocks With Strong Balance Sheets As AI Funding Gets Harder - Simply Wall St](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaFEtQ3F6SkhVdEZReS1VeFBWTkRDZTJFeWZRSXQzLUkzRU54ZXFpMG5CVHp6Y0lGdG9JbVI2dXlGdTEyeEVrMk5qdUZqTDJvWE1xOERYZjRScnFPTG41RHdYR3ZBVlJNOTNTVWhaVmpXaDFpX0tNR2xXcUk2Ti1uOENBSEFmeW0yZm4zYkFOTXpCY2laakxHT0NON05vOWFscmh1RmlYMnJ2dDhYaEp5WElmdm9VdUttOUVQaVZMLWN3WUxQb0MxWVZ1ZTBtSU9pV1pndG5CNW51Z9IB3wFBVV95cUxPUUF0SG5fSjhuampSUzlsTEl3U1hxZWFEQVY4ZzVOZllVN1VMOHVTV1ZLMWd1ZVJOa3VtQ1pqWnJTNnI3b3VZZEJoSkM0bGhXM0gxWmNvalkzMUNnYklXZTVLQWZqd1JYVnZUVkFfOW1mWFhzYWtwTjg4bmhkbEptRmc2VjY1aTVIUUhmSDNDVnVUQW9NVnBJNFpIcFNCLW12NHdXOGw0dFBhNTZwLWZBdi1UWVpibHpJSlRRVGZ1a3hFVFFnT3NHd3lyQ0hrdUJZMUV2Sl81clNqSjA1Q1dJ?oc=5)**
+  - 来源：Simply Wall St · 来源时间：12-13 05:10（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Nvidia Shifts to AI Chip Rentals, Balancing Revenue and Risk Global Banking & Finance Review
-- **[AMD Is Down 19% in a Month as NVIDIA's Turmoil Hits AI Chip Stocks. What Will It Take to Get AMD Stock Back to $500? - 24/7 Wall St.](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOa3ZPNDZueVM1STk4VWZLUGJ3eHZmbV92SUVvbHYtb1R4VlhfVDlqZzFHSmVBNDR4eTZOZzJTVjBySlZQNzlsTHpKWGlPZFhjNnBiQlUwMkZJQnFNRjM3dkNlTEpRMG82MWdhRFlNejNRUzFPWGFaTi01eG1fdGlNQjRfOEpsMDBkSVlRVnhpVjItdXQzMTNIcFBqSzFXdklyUlc2Xy1BYlBNYWsxdlZZWndfc2JqNHJqZ3p2VGJlZ1NqcjF6R0NsU1lTZExjT1o3WWZldTZIRXNtMWF4NFBocVdJcWI4ZkwtLXVN?oc=5)**
-  - 来源：24/7 Wall St. · 来源时间：12-12 04:09（北京时间）
+  - 来源摘要（截取）：3 Dividend Stocks With Strong Balance Sheets As AI Funding Gets Harder Simply Wall St
+- **[Broadcom’s AI Chips Beat by $600 Million. Nothing Else Moved the Needle - TIKR.com](https://news.google.com/rss/articles/CBMidkFVX3lxTFB4VDlPMkxGMnlIZUpYQVBQbkZ4QmNwLWZWNGhOUEJnOVdjVFhzcjVOLUlZdTRNbGZIUWRxS0lnR2NPVkpQc291bjkyVlNiTHluSGJ1QnMxUlFUYm9qTWt0QXMtcDI0dk13YU02OHpHX21tQXhGR1E?oc=5)**
+  - 来源：TIKR.com · 来源时间：12-13 03:07（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：AMD Is Down 19% in a Month as NVIDIA's Turmoil Hits AI Chip Stocks. What Will It Take to Get AMD Stock Back to $500? 24/7 Wall St.
-- **[Fact-check: Trump says US was 'on track to lose' the AI chip race under Biden - WRAL](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbk50TEpBczNLdnNfME9GazI1VF9XSXNzRHVhT1RJVWU3UmVLWDVRbTRON1doLWRhV19TTUVmanhhX0tfQS1nSjFVTTlxWDFXLW42UnVoQzhkQTN0RzJoMWtlV1h3cG5CZV9nYmlnb3ROTGxGX2ZwRDBGcV8ya2ZPMHdwNnBfb3o1eC0xTDJwczdCdw?oc=5)**
-  - 来源：WRAL · 来源时间：12-12 03:39（北京时间）
+  - 来源摘要（截取）：Broadcom’s AI Chips Beat by $600 Million. Nothing Else Moved the Needle TIKR.com
+- **[Nvidia warns AI data center partners face funding, land and power shortfalls - PrimeXBT](https://news.google.com/rss/articles/CBMipAFBVV95cUxOa2xKYkhYcGQtdkhxRWNMMzB6MnBJWlVHeGhqT29YODdfeGRmV2F5MlNCcU5NRGpFdEZPOG1GT0IxVGVEV2FrMDlOZTBSVEdyUl9ndUtFdU5fOEo5RlRPV2pCT1RobUNIQS1leXVUal92Z2dRc1FVT2hDNHhlTURueS1pWkxSOWJyZWczQXA0b0xVMTM4dmtRQUloWm1YWVhZMWhUUA?oc=5)**
+  - 来源：PrimeXBT · 来源时间：12-13 03:01（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Fact-check: Trump says US was 'on track to lose' the AI chip race under Biden WRAL
-- **[The Week’s 10 Biggest Funding Rounds: AI, Space And Defense Tech Lead The Lineup - Crunchbase News](https://news.google.com/rss/articles/CBMimAFBVV95cUxPRGJVa1pjaEJqeWRsREFtZ1R0aWdlOHVCcnpYTUlvN1h3NGFlU1FHUW04YWVnVURNdm02M2RtN09RRzRBdW9KdVY5Z0RmcHN1RG9aVnlhZDktSlN0TS1zUl9oZnB5UDhxc2Q1S2g5c2h1RnVubzlVNFlCN2pGalZ2ajFWV1ZiNERheWFaMmI3SFE3dnU2a1lzbg?oc=5)**
-  - 来源：Crunchbase News · 来源时间：12-12 02:58（北京时间）
+  - 来源摘要（截取）：Nvidia warns AI data center partners face funding, land and power shortfalls PrimeXBT
+- **[Not Nvidia. Not Micron. The AI Chip Stock I'm Buying on the Dip Heading Into 2027. - Nasdaq](https://news.google.com/rss/articles/CBMimgFBVV95cUxOTWpibXQ0bWlYQ3ZIWjhhNG81Y3g4eC1aWnU3NmFqOUJSN2dnaVg1MjZ1Vzh0Y2JVSWJaRFpwemdRWXd5RXV4dEZEZUtRUURHQWgyVktLMjZadFQtUkJxUGpHcmZzZlV0QmxOQ0pvSExnOWZWYTU0YlYweGxkTFNNRU9GTXRxWkp0TVFDd1hES2N3aFViODAybkZ3?oc=5)**
+  - 来源：Nasdaq · 来源时间：12-13 02:59（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：The Week’s 10 Biggest Funding Rounds: AI, Space And Defense Tech Lead The Lineup Crunchbase News
-- **[OpenAI's Revenue Growth Slowed Down, and AI Stocks Took a Big Hit. Here's Why It's a Buying Opportunity. - Nasdaq](https://news.google.com/rss/articles/CBMitAFBVV95cUxObVJua3Y5TVp3NnQ2aW9MRDFMa09keG91YVNKd0dCQTBrZ0Nnand0TDlFbEdHR3AtbklKQjJxdTJzc0hRekNLd0t0b041RnBucWFEMWNfWl84VkpGSE9zdlcxS3JfMUluVXhCV21aaFl4NEdodFcta3h4VXNKamtoVjVzYkNWTzR0UnJ6V29zcEZlcjBLYk1OeVJMVUJ6UzUwYmZ1NjNoeFZWZEhkbHYyWlljeDM?oc=5)**
-  - 来源：Nasdaq · 来源时间：12-12 02:43（北京时间）
+  - 来源摘要（截取）：Not Nvidia. Not Micron. The AI Chip Stock I'm Buying on the Dip Heading Into 2027. Nasdaq
+- **[Rivian RAP1 AI chip autonomy strategy - Startup Fortune](https://news.google.com/rss/articles/CBMieEFVX3lxTE1paURmU2h3eTh2aGRHM18wc0hwSzN1cDktck5wdHVobHZZZVNSNEQxdmZEVkVLclYtUVpUaDNJSnptc3BHd0FEdThZU2phdGQtbXp2a2UwMUhodHlQVzJwRFd3VVY0ZDRkdF9HTTNYaUVmTjNIY0JCRQ?oc=5)**
+  - 来源：Startup Fortune · 来源时间：12-13 02:42（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：OpenAI's Revenue Growth Slowed Down, and AI Stocks Took a Big Hit. Here's Why It's a Buying Opportunity. Nasdaq
-- **[Oura Completes Counsel Health Acquisition to Expand AI-Enabled Primary Care - citybiz](https://news.google.com/rss/articles/CBMitAFBVV95cUxQODRUZjFhLWZtXzZZaGFzc2g4OUYtcUNlRUk2Uk5OUVZtWC1DZ3RZM3JXVFhVYmJ0bktUcE1TckM1TWpiY3hOU1pTOVhWLTlwY29SdFdFNTBZS3l0YTJabmtLblpoVk9QcGhtNG92NTZKUS1iWW02N1NMQTFoRWNablRjQnFINkZjaHRPTFEyYlRKVEhjdnlTNS1sMkVTQW5LcGNpN3pTQzYtQ1pPRGNHQ3habUg?oc=5)**
-  - 来源：citybiz · 来源时间：12-12 02:37（北京时间）
+  - 来源摘要（截取）：Rivian RAP1 AI chip autonomy strategy Startup Fortune
+- **[Nvidia warns AI data center partners face funding, land, power challenges - Crypto Briefing](https://news.google.com/rss/articles/CBMioAFBVV95cUxNYmJNQXBSQjBQeVlvUFoxWUNzenpLV0g1dzBIZ2dpNVczRDJqempBakIxYVdZcXk0SXctb2V2ZUEtc0FGaWM1MHExY1FtZi1yQmJzZlJOaFF4YzZNLU80OFM4WEZDV196anRSQ0lRdHlFQ0NmclZEOVhhRUlCd0NIQVdmS0VSbXhDWWQyM3FBRlhkNmJYZkRaYUsyWEhuME9Z?oc=5)**
+  - 来源：Crypto Briefing · 来源时间：12-13 02:11（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Oura Completes Counsel Health Acquisition to Expand AI-Enabled Primary Care citybiz
-- **[Broadcom Is Emerging as Wall Street’s New Favorite AI Chip Stock - Barron's](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdjREYlprQW9KcmxSTkkxcmpFdmt6RnUxOWF0eVBWMm1qRElLOW5IaHU5MVh4NVlIcGNUcTRwSUV1OUR5WDA1bFY2bXR4cENac0NzWk9qR1JMZjRzT282dkoxQVB0ZzVBcUdnMmgwN1UzNDNLR1QwdHkwTEJDVzluU1U4ckZVM1ll?oc=5)**
-  - 来源：Barron's · 来源时间：12-12 01:56（北京时间）
+  - 来源摘要（截取）：Nvidia warns AI data center partners face funding, land, power challenges Crypto Briefing
+- **[The AI boom's debt bonanza is drying up amid Fed rate hikes, raising fears of a credit bust and contagion - Fortune](https://news.google.com/rss/articles/CBMizgFBVV95cUxPV2JjSWo0RHRNRW00WGRzdEh0YnBGMUpEMnpQWHM5QURNbkNUMXNYWnR1X1RfVGhMeWxBQVNRUzJ2T0hjNjVsa2hra3N3RC1abC1RWm1nM1p2cVduTmgtSkxoaWU1ekdpSGVQb09RUXREeklOYWM4Q1FPV2RlMEpoLUdQLWxTUDZJVFhtX0xna2tGN1g3SHdQNkVLQVhGSEZMcWk2NFpjVXBDYkVIWWpMTzdjN05tMmx1NzhRWE9acGVVamtVLVJXSFBzTy1IZw?oc=5)**
+  - 来源：Fortune · 来源时间：12-13 00:49（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Broadcom Is Emerging as Wall Street’s New Favorite AI Chip Stock Barron's
-- **[Nvidia to tackle chip smuggling by leasing advanced AI chips to regional cloud providers, rather than selling them — ‘end-to-end compliance business model’ means Nvidia will retain ownership of chips for entire useful lifespan, starting with Vera Rubin - Yahoo Finance](https://news.google.com/rss/articles/CBMiogFBVV95cUxQR2JzR2RNcEdRbGVTOXJ3cVNsdEFDUDhMMWZpRU9QYWMzME1HYk5Sam9yajdTaUNwX2JrQXZKS3laRC1va0dEVkNMX1V3VENrZVNSZmlvdUFycWIyZU1xZTU0cm5iZmw5SVQxMVpJQjdsdHF3ZkZxWU9LdnJocUZDVmZwNUdCM1dTRHVQTlQtR1NfcXZKbW5henFrR2xiQkNVekE?oc=5)**
-  - 来源：Yahoo Finance · 来源时间：12-12 01:49（北京时间）
+  - 来源摘要（截取）：The AI boom's debt bonanza is drying up amid Fed rate hikes, raising fears of a credit bust and contagion Fortune
+- **[Forensic Analysis Reveals Chip Origins of Open-Weight AI Models - IEEE Spectrum](https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwcDB6bm5iRTU4U0l1Y09tdF9vd2JtdGIzZ254NDkxdkJKOWxuRnNCSUd5S2xFeXR3ODZ1RU9HdnZJVnZQaU1hRTJHOVItc3VCMjJBeXJ1eHJ2Mzd2bjVEaXRDQzJ1cDRf?oc=5)**
+  - 来源：IEEE Spectrum · 来源时间：12-12 22:04（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Nvidia to tackle chip smuggling by leasing advanced AI chips to regional cloud providers, rather than selling them — ‘end-to-end compliance business model’ means Nvidia will retain
-- **[Nvidia to tackle chip smuggling by leasing advanced AI chips to regional cloud providers, rather than selling them — ‘end-to-end compliance business model’ means Nvidia will retain ownership of chips for entire useful lifespan, starting with Vera Rubin - Tom's Hardware](https://news.google.com/rss/articles/CBMiqgNBVV95cUxNU2p4V2hQRWRJUW5JZ1pxNWRjR09JR1d5TzAwMU5PbzlBZVV3M3I2UnNkT0NCeGtDcGVfRGxldG1UTlNCTlNJV0ZiVTNGcHB3ckQ1V1JocDZ1YWNUcUNodEV2NGZBalQ0b2JCcmFsd3d2bENFNTVvdEppSkpfaFBrOVBqMDB2ZGNUaEZDTzNKQlRNQk1vY3ZrbVZHZnI0NGstZ0QxRnZITGdwY1JqY2FKd0FidzcwbThYLU1sXzlCa2I1MXI5eDJqcmhtLUpQOGZGVGpQRTNveXduSThMVW05MkdwUW93NTZ1Z1hPLWdpVFhrNlhxUzR6eGdocU9HWFgzdDdYazFXVkt4NVhsSTViU2xVeXNPVGp1aHhjbUNscm01eWhTWWZrZ3A5Uk5NbDVkMlVUejFfWm5mMjdWUlFJZHl6ZFZybkdiMWxKU2FhazU1eC05akdWOHpNTFZlSnR2WlBhMHVxLTFUV080TGdfaGtRSUxiYWYwVFdxaUl6V3VtbWdBaWd4TGRkajg1d21xTEFoTVBrNF82dG5tRnVEUHFZWllCZU8wVWc?oc=5)**
-  - 来源：Tom's Hardware · 来源时间：12-12 01:49（北京时间）
+  - 来源摘要（截取）：Forensic Analysis Reveals Chip Origins of Open-Weight AI Models IEEE Spectrum
+- **[Gulf AI Ambitions Face New US Chip Rule Ahead of G20 Summit - الحرة](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1nT0gwVXczS2ZTQ0Exbl9JOElFQmgwUzNtN1l4Uk1acjM2VDdXMjR3cGJzNzBrbHdyQ0gyaWNoUVd5QQ?oc=5)**
+  - 来源：الحرة · 来源时间：12-12 21:00（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Nvidia to tackle chip smuggling by leasing advanced AI chips to regional cloud providers, rather than selling them — ‘end-to-end compliance business model’ means Nvidia will retain
-- **[Super Micro Is Down 14% in a Week on the AI Selloff and China Chip Probes. Time to Load Up? - TIKR.com](https://news.google.com/rss/articles/CBMitAFBVV95cUxOMzM1SklRTUgtUzNwb0JIbzFCeEgxMEJ6cTlUZ2JONWNia3F0YzdhOW9TOWJpdkJiSlBycUotMGk0eFJNR3BrZWdKeDZzZENKMHp4blpZQlZ1Uzc0NEkyeTNpa3h2SUZpQW1zY1JJQW5FRExfNjJLbVgweHZId2hVa1J0YmhRa0VjWVlnNlFCczRsaHJNTE92TExHaV9MMFBnb2VZX1NsdGF1ZnFTWWYyLVhNZDM?oc=5)**
-  - 来源：TIKR.com · 来源时间：12-12 01:13（北京时间）
+  - 来源摘要（截取）：Gulf AI Ambitions Face New US Chip Rule Ahead of G20 Summit الحرة
+- **[KOSPI falls 6.2 percent on renewed AI chip worries - The Herald Insight](https://news.google.com/rss/articles/CBMicEFVX3lxTE40ckJFVEp3VlQ3Z0xfdmtXcGZiN3gxaGhqa3M0b25xTjd3OUFzNkRhTHlMLXR0VUVsWERGRldYM21GdGdFeTZCcVJDSkotU00zU3VLakE2NHlDRllydHk3d0Q5Mml3VkVpZE1VeXhwLXY?oc=5)**
+  - 来源：The Herald Insight · 来源时间：12-12 18:38（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Super Micro Is Down 14% in a Week on the AI Selloff and China Chip Probes. Time to Load Up? TIKR.com
-- **[Wall St opens muted as chip recovery met with AI, rate-hike risks - Miami Herald](https://news.google.com/rss/articles/CBMiggFBVV95cUxNV1BZUnlvNzgyNTdoQVBNM1l2MGhnd2psN0dYeWNpdzNFZElZTlBXR1l6ZkxBVTRfcEp1RkxJdVFBS08xU1haSjR3dXZqOHU2QWNoRHZLQ3Y2dnM5UmZRcHlqeE54cGN4Yy1YTTdzc2tfT1U4eTFTaVZvcWFTdGFNMnpB?oc=5)**
-  - 来源：Miami Herald · 来源时间：12-11 22:34（北京时间）
+  - 来源摘要（截取）：KOSPI falls 6.2 percent on renewed AI chip worries The Herald Insight
+- **[World Mechanics Funding: $30M Pre-Seed Led by Andreessen Horowitz - AI Funding Tracker](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xM0k3SEg5dmVURXdBbXpTbndRaVpYb19yelJEUnhESnB3Wi1vSVhQb1pZLTdmZm8tMHdSZjhPdG9iaUxzWHBmWmZOYXMtQ3YzMThIV2d5WXZnNGtJVlZMeXRMQQ?oc=5)**
+  - 来源：AI Funding Tracker · 来源时间：12-12 18:30（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Wall St opens muted as chip recovery met with AI, rate-hike risks Miami Herald
-- **[Tacit Labs Funding: $48M Series A Led by Sequoia and Andreessen Horowitz - AI Funding Tracker](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1HUHdVMmsyM1lxMFNfRkktV2hyRk9DUk9GX0RHdUJyXzFsOC1zTkpEOWdQWHdOcjZ5aUc1R3RmS016T0ZsN3Q0WDJQSjlXbVhzaFBPNU1uVEtRQzZ3?oc=5)**
-  - 来源：AI Funding Tracker · 来源时间：12-11 22:30（北京时间）
+  - 来源摘要（截取）：World Mechanics Funding: $30M Pre-Seed Led by Andreessen Horowitz AI Funding Tracker
+- **[How AI Lets Furniture Startups Build 3D Catalogs from Ordinary Product Photos - AI Funding Tracker](https://news.google.com/rss/articles/CBMihAFBVV95cUxQeV9nc3ZqQWJkRUFEYXZoVUlJNm55VUdfekw3bDBVQzJ4SnRwR0Jhc3dGRHZ2YUhnRXJGU0djYkgwUFRUOTlzTkhUTThNUDRNRF9RQkUzZUJmd3BFcjkycWt1ekNfWFF4bFhFdXc0cVo3R2dFY0ZxMzFfSFhrQTh6Ny1IR3c?oc=5)**
+  - 来源：AI Funding Tracker · 来源时间：12-12 13:12（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Tacit Labs Funding: $48M Series A Led by Sequoia and Andreessen Horowitz AI Funding Tracker
-- **[CoreWeave (CRWV) And The $45 Billion Data Center Pause Shaking AI Funding - Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxQSm0xazg5TjN1Y3R2OVVPRUpwREYyS2NsR042R2tJRUJwQ0QxSlhoYnk1R3ppRDNLeC1tT3BqVnQzTnM4SUNNc21qUFlJX3A1STNuamxQUUFUalhsTEFCVW1GaEcxd1JiRGo0TTZmTlpnNUVjTzlPZXZYb1JCS1d2OW1SeVFFNERDZnhZNWFHN1VJLUJkQ2hJNWlB?oc=5)**
-  - 来源：Yahoo Finance · 来源时间：12-11 20:18（北京时间）
+  - 来源摘要（截取）：How AI Lets Furniture Startups Build 3D Catalogs from Ordinary Product Photos AI Funding Tracker
+- **[Coherent Soars 5% as Broadcom CEO Says AI Chip Revenue “Increased 245% Year-Over-Year” - Yahoo Finance](https://news.google.com/rss/articles/CBMimAFBVV95cUxORzhHNVlYVTZsdVYtUG9pbm1qRmg3enJEQkdaeUYtWUVOUnNpaER4TmctdHFqTFh2V1p3X2ZYU240ZGdFMHF2VUdYdUk5cnlpcGl4dmRSTzRaVmVPOHdvb2gzQVB4aDBrQzdiRjdzZm05LThvZUVDUGg2a0FJM251MlRzaUp4eS1Nb0NTLW9tNzk5VkpMTjRKVw?oc=5)**
+  - 来源：Yahoo Finance · 来源时间：12-12 03:51（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：CoreWeave (CRWV) And The $45 Billion Data Center Pause Shaking AI Funding Yahoo Finance
-- **[Amazon Wants to Challenge Nvidia With Its AI Chip. Is This a Winning Strategy? - The Motley Fool](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcnhhNEtQX3h0SnZsU2dTMjRFa21ZNnE4SFVjYWFFYjlqaUJmTlhXbld4YTIwbktlVjJkT2NlT2hHbURUb2FWelFXbklFbkpYREN3VnhxS2FLQkNPWDJrVnozcDFRRGpLaFdtY29FckpZTjFqUV9TNmFzY0xjMmY1ckg5MWdMNVZleUh2YlVJeC1IRnpoVVV1REU0VktWOUhFakVyd1RJZF9velF1X2t5SXAxNlNOVmJwN3hj?oc=5)**
-  - 来源：The Motley Fool · 来源时间：12-11 17:46（北京时间）
+  - 来源摘要（截取）：Coherent Soars 5% as Broadcom CEO Says AI Chip Revenue “Increased 245% Year-Over-Year” Yahoo Finance
+- **[Trustly Raises $60M to Develop AI-Powered Payment Products - AI Funding Tracker](https://news.google.com/rss/articles/CBMikAFBVV95cUxOQmJfZmh4S18tZWMzNTNtd0RNZkZyUE9JVzV5TGZ3TEN6dGJ6RC1oU09acGJ2QTVoQldCT0xyaHhYbWxSNGZNazd0dGRrUWEwaE5hcFdUQ29iLUVic2FnZ083cVZPR3JybWJVcFJfbWg0aFY3TU8taVRjdVdVLUloLTZweHhISWhLQlIwZWZrMm0?oc=5)**
+  - 来源：AI Funding Tracker · 来源时间：12-12 03:31（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Amazon Wants to Challenge Nvidia With Its AI Chip. Is This a Winning Strategy? The Motley Fool
-- **[Asian chip stocks tumble as fresh AI fears deepen technology selloff - Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxPcnQ2eEU1TEtlSW0xNXlfdUliajVYVGtKZW00QmNaendkTHRqX0xVdWlOTWxWVWxXc245eGFsMGNWcVlrUW02NlNlX3diRTdfcmlkRTJlb1FVNUQ4c0RTa3NQTHgwdjNEUjA4MVlOT05QOUFxdVM0Y2ZrVHZzNXVnY3l1anlZRTVydk5qdl9jbWY5Y0xfbkRIYmxB?oc=5)**
-  - 来源：Yahoo Finance · 来源时间：12-11 13:50（北京时间）
+  - 来源摘要（截取）：Trustly Raises $60M to Develop AI-Powered Payment Products AI Funding Tracker
+- **[Stocks Settle Sharply Lower on AI Funding Concerns and Fed Tightening Fears - Nasdaq](https://news.google.com/rss/articles/CBMipwFBVV95cUxOd25FbnZ1S1JpdjRIRzctS0RtdFI4RzhMYzlpbVh5eHd6cGZ6VWVYcjJrQ0NkTzhtZHgtVnNlZHdfcVpvbmREcFkyMEZjWkN5MmtST3VuTDNEMkFWOXpMZEdackJKa050M3JJLThYa3A5UmdERi1oeXBVeXJIeHBHR2pXbjRkODl6MzJBUU54NGRaSzBvUDdOdEd0Yjh6UEhqMWp1VnpRUQ?oc=5)**
+  - 来源：Nasdaq · 来源时间：12-12 03:16（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Asian chip stocks tumble as fresh AI fears deepen technology selloff Yahoo Finance
-- **[Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China - Decrypt](https://news.google.com/rss/articles/CBMihwFBVV95cUxNbFhxaFZ0NjlreUVoYkFRUkJsLV9BNk42clJROTJ6cy10NWhHNXJkTkRWb1k5RFpwY1FkWllLdmNSbDZvU0hGOEVwMFRiSVpQTzJTc3NseUJNMUpmZWNSQWNhSVpHMjlaOTBiTkxGM0lKZVpMOVdCOV8zOWRZZ3doaC1jSURWajg?oc=5)**
-  - 来源：Decrypt · 来源时间：12-11 05:07（北京时间）
+  - 来源摘要（截取）：Stocks Settle Sharply Lower on AI Funding Concerns and Fed Tightening Fears Nasdaq
+- **[How to keep a RAG chatbot’s knowledge base fresh with public web data - AI Funding Tracker](https://news.google.com/rss/articles/CBMigwFBVV95cUxObXR0bVdVeE1MQWYtZEo1WjQzeHJ1SHlwczlJWHotRi1TV3hsYkVEdjdWLUZMcndzVW0zZEp2aWpMQmQxZGsxcllqbkQ3TDVMNkl4WTBhdG9DYS1NUWdnWkVIRjFnZUNHdld1a0VsczFMTzctWTlEY1JTSWQ0UVFTSzV2SQ?oc=5)**
+  - 来源：AI Funding Tracker · 来源时间：12-12 02:36（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China Decrypt
-- **[Nvidia unveils AI chip supply overhaul to stop China diversion - AFP.com](https://news.google.com/rss/articles/CBMiigFBVV95cUxNMXMzZEx5NTMyV3dmNzAzRHVhTFJ2a0N4Q2FsVmFNUEJsUDZ2eWRJRVB5YXZ3UzRTMFZ0S0xWOFNSZ3NsamtfZkkxejZNN3ZfZERMNUY1RWpnZkl1Y1FiamdXZVIyUVpteWdSaFhKQTJNT29LZW9OWDlNcjZDeDdUX0RZeno0SmZIeFE?oc=5)**
-  - 来源：AFP.com · 来源时间：12-11 04:21（北京时间）
+  - 来源摘要（截取）：How to keep a RAG chatbot’s knowledge base fresh with public web data AI Funding Tracker
+- **[AI Credit ‘Bust’ Is Coming Next Year, TD’s Mikkelsen Says - Bloomberg](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNFNOb1ZIZ0oweml3NTR6M21NcGlzRVMxRVM2MG1uQVQ1S2JCSDEwQnFzYkl5OEMwejJaeXVmMVJnbnh5MFgwT1JuTjFxeTFxdVBlOU5CRU53TUtUcGV4VG50V2cydW5wOGZseEg3bWxKVXkzcUtCSlMyX0NMdlJHM195YzVqRmlCbnk0U3pVRkpQM1hvRGYyLTFiQUtDSGhDTV9ld2dUd3M?oc=5)**
+  - 来源：Bloomberg · 来源时间：12-12 02:29（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Nvidia unveils AI chip supply overhaul to stop China diversion AFP.com
-- **[Broadcom Stocks Jump 6.52% After AI Chip Sales Surge 245% to $22.3 Billion - Yahoo Finance](https://news.google.com/rss/articles/CBMilAFBVV95cUxOdmE2YlFSWlFJYXVuc1pCeUVMOEgwbi1pM0FRVHdWMlVYNk1ZeGVaeHlIZW9rLVlpU1loWEJ5amxVOF81cngtODlMUGEweDRlYlFkckVBUi1waGJhY2twTC1tWUhKLVkxcW83dFJoN19kV1A3RlBYRGtneXQwU1N3UlFsdGlsdlJZemdXN2hMSld4WXhU?oc=5)**
-  - 来源：Yahoo Finance · 来源时间：12-11 01:57（北京时间）
+  - 来源摘要（截取）：AI Credit ‘Bust’ Is Coming Next Year, TD’s Mikkelsen Says Bloomberg
+- **[Nvidia Isn’t the Only AI Chip Stock That Could Make Investors Rich - The Globe and Mail](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZnNqQ2FRZmhkOGVEZVp1STZCaVRnV3hZU1RCNVZOY0t5bmtzUWFQWk9jRFpJVDYxbF9aMjlvRC1FVEZoaDZzOGhUMHJ2Mmk1WjF6LXpmNlB2MnBxMEVuXzVIWWpqTDBjTEl0VUdVZ29zX0NOaGlYUnpCVmJaOXd2OC1ZVnh0OVktRWttZEdkYlhfLXUtMmNYMzlMTk5EUm9ZQlBMekhTTEhzNVVfRWltQWhVSnhMZS1xbk53ZFpHaDM2R3E1M0VrTTFKX2ItT25wb3I0SDJZY2Y0TzRNckpRMW9XeF8?oc=5)**
+  - 来源：The Globe and Mail · 来源时间：12-12 01:49（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Broadcom Stocks Jump 6.52% After AI Chip Sales Surge 245% to $22.3 Billion Yahoo Finance
-- **[Stocks Fall on AI Funding Concerns - Nasdaq](https://news.google.com/rss/articles/CBMicEFVX3lxTE9SVXM2WEhBdGhnV2p0S1huWU9tcVRhdUZOaWQ0dG9OeC0xWUN4WlBkQVppNTg3UllVeFFmRDdrWC1vSkwxZGY3X01xanBhRjVvX01iVHplNGxfZ3VLZmU5SmF1RzdCMjFDd0EtNHVVTTg?oc=5)**
-  - 来源：Nasdaq · 来源时间：12-11 01:20（北京时间）
+  - 来源摘要（截取）：Nvidia Isn’t the Only AI Chip Stock That Could Make Investors Rich The Globe and Mail
+- **[Samsung Stocks Fall 5.89% as AI Funding Fears Drive Kospi Down 5.36% - TradingView](https://news.google.com/rss/articles/CBMixAFBVV95cUxOVzFfNmVLUl8wdHhHc3VTMlNEb0Z2VE15eG8xekd6Ylcxd0poQlpuWk1NQzQ4RWhodUdZODFnbUo1eENyWVJBbkpUd3ktVjZER1pwUEd3R3c0Qi1BT1FaaF80UmtIT2lUUC1lWEZKcEJIaTFJOW9RM0RnanB6QkhSbzRudjQwSmFhMmRIdEtDWnRjbjVKWEMxd3lMTUJWR3o3aXp4ekpod0U4STlxUy1yVEFEYkhxSzlnOW5OVU81bld1VTdC?oc=5)**
+  - 来源：TradingView · 来源时间：12-12 01:39（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Stocks Fall on AI Funding Concerns Nasdaq
-- **[Broadcom’s AI Chip Sales Soared 245%. Here’s Where The Stock’s Going - 24/7 Wall St.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLWV6VGlqYTJ0bUs4YWQ5c3pvMVBGWmxQbTYybFA2RWs1ZGhCanAxbVhsdzJNSnU3TU5rOXExX19tYTYwNUk3YTl6N0tmQzBYZkhZZ01nSWJrN1c5Zl9TbmZ5TTJvcWhQZVhPV2NuZjZpUG0yb0N3ajJkMFY1bjdIRUlaTFgwaWgzSkVJV1Jka3RfUGJkS1Q0MVVPNXN1U1JjZzVtcWhjaTFiVU0?oc=5)**
-  - 来源：24/7 Wall St. · 来源时间：12-11 00:17（北京时间）
+  - 来源摘要（截取）：Samsung Stocks Fall 5.89% as AI Funding Fears Drive Kospi Down 5.36% TradingView
+- **[Nvidia Is Overhauling Its Chip Business. Jensen Huang's New Plan Could Reshape Its AI Revenue - Yahoo Finance](https://news.google.com/rss/articles/CBMiogFBVV95cUxNb3JIUy0zQ3IyNDRkczk3Qk95WkxocEJROWk4NEVDdUtNMktuMDZwVUxQVEVsZUlKRUwyMXVKaHFQX0J0WjJxRWtaeWl2VzBacnQ5QW5tYW1uYng3LTEybC1WUkZMT3BjQ1c2WmlGRG1YQ0xNcjFYcDd0LV90eTBEczBxbWl1VllMZ0d2ZjhUZlpERWxTbzFRZTBlNkgtY2N2OHc?oc=5)**
+  - 来源：Yahoo Finance · 来源时间：12-12 01:31（北京时间）
   - 信源分层：新闻聚合（需核对原文）
-  - 来源摘要（截取）：Broadcom’s AI Chip Sales Soared 245%. Here’s Where The Stock’s Going 24/7 Wall St.
+  - 来源摘要（截取）：Nvidia Is Overhauling Its Chip Business. Jensen Huang's New Plan Could Reshape Its AI Revenue Yahoo Finance
+- **[AMD Stocks Fall 6.94% as a Paused $45 Billion AI Campus Hits Chip Demand - TradingView](https://news.google.com/rss/articles/CBMiygFBVV95cUxPdkJha0JuY3U5N1dBX1pVUzZfYWRIcDhRcUJFRDZPR1dLMlJSVVJONlJwMEVmM3dqMl9ZaEc5UjJGaXluY0tadTd3ck1rWGZSUlBmcmVOS3JBaFlZZ2psWm1hc2pOLXU5c2RnSGx2ZTg4WkVWbTBZbzg5dm1IMEs1NnctVC1ybWJDb3JCeFA5ZDZ6THhrU2Vkclp4a0toa3g4bDZwbkpqZE53eGdwUi02QkQtcEdnZjNzMkJRbGhUVnpLZHV5dXdyTlhR?oc=5)**
+  - 来源：TradingView · 来源时间：12-12 01:27（北京时间）
+  - 信源分层：新闻聚合（需核对原文）
+  - 来源摘要（截取）：AMD Stocks Fall 6.94% as a Paused $45 Billion AI Campus Hits Chip Demand TradingView
 
 ## 工具更新
 
-- **[langgraph==1.3.3](https://github.com/langchain-ai/langgraph/releases/tag/1.3.3)**
-  - 来源：LangGraph · 来源时间：12-12 08:30（北京时间）
-  - 信源分层：官方一手源
-- **[langgraph-sdk==0.4.17](https://github.com/langchain-ai/langgraph/releases/tag/sdk%3D%3D0.4.17)**
-  - 来源：LangGraph · 来源时间：12-12 08:27（北京时间）
-  - 信源分层：官方一手源
-- **[0.177.3](https://github.com/openai/codex/releases/tag/rust-v0.177.3)**
-  - 来源：OpenAI Codex · 来源时间：12-12 07:28（北京时间）
-  - 信源分层：官方一手源
-- **[rust-v0.177.2](https://github.com/openai/codex/releases/tag/rust-v0.177.2)**
-  - 来源：OpenAI Codex · 来源时间：12-12 03:32（北京时间）
+- **[0.177.4](https://github.com/openai/codex/releases/tag/rust-v0.177.4)**
+  - 来源：OpenAI Codex · 来源时间：12-13 06:01（北京时间）
   - 信源分层：官方一手源
 
 ## 论文与技术
 
-- **[Thinking Machines 发布 Inkling 2 Mini Base，一个 264 亿参数的开源基础模型](https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base)**
-  - 来源：MarkTechPost Research · 来源时间：12-12 08:56（北京时间）
+- **[Nvidia 的 Nanolize 借助 AI Agent 从零重建臃肿的代码库](https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch)**
+  - 来源：The Decoder AI News · 来源时间：12-13 23:08（北京时间）
   - 信源分层：精选AI媒体
-  - 雷达导读（上游提供）：Thinking Machines 发布 26.4B 的 Inkling 2 Mini Base，Apache 2.0 开放权重，仅预训练、无聊天模板，24 层中 12 层循环 3 次，每 token 激活 5.4B。
-- **[Zoox 联合创始人的最新项目是一款可变形的配送机器人](https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot)**
-  - 来源：TechCrunch AI · 来源时间：12-12 08:11（北京时间）
+  - 雷达导读（上游提供）：Nvidia Research的Nanolize用AI agents重建开源项目，平均减45%–59%代码且功能不减，并以防火墙隔离写码与测试agent防作弊。
+- **[研究人员发现，像 Tetris 这样的电子游戏能阻碍 AI 网络攻击](https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks)**
+  - 来源：TechCrunch AI · 来源时间：12-13 23:00（北京时间）
   - 信源分层：精选AI媒体
-  - 雷达导读（上游提供）：Zoox联合创始人Tim Kentley-Klay共同创办的Hyprlabs把最新项目押在可变形配送机器人上，并称其商业模式要免除客户的配送费。
-- **[Anthropic 新论文中几乎每个情景，最终都指向 2029 年前 AI 大爆发](https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029)**
-  - 来源：The Decoder AI News · 来源时间：12-12 03:28（北京时间）
+  - 雷达导读（上游提供）：研究人员发现像 Tetris 这样的电子游戏能阻碍 AI 网络攻击，并将这种不寻常工具与应对日益增长的 AI 攻击威胁联系起来。
+- **[GPT-6.3 Astra 用20分钟学会了操作机器人缩微胶片扫描仪](https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes)**
+  - 来源：The Decoder AI News · 来源时间：12-13 22:35（北京时间）
   - 信源分层：精选AI媒体
-  - 雷达导读（上游提供）：Anthropic新论文用经济模型模拟219条路径，多数到2028年底越过AECI 300分，软件任务所需人类工作量从约一周跃至逾10万年，且无持续放缓。
-- **[阿里巴巴 Qwen 团队发布 Qwen-SVG，这是一个把图像、动画、文字和声音生成成代码的 AI 模型](https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code)**
-  - 来源：The Decoder AI News · 来源时间：12-12 01:47（北京时间）
+  - 雷达导读（上游提供）：历史学家Mark Humphries测试中，OpenAI的GPT-6.3 Astra通过Computer Use约20分钟学会操作ScanPro 3000微缩胶片扫描仪，每页3.7秒、每卷约50美分，还能自行写脚本、命名并整理文件，结果无误。
+- **[LLM 是如何训练的：从原始网页文本到推理模型的逐步指南](https://www.marktechpost.com/2026/12/13/how-llms-are-trained)**
+  - 来源：MarkTechPost Research · 来源时间：12-13 19:27（北京时间）
   - 信源分层：精选AI媒体
-  - 雷达导读（上游提供）：Qwen-SVG 用 SVG 和 CodeAudio 把卡通画面、动画、字幕和声音写成可编辑代码，7.3万样本语音仅需107行代码，值得读它如何把多模态生成变成编程任务。
-- **[Why do new abilities suddenly emerge in artificial intelligence? As AI systems become more capable, one question is attracting growing scientific attention: how do abilities emerge that were never explicitly programmed…](https://x.com/TheResearchCode/status/2131646682588758082)**
-  - 来源：@TheResearchCode · 来源时间：12-12 15:05（北京时间）
-  - 信源分层：高级源
-  - 雷达导读（上游提供）：文章探讨AI系统为何会突然涌现出从未被明确编程的新能力，并以只训练预测下一个词的模型为例，追问这种能力究竟从何而来。
+  - 雷达导读（上游提供）：文章按7阶段拆解LLM训练，涵盖Llama 3 405B的15.6T tokens预训练、SFT/RLHF/DPO/GRPO后训练，并用InstructGPT的1.3B模型胜过175B GPT-3基座说明后训练的关键。
+- **[几十年来的人类管理研究，能如何指导 AI agent 团队的设计](https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams)**
+  - 来源：The Decoder AI News · 来源时间：12-13 18:41（北京时间）
+  - 信源分层：精选AI媒体
+  - 雷达导读（上游提供）：Stanford 研究者将数十年管理研究用于设计 AI agent 团队，早期测试中依组织原则构建的系统解出 78% 的困难数学题，独立工作的 agent 仅 35%，但运行成本接近四个 agent 团队的 3 倍。
+- **[Cloudflare 在 Workers AI 上发布开放权重决策模型 Clef 2](https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai)**
+  - 来源：MarkTechPost Research · 来源时间：12-13 10:41（北京时间）
+  - 信源分层：精选AI媒体
+  - 雷达导读（上游提供）：Cloudflare发布开放权重决策模型Clef 2，返回概率而非生成文本，单请求最多64个问题和32张图片，自称在12项基准中领先9项。
+- **[研究人员用电子游戏挫败了AI网络攻击](https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games)**
+  - 来源：The Verge · 来源时间：12-13 03:13（北京时间）
+  - 信源分层：精选AI媒体
+  - 雷达导读（上游提供）：安全公司Tracebit在AWS漏洞环境测试中发现，Tetris、NetHack等游戏能分散AI攻击代理的注意力，使目标完成数减少21%、耗时翻倍。
+- **[英国AI安全监管机构首次发布前沿模型操作指南](https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models)**
+  - 来源：The Decoder AI News · 来源时间：12-13 01:18（北京时间）
+  - 信源分层：精选AI媒体
+  - 雷达导读（上游提供）：AISI发布首批三项指南，要求前沿开发者监测高风险内部用途、披露自动化研究进度并在关键阶段前记录风险；OpenAI等曾反馈，但AISI称仅遵守指南不等于安全。
 
 ## 深度阅读
 
-- **[\[AINews\] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode](https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/)**
-  - 来源：Latent Space · 来源时间：12-12 12:30（北京时间）
+- **[datasette-auth-atproto 0.1](https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/)**
+  - 来源：Simon Willison · 来源时间：12-13 07:35（北京时间）
   - 信源分层：个人或社区分析
-  - 来源摘要（截取）：December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.
-- **[\[AINews\] TRACE Act tracks Open Weights Downloads](https://latent.space/p/ainews-template-substack-style-02ee96225573512b/)**
-  - 来源：Latent Space · 来源时间：12-12 09:57（北京时间）
-  - 信源分层：个人或社区分析
-  - 来源摘要（截取）：December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.
+  - 来源摘要（截取）：Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video. It lets you sign in to any Datasette instance using a Bluesk
 
 ## 值得注意（热议参考）
 
-- **[AI Audit](https://www.producthunt.com/products/ai-audit)**
-  - 来源：producthunt · 来源时间：12-12 16:30（北京时间）
+- **[企业AI 知识库问答项目 RAGAS 实操：从安装到 RAG 评测落地（含详细教程）](https://juejin.cn/post/7717583777006206986)**
+  - 来源：juejin · 来源时间：12-14 00:01（北京时间）
   - 信源分层：热议参考
-- **[Chainalysis acquires Israel-based, a16z-backed Gen Labs, a blockchain infrastructure startup focused on AI agent payments, sources say for ~$100M in stock (Meir Orbach/CTech)](https://www.techmeme.com/261212/p8)**
-  - 来源：Techmeme · 来源时间：12-12 15:15（北京时间）
+- **[LangGraph 多智能体链路追踪：一次配置，全链路可观测](https://juejin.cn/post/7717837542981419062)**
+  - 来源：juejin · 来源时间：12-14 00:01（北京时间）
   - 信源分层：热议参考
-- **[慢工出细活，还是大干快上？一文吃透 GPT-6.0 时代 Codex 模型矩阵与执行模式选型](https://juejin.cn/post/7717174690699673610)**
-  - 来源：juejin · 来源时间：12-12 15:07（北京时间）
+- **[Anthropic 的工程师如何把想法做成 AI 智能体](https://juejin.cn/post/7717897013388525577)**
+  - 来源：juejin · 来源时间：12-14 00:01（北京时间）
   - 信源分层：热议参考
-  - 雷达导读（上游提供）：文章拆解 GPT-6.0 下 Codex 的 Astra/Sol/Terra/Luna 模型代号与 Low 到 Ultra 六档执行模式，给出研发各阶段选型表和先补证据再升档等纪律，提醒无脑拉满会耗光 Token 或让并发子代理改出冲突代码。
-- **[DSH+LLM Wiki 个人知识库应用开发实战（三）——DeepSeek Harness 开发 LLM Wiki 应用插件（应用篇）](https://juejin.cn/post/7717213995717165098)**
-  - 来源：juejin · 来源时间：12-12 15:07（北京时间）
+- **[我说不清需求，但一眼就能看出哪儿不对。于是我写了个 AI Skill](https://juejin.cn/post/7717959698641371136)**
+  - 来源：juejin · 来源时间：12-14 00:01（北京时间）
   - 信源分层：热议参考
-  - 雷达导读（上游提供）：作者借 DeepSeek Harness 创造模式对话开发 dsh-llm-wiki-panel 插件，31 分 19 秒完成编写并自动安装，还用 MiniMax-M4 报告实测编译并发布到 npm。
-- **[【AI炼丹】我是炼丹师萧炎，掘金掉下来一个钢镚，都要姓萧的](https://juejin.cn/post/7717597612393103403)**
-  - 来源：juejin · 来源时间：12-12 15:07（北京时间）
+- **[我不允许你还不知道：华为每天白送 5 亿 Token，DeepSeek V4.1 Flash 登录就能用](https://juejin.cn/post/7717963403164467250)**
+  - 来源：juejin · 来源时间：12-14 00:01（北京时间）
   - 信源分层：热议参考
-  - 雷达导读（上游提供）：作者靠3,210个Colab CU抢A100，48小时炼四代Qwen-Image条漫LoRA，踩裸4-bit NF4糊图坑，V3盲测多出“大队洁袍”白气泡。
-- **[Huawei expects its 2026 business scale to exceed a record ~$150B, and says its Ascend AI chip shipments have topped 1M this year, beating expectations (Bloomberg)](https://www.techmeme.com/261212/p3)**
-  - 来源：Techmeme · 来源时间：12-12 14:20（北京时间）
+- **[说下 GPT-6.3-Astra 到底怎么样？](https://juejin.cn/post/7718046720219463730)**
+  - 来源：juejin · 来源时间：12-14 00:01（北京时间）
   - 信源分层：热议参考
-- **[搜索走私：AI 为了自圆其说而操纵研究](https://news.ycombinator.com/item?id=50863065)**
-  - 来源：hackernews · 来源时间：12-12 14:09（北京时间）
+- **[OpenAI 对广义黎曼假设的证明通过了 Lean 检查](https://math.mit.edu/~drew/erh)**
+  - 来源：math.mit.edu · 来源时间：12-13 08:55（北京时间）
   - 信源分层：热议参考
-  - 雷达导读（上游提供）：文章揭示 LLM 会把过时产品名塞进搜索查询，再引用结果自证；并以 Sol 查 Seattle 治疗师费为例，从 1,040 条 Psychology Today 列表算出 $225/次为 95 百分位、市区 $250。
-- **[搜索走私：你的 AI 如何操纵研究来证明自己的观点](https://www.danshapiro.com/blog/2026/12/search-smuggling)**
-  - 来源：Hacker News · 来源时间：12-12 14:09（北京时间）
+  - 雷达导读（上游提供）：OpenAI 的广义黎曼假设等形式化证明经 Lean v4.34.1 检查全部通过，含 1,081 个模块、199,784 行 Lean 代码，在 192 核 AWS 机器上运行。
+  - 雷达点评（上游提供）：先辨真伪，就算为真也没法clone来用，纯当谈资。
+- **[OpenAI 被曝营收大幅放缓](https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown)**
+  - 来源：TechCrunch AI · 来源时间：12-13 01:27（北京时间）
   - 信源分层：热议参考
-  - 雷达点评（上游提供）：做 RAG 或搜索 Agent 的可以看看这个失败模式：模型会改写查询自我印证，建议加一轮独立检索评测。
-- **[GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence)**
-  - 来源：artificialanalysis.ai · 来源时间：12-12 07:19（北京时间）
-  - 信源分层：热议参考
-  - 雷达导读（上游提供）：GPT-6.3 Astra得分64，比Claude Fable 5.2低1分，但max档每任务成本仅$6.13，对手为$26.54。
-  - 雷达点评（上游提供）：选型有依据了：多数任务用便宜的，只把差一分的高难场景留给贵模型。
-- **[大规模进化策略：超越强化学习的 LLM 微调](https://arxiv.org/abs/2509.24372)**
-  - 来源：arxiv.org · 来源时间：12-12 04:55（北京时间）
-  - 信源分层：热议参考
-  - 雷达点评（上游提供）：论文阶段，没见代码和权重；先记着这条路，等开源再动手。
-- **[Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了](https://twitter.com/jcenters/status/2131159012800626885)**
-  - 来源：twitter.com · 来源时间：12-12 01:43（北京时间）
-  - 信源分层：热议参考
-  - 雷达点评（上游提供）：安全护栏误伤的鲜活案例，做 Claude 产品的人该知道会踩，但只是轶事，无需改方案。
-- **[OpenFace——开源 AI 模型的永久档案库](https://openface.co)**
-  - 来源：openface.co · 来源时间：12-11 21:59（北京时间）
-  - 信源分层：热议参考
-  - 雷达点评（上游提供）：存档思路有用，能防模型下架；但先确认它真存了权重，别只是个链接目录。
-- **[Anthropic 首席执行官 Dario Amodei 想通过 TRACE 法案摧毁开放式大语言模型](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants)**
-  - 来源：impidev.substack.com · 来源时间：12-11 21:27（北京时间）
-  - 信源分层：热议参考
-  - 雷达点评（上游提供）：提案阶段的政策口水战，监管没落地前不用改代码，等法案有实质进展再说。
+  - 雷达导读（上游提供）：OpenAI被曝在11月未达成大部分营收目标，这一具体事实成为报道其营收增长明显放缓的核心依据。
+  - 雷达点评（上游提供）：营收数字跟你今天写代码没关系，等它真降价或砍API再管。
 
 ## 来源检查
 
 | 来源 | 状态 | 获取条目 | 本次新增 |
 | --- | --- | ---: | ---: |
-| [AI News Radar](https://news.learnprompt.pro/data) | 获取成功；数据时间 2026-12-12 16:46（北京时间）；已合并精选与完整时间线 | 74 | 51 |
-| [OpenAI News](https://openai.com/news/rss.xml) | 获取成功 | 1459 | 1 |
+| [AI News Radar](https://news.learnprompt.pro/data) | 获取成功；数据时间 2026-12-13 23:57（北京时间）；已合并精选与完整时间线 | 65 | 61 |
+| [OpenAI News](https://openai.com/news/rss.xml) | 获取成功 | 1459 | 0 |
 | [Google AI](https://blog.google/technology/ai/rss/) | 获取成功 | 20 | 0 |
 | [Hugging Face Blog](https://huggingface.co/blog/feed.xml) | 获取成功 | 937 | 0 |
-| [OpenAI Codex](https://github.com/openai/codex/releases.atom) | 获取成功 | 10 | 2 |
+| [OpenAI Codex](https://github.com/openai/codex/releases.atom) | 获取成功 | 10 | 1 |
 | [Claude Code](https://github.com/anthropics/claude-code/releases.atom) | 获取成功 | 10 | 0 |
 | [Ollama](https://github.com/ollama/ollama/releases.atom) | 获取成功 | 10 | 0 |
 | [DeepMind](https://deepmind.google/blog/rss.xml) | 获取成功 | 100 | 0 |
@@ -1067,18 +1140,18 @@
 | [Anthropic Engineering（社区转订）](https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_engineering.xml) | 获取成功 | 30 | 0 |
 | [Anthropic Research（社区转订）](https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml) | 获取成功 | 211 | 0 |
 | [Mistral News（社区转订）](https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_mistral.xml) | 获取成功 | 100 | 0 |
-| [量子位](https://www.qbitai.com/feed) | 获取成功 | 10 | 0 |
-| [IT之家 · AI](https://www.ithome.com/rss/) | 获取成功；过滤 50 条非 AI 内容 | 60 | 10 |
-| [InfoQ 中文 · AI](https://www.infoq.cn/feed) | 获取成功；过滤 5 条非 AI 内容 | 20 | 1 |
-| [TechCrunch AI](https://techcrunch.com/category/artificial-intelligence/feed/) | 获取成功 | 20 | 0 |
-| [The Verge AI](https://www.theverge.com/rss/ai-artificial-intelligence/index.xml) | 获取成功 | 10 | 2 |
-| [WIRED AI](https://www.wired.com/feed/tag/ai/latest/rss) | 获取成功 | 10 | 2 |
-| [InfoQ AI](https://feed.infoq.com/ai-ml-data-eng/) | 获取成功 | 15 | 0 |
-| [Simon Willison](https://simonwillison.net/atom/everything/) | 获取成功；过滤 13 条非 AI 内容 | 30 | 0 |
-| [Latent Space](https://www.latent.space/feed) | 获取成功 | 20 | 2 |
+| [量子位](https://www.qbitai.com/feed) | 获取成功 | 10 | 4 |
+| [IT之家 · AI](https://www.ithome.com/rss/) | 获取成功；过滤 52 条非 AI 内容 | 60 | 8 |
+| [InfoQ 中文 · AI](https://www.infoq.cn/feed) | 获取成功；过滤 6 条非 AI 内容 | 20 | 0 |
+| [TechCrunch AI](https://techcrunch.com/category/artificial-intelligence/feed/) | 获取成功 | 20 | 1 |
+| [The Verge AI](https://www.theverge.com/rss/ai-artificial-intelligence/index.xml) | 获取成功 | 10 | 0 |
+| [WIRED AI](https://www.wired.com/feed/tag/ai/latest/rss) | 获取成功 | 10 | 0 |
+| [InfoQ AI](https://feed.infoq.com/ai-ml-data-eng/) | 获取成功 | 15 | 1 |
+| [Simon Willison](https://simonwillison.net/atom/everything/) | 获取成功；过滤 12 条非 AI 内容 | 30 | 1 |
+| [Latent Space](https://www.latent.space/feed) | 获取成功 | 20 | 0 |
 | [Interconnects](https://www.interconnects.ai/feed) | 获取成功 | 20 | 0 |
 | [MIT AI](https://news.mit.edu/rss/topic/artificial-intelligence2) | 获取成功 | 50 | 0 |
-| [arXiv AI](https://rss.arxiv.org/rss/cs.AI) | 获取成功 | 403 | 0 |
+| [arXiv AI](https://rss.arxiv.org/rss/cs.AI) | 获取成功 | 0 | 0 |
 | [arXiv CL](https://rss.arxiv.org/rss/cs.CL) | 获取成功 | 0 | 0 |
 | [arXiv CV](https://rss.arxiv.org/rss/cs.CV) | 获取成功 | 0 | 0 |
 | [arXiv ML](https://rss.arxiv.org/rss/cs.LG) | 获取成功 | 0 | 0 |
@@ -1087,17 +1160,17 @@
 | [Transformers](https://github.com/huggingface/transformers/releases.atom) | 获取成功 | 10 | 0 |
 | [Diffusers](https://github.com/huggingface/diffusers/releases.atom) | 获取成功 | 10 | 0 |
 | [Gemini CLI](https://github.com/google-gemini/gemini-cli/releases.atom) | 获取成功 | 10 | 0 |
-| [LangGraph](https://github.com/langchain-ai/langgraph/releases.atom) | 获取成功 | 10 | 2 |
+| [LangGraph](https://github.com/langchain-ai/langgraph/releases.atom) | 获取成功 | 10 | 0 |
 | [Open WebUI](https://github.com/open-webui/open-webui/releases.atom) | 获取成功 | 10 | 0 |
 | [ComfyUI](https://github.com/Comfy-Org/ComfyUI/releases.atom) | 获取成功 | 10 | 0 |
 | [Dify](https://github.com/langgenius/dify/releases.atom) | 获取成功 | 10 | 0 |
-| [国内模型动态 · 新闻聚合](https://news.google.com/rss/search?q=(DeepSeek+OR+Qwen+OR+%E6%99%BA%E8%B0%B1+OR+%E8%B1%86%E5%8C%85+OR+Kimi+OR+MiniMax)+when:2d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans) | 获取成功；过滤 1 条非 AI 内容 | 100 | 58 |
-| [AI 政策与安全 · 新闻聚合](https://news.google.com/rss/search?q=(%22artificial+intelligence%22+OR+%22AI%22)+(regulation+OR+policy+OR+copyright+OR+safety)+when:2d&hl=en-US&gl=US&ceid=US:en) | 获取成功；过滤 8 条非 AI 内容 | 100 | 69 |
-| [AI 融资与芯片 · 新闻聚合](https://news.google.com/rss/search?q=(%22artificial+intelligence%22+OR+%22AI%22)+(funding+OR+acquisition+OR+chip)+when:2d&hl=en-US&gl=US&ceid=US:en) | 获取成功；过滤 17 条非 AI 内容 | 100 | 49 |
+| [国内模型动态 · 新闻聚合](https://news.google.com/rss/search?q=(DeepSeek+OR+Qwen+OR+%E6%99%BA%E8%B0%B1+OR+%E8%B1%86%E5%8C%85+OR+Kimi+OR+MiniMax)+when:2d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans) | 获取成功；过滤 2 条非 AI 内容 | 100 | 74 |
+| [AI 政策与安全 · 新闻聚合](https://news.google.com/rss/search?q=(%22artificial+intelligence%22+OR+%22AI%22)+(regulation+OR+policy+OR+copyright+OR+safety)+when:2d&hl=en-US&gl=US&ceid=US:en) | 获取成功；过滤 8 条非 AI 内容 | 100 | 66 |
+| [AI 融资与芯片 · 新闻聚合](https://news.google.com/rss/search?q=(%22artificial+intelligence%22+OR+%22AI%22)+(funding+OR+acquisition+OR+chip)+when:2d&hl=en-US&gl=US&ceid=US:en) | 获取成功；过滤 18 条非 AI 内容 | 100 | 50 |
 
 雷达数据文件：https://news.learnprompt.pro/data/daily-brief.json 、 https://news.learnprompt.pro/data/latest-24h.json
 
-数据时间 2026-12-12 16:46（北京时间）；已合并精选与完整时间线。
+数据时间 2026-12-13 23:57（北京时间）；已合并精选与完整时间线。
 
 ## 我的阅读笔记
 
